@@ -5,7 +5,7 @@
   "pagina": "https://www.argentina.gob.ar/trabajo/estadisticas/oede-estadisticas-provinciales",
   "frecuencia": "M",
   "unidad": "Pesos corrientes por mes",
-  "sha256": "03b770f58cdc7d734f1726cddcff8b6e3474ccc9c10bb35c895068285f38b22a",
+  "sha256": "b857ce8c91f96f3978e1bd4b29fe5dfe0a3d4c7026f9c8b3c3010f823d6f1450",
   "columnas": {
     "total": {
       "nombre": "Remuneración promedio, asalariados registrados privados: total del país (promedio de las ramas)",

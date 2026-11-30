@@ -5,7 +5,7 @@
   "pagina": "https://open-meteo.com/en/docs/historical-weather-api",
   "frecuencia": "D",
   "unidad": "°C y mm",
-  "sha256": "638b4e4d45185ba6b2e5e3f1aebd92ead371621b9abb8943059d08d7f1cf47b4",
+  "sha256": "4732cc5222dc0b365ce3739ba100ed99910dffc33008c0c3e218014ff3b2a3d6",
   "columnas": {
     "caba_tmax": {
       "nombre": "Temperatura máxima (CABA)",

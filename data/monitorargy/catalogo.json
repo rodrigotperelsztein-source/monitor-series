@@ -788,7 +788,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-11-27",
+"ultimo_periodo": "2026-11-30",
 "frescura": "vigente"
 },
 {
@@ -1955,7 +1955,7 @@
 "frecuencia": "M",
 "fuente": "INDEC — Dotación de personal de la APN, empresas y sociedades",
 "ultimo_periodo": "2026-09-01",
-"frescura": "vigente"
+"frescura": "demorado"
 },
 {
 "id": "dotacion_apn_interanual",
@@ -1966,7 +1966,7 @@
 "frecuencia": "M",
 "fuente": "INDEC — Dotación de personal de la APN, empresas y sociedades",
 "ultimo_periodo": "2026-09-01",
-"frescura": "vigente"
+"frescura": "demorado"
 },
 {
 "id": "dotacion_apn_mensual",
@@ -1977,7 +1977,7 @@
 "frecuencia": "M",
 "fuente": "INDEC — Dotación de personal de la APN, empresas y sociedades",
 "ultimo_periodo": "2026-09-01",
-"frescura": "vigente"
+"frescura": "demorado"
 },
 {
 "id": "dotacion_empresas_estado",
@@ -1988,7 +1988,7 @@
 "frecuencia": "M",
 "fuente": "INDEC — Dotación de personal de la APN, empresas y sociedades",
 "ultimo_periodo": "2026-09-01",
-"frescura": "vigente"
+"frescura": "demorado"
 },
 {
 "id": "dotacion_empresas_estado_interanual",
@@ -1999,7 +1999,7 @@
 "frecuencia": "M",
 "fuente": "INDEC — Dotación de personal de la APN, empresas y sociedades",
 "ultimo_periodo": "2026-09-01",
-"frescura": "vigente"
+"frescura": "demorado"
 },
 {
 "id": "dotacion_empresas_estado_mensual",
@@ -2010,7 +2010,7 @@
 "frecuencia": "M",
 "fuente": "INDEC — Dotación de personal de la APN, empresas y sociedades",
 "ultimo_periodo": "2026-09-01",
-"frescura": "vigente"
+"frescura": "demorado"
 },
 {
 "id": "dotacion_estado",
@@ -2021,7 +2021,7 @@
 "frecuencia": "M",
 "fuente": "INDEC — Dotación de personal de la APN, empresas y sociedades",
 "ultimo_periodo": "2026-09-01",
-"frescura": "vigente"
+"frescura": "demorado"
 },
 {
 "id": "dotacion_estado_interanual",
@@ -2032,7 +2032,7 @@
 "frecuencia": "M",
 "fuente": "INDEC — Dotación de personal de la APN, empresas y sociedades",
 "ultimo_periodo": "2026-09-01",
-"frescura": "vigente"
+"frescura": "demorado"
 },
 {
 "id": "dotacion_estado_mensual",
@@ -2043,7 +2043,7 @@
 "frecuencia": "M",
 "fuente": "INDEC — Dotación de personal de la APN, empresas y sociedades",
 "ultimo_periodo": "2026-09-01",
-"frescura": "vigente"
+"frescura": "demorado"
 },
 {
 "id": "electrodomesticos",
@@ -6124,7 +6124,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — IPMP",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "ipmp_agro",
@@ -6135,7 +6135,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — IPMP",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "ipmp_agro_interanual",
@@ -6146,7 +6146,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — IPMP",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "ipmp_agro_mensual",
@@ -6157,7 +6157,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — IPMP",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "ipmp_interanual",
@@ -6168,7 +6168,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — IPMP",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "ipmp_mensual",
@@ -6179,7 +6179,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — IPMP",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "ipp",
@@ -10380,7 +10380,7 @@
 "unidad": "pb",
 "frecuencia": "D",
 "fuente": "JP Morgan (EMBI) vía ArgentinaDatos",
-"ultimo_periodo": "2026-11-26",
+"ultimo_periodo": "2026-11-27",
 "frescura": "vigente"
 },
 {
@@ -10985,7 +10985,7 @@
 "unidad": "ars",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-11-27",
+"ultimo_periodo": "2026-11-30",
 "frescura": "vigente"
 },
 {
@@ -10996,7 +10996,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-11-27",
+"ultimo_periodo": "2026-11-30",
 "frescura": "vigente"
 },
 {
@@ -11007,7 +11007,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-11-27",
+"ultimo_periodo": "2026-11-30",
 "frescura": "vigente"
 },
 {
@@ -11018,7 +11018,7 @@
 "unidad": "ars",
 "frecuencia": "D",
 "fuente": "BNA vía ArgentinaDatos",
-"ultimo_periodo": "2026-11-27",
+"ultimo_periodo": "2026-11-30",
 "frescura": "vigente"
 },
 {
@@ -11029,7 +11029,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "BNA vía ArgentinaDatos",
-"ultimo_periodo": "2026-11-27",
+"ultimo_periodo": "2026-11-30",
 "frescura": "vigente"
 },
 {
@@ -11040,7 +11040,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "BNA vía ArgentinaDatos",
-"ultimo_periodo": "2026-11-27",
+"ultimo_periodo": "2026-11-30",
 "frescura": "vigente"
 },
 {
@@ -11051,7 +11051,7 @@
 "unidad": "ars",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-11-27",
+"ultimo_periodo": "2026-11-30",
 "frescura": "vigente"
 },
 {
@@ -11062,7 +11062,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-11-27",
+"ultimo_periodo": "2026-11-30",
 "frescura": "vigente"
 },
 {
@@ -11073,7 +11073,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-11-27",
+"ultimo_periodo": "2026-11-30",
 "frescura": "vigente"
 },
 {
@@ -11084,7 +11084,7 @@
 "unidad": "ars",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-11-27",
+"ultimo_periodo": "2026-11-30",
 "frescura": "vigente"
 },
 {
@@ -11106,7 +11106,7 @@
 "unidad": "ars",
 "frecuencia": "M",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -11205,7 +11205,7 @@
 "unidad": "ars",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-11-27",
+"ultimo_periodo": "2026-11-30",
 "frescura": "vigente"
 },
 {
@@ -11216,7 +11216,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-11-27",
+"ultimo_periodo": "2026-11-30",
 "frescura": "vigente"
 },
 {
@@ -11227,7 +11227,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-11-27",
+"ultimo_periodo": "2026-11-30",
 "frescura": "vigente"
 },
 {

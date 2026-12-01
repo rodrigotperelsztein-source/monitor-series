@@ -5,7 +5,7 @@
   "pagina": "https://www.redcame.org.ar/estadisticas-pyme/78/ndice-de-ventas-minoristas",
   "frecuencia": "M",
   "unidad": "%",
-  "sha256": "806462fe4e601baac871edd9b9a5ea4291e65a0e7ab80840cd9571ff7d455fb8",
+  "sha256": "92b10d50fc4f4eecc5b354ff7ea905181c54ad961c4caec9b6eae873538e078d",
   "columnas": {
     "minoristas_var_ia": {
       "nombre": "CAME, ventas minoristas pyme a precios constantes, var. % interanual",
@@ -19,10 +19,11 @@
     }
   },
   "informes_leidos": {
+    "ipip_var_ia 2026-10": "https://www.redcame.org.ar/prensa/574311247/la-produccion-industrial-pyme-bajo-47-en-el-mes-de-octubre",
     "ipip_var_ia 2026-09": "https://www.redcame.org.ar/prensa/574311213/la-produccion-industrial-pyme-bajo-24-en-el-mes-de-septiembre"
   },
-  "descargado": "2026-11-05T17:49:58Z",
-  "ultimo_periodo": "2026-09",
-  "observaciones": 97,
+  "descargado": "2026-12-01T22:50:17Z",
+  "ultimo_periodo": "2026-10",
+  "observaciones": 98,
   "original_guardado": null
 }

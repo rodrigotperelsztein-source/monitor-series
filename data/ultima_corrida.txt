@@ -48,7 +48,7 @@
 [electrodomesticos]
   sin cambios en el archivo
 [came]
-  archivo distinto pero mismos datos
+  actualizada: último período 2026-09 → 2026-10; valores revisados: 0
 [patentamientos]
   archivo distinto pero mismos datos
 [ipc]
@@ -82,7 +82,7 @@
 [gini]
   sin cambios en el archivo
 [comercio_exterior]
-  archivo distinto pero mismos datos
+  actualizada: último período 2026-10 → 2026-10; valores revisados: 16
 [comex_indices]
   sin cambios en el archivo
 [balanza_pagos]
@@ -90,12 +90,12 @@
 [balance_cambiario]
   sin cambios en el archivo
 [itcrm]
-  actualizada: último período 2026-11 → 2026-11-30; valores revisados: 0
+  sin cambios en el archivo
 [itcrm_mensual]
-  actualizada: último período 2026-10 → 2026-11; valores revisados: 0
+  sin cambios en el archivo
 [bcra]
-  actualizada: último período 2026-11 → 2026-12-01; valores revisados: 107
-  (tardó 72 s)
+  actualizada: último período 2026-12 → 2026-12-01; valores revisados: 104
+  (tardó 65 s)
 [imig]
   sin cambios en el archivo
 [recaudacion]
@@ -116,11 +116,11 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [biocombustibles]
   sin cambios en el archivo
 [petroleo]
-  actualizada: último período 2026-11 → 2026-11-30; valores revisados: 0
+  archivo distinto pero mismos datos
 [refinados]
-  actualizada: último período 2026-11 → 2026-11-30; valores revisados: 0
+  archivo distinto pero mismos datos
 [acciones_energia]
-  actualizada: último período 2026-11 → 2026-11-30; valores revisados: 0
+  archivo distinto pero mismos datos
 [cammesa_balance]
   sin cambios en el archivo
 [cammesa_diaria]
@@ -135,19 +135,15 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [accesos_internet]
   sin cambios en el archivo
 [camiones_puertos]
-  aviso: la página se titula 2026-10 pero sus filas son de 2026-11; se usa 2026-11.
-  aviso: 4 días sin dato en la fuente: ['2024-08-31', '2025-02-28', '2025-12-31', '2026-11-29']
-  aviso: en 1 días la suma por zonas no da el total: ['2026-10-27']
-  aviso: en 1 días la suma por productos no da el total: ['2024-09-26']
-  actualizada: último período 2026-11 → 2026-11-30; valores revisados: 0
+  sin cambios en el archivo
 [leche]
   sin cambios en el archivo
 [faena]
-  sin cambios en el archivo
+  actualizada: último período 2026-09 → 2026-10; valores revisados: 0
 [clima_amba]
-  actualizada: último período 2026-11 → 2026-11-24; valores revisados: 0
+  archivo distinto pero mismos datos
 [clima_amba_pronostico]
-  actualizada: último período 2026-12 → 2026-12-16; valores revisados: 346
+  actualizada: último período 2026-12 → 2026-12-16; valores revisados: 316
 [emae_letras_desest]
   sin cambios en las series de base
 [ipi_minero_desest]
@@ -167,7 +163,7 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [remuneraciones_provincias_real_desest]
   sin cambios en las series de base
 [bcra_mensual]
-  recalculada: último período 2026-10 → 2026-11
+  recalculada: último período 2026-11 → 2026-11
 [bcra_real]
   recalculada: último período 2026-10 → 2026-10
 [recaudacion_real]
@@ -175,11 +171,11 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [ventas_combustibles_desest]
   sin cambios en las series de base
 [petroleo_mensual]
-  recalculada: último período 2026-10 → 2026-10
+  sin cambios en las series de base
 [refinados_mensual]
-  recalculada: último período 2026-10 → 2026-10
+  sin cambios en las series de base
 [acciones_energia_mensual]
-  recalculada: último período 2026-10 → 2026-10
+  sin cambios en las series de base
 [cammesa_gu_actividad_mensual]
   sin cambios en las series de base
 [sube_mensual]
@@ -187,9 +183,9 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [sube_desest]
   sin cambios en las series de base
 [camiones_puertos_mensual]
-  recalculada: último período 2026-10 → 2026-11
+  sin cambios en las series de base
 [clima_amba_mensual]
-  recalculada: último período 2026-10 → 2026-10
+  sin cambios en las series de base
 [catálogo de Monitor Argy]
   1053 series
 [series de Monitor Argy (copia)]

@@ -5,7 +5,7 @@
   "pagina": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
   "frecuencia": "D",
   "unidad": "Dólares por barril",
-  "sha256": "a40635606cb244597ec72066cd734ca151010f107af4cd69b69cbd1dab708ecf",
+  "sha256": "b09a88e8bbf73fd3a680278d9b20b8fa36ca70110835a19c20db7ee285dc795f",
   "columnas": {
     "brent": {
       "nombre": "Petróleo Brent, precio spot FOB (Europa), cierre del día",
@@ -25,8 +25,8 @@
   },
   "fuente_ultimo_dia": "página diaria de la EIA",
   "planillas_hasta": "2026-11-24",
-  "descargado": "2026-11-30T15:42:46Z",
-  "ultimo_periodo": "2026-11-27",
-  "observaciones": 10246,
+  "descargado": "2026-12-01T16:42:01Z",
+  "ultimo_periodo": "2026-11-30",
+  "observaciones": 10247,
   "original_guardado": null
 }

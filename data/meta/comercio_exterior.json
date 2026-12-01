@@ -5,7 +5,7 @@
   "pagina": "https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-2-40",
   "frecuencia": "M",
   "unidad": "Millones de USD",
-  "sha256": "f7d9b48b3b55f47a3027f0863f0265fe15ef05c565949f5bdcfcf01b0ba66895",
+  "sha256": "f2519f01d6aaef5ee75ad2912a7bcd57476d39b416e5f94fee164be7ed833cac",
   "columnas": {
     "exportaciones": {
       "nombre": "Exportaciones de bienes (FOB)",

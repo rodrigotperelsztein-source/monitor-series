@@ -5,7 +5,7 @@
   "pagina": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
   "frecuencia": "D",
   "unidad": "Dólares por barril",
-  "sha256": "5db92cf6358bfc465712ac0fa78dbfa04d519b658b1002b24646aa1a965ff0c6",
+  "sha256": "e9a02782dfbc6cdbe24a63849c4f5bbcdc84c3dfac0e7b4b50773eddadcff2f3",
   "columnas": {
     "brent": {
       "nombre": "Petróleo Brent, precio spot FOB (Europa), cierre del día",

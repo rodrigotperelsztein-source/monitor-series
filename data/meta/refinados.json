@@ -5,7 +5,7 @@
   "pagina": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
   "frecuencia": "D",
   "unidad": "Dólares por galón",
-  "sha256": "c7b4cd91c5eb4d9ed8de431bb172bab1c08c5b25b46e383cf7e96bd50ab328c4",
+  "sha256": "bb3139eaa6db70191b8b7db62c650f7d2dc7811901dc49f880264cee10ca96fc",
   "columnas": {
     "nafta_nyh": {
       "nombre": "Nafta convencional regular, puerto de Nueva York, spot",

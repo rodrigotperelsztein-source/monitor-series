@@ -14,7 +14,7 @@ import pandas as pd
 
 from pipeline import actualizar as a
 from pipeline import indec_api
-from pipeline.fuentes import _api_indec, _fechas, camiones_puertos, deuda
+from pipeline.fuentes import _api_indec, _fechas, camiones_puertos, deuda, ventas_combustibles
 from pipeline.fuentes import _trimestral
 
 
@@ -90,6 +90,23 @@ class Horarios(unittest.TestCase):
         with mock.patch.object(a, "fecha_cambio", lambda fid: date(2026, 10, 24)):
             # 40 días sin novedades: el dato de octubre quedó sin bajar y no hay que esperar al 20 de diciembre.
             self.assertIn("ventas_combustibles", a.elegir(args, date(2026, 12, 3), cal, avisar=False))
+
+    def test_ventas_combustibles_cae_al_espejo(self):
+        """Si el sitio de Energía no responde, el archivo del mes sale del espejo más nuevo que exista."""
+        pedidas = []
+
+        def descargar(url, intentos=3, minimo=1000):
+            pedidas.append(url)
+            if "energia.gob.ar" in url or url.endswith(("_4.zip", "_3.zip")):
+                raise RuntimeError("no responde")
+            return b"zip"
+
+        url, contenido = ventas_combustibles._actual(descargar)
+        self.assertEqual(contenido, b"zip")
+        self.assertTrue(url.endswith("td_ventas_mercado_2.zip"), url)  # el más alto que baja bien
+        self.assertEqual(pedidas[0], ventas_combustibles.URL)  # Energía primero, el espejo después
+        # El nombre sin sufijo es el histórico 2010-2019: no puede entrar como archivo del mes.
+        self.assertNotIn("https://www.argentina.gob.ar/sites/default/files/td_ventas_mercado.zip", pedidas)
 
     def test_atrasos(self):
         cambios = {"bcra": date(2026, 11, 1), "ipc": date(2026, 10, 14), "electrodomesticos": date(2026, 8, 1)}

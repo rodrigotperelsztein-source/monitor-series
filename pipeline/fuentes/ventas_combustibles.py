@@ -3,7 +3,9 @@
 Fuente: Secretaría de Energía, "Refinación y comercialización de petróleo, gas y derivados
 (tablas dinámicas)", tabla "Ventas al mercado" (sistema SESCO, Resolución 1104/2004). Hay dos
 archivos: TD_ventas_mercado_2010_2019.zip (cerrado) y TD_ventas_mercado.zip (2020 en adelante,
-se actualiza una vez por mes).
+se actualiza una vez por mes). El sitio de Energía bloquea las IPs de datacenter y además se cayó
+entero en noviembre de 2026, así que el archivo del mes también se busca en los espejos de
+argentina.gob.ar (ver URL_ESPEJOS), que es otro servidor y se alcanza desde cualquier parte.
 
 Cada archivo es un Excel con una tabla dinámica conectada a la base de datos interna de la
 Secretaría (tabla sesconew.down_ventas), que no es accesible desde afuera. La tabla guarda una
@@ -48,6 +50,12 @@ _BASE = ("https://www.energia.gob.ar/contenidos/archivos/Reorganizacion/informac
          "mercado_hidrocarburos/tablas_dinamicas/dowstream/individuales/")
 URL = _BASE + "TD_ventas_mercado.zip"
 URL_HISTORIA = _BASE + "TD_ventas_mercado_2010_2019.zip"
+# Espejos en argentina.gob.ar, que es otro servidor y sí responde cuando energia.gob.ar se cae (pasó en
+# noviembre de 2026: el host estuvo semanas sin responder y el 2 de diciembre alguien subió el archivo acá).
+# Drupal numera las subidas sucesivas, así que se prueba del sufijo más alto al más bajo: el más nuevo gana.
+# El nombre sin sufijo NO sirve: es el histórico 2010-2019 de 2019.
+URL_ESPEJOS = [f"https://www.argentina.gob.ar/sites/default/files/td_ventas_mercado_{i}.zip"
+               for i in range(4, 0, -1)]
 EXTENSION = "zip"
 FRECUENCIA = "M"
 ORGANISMO = "Secretaría de Energía"
@@ -106,9 +114,25 @@ for _p in [*PRODUCTOS.values(), *GRUPOS]:
         COLUMNAS[f"{_p}_canal_{_cid}"] = Columna("", f"Ventas de {NOMBRE_PRODUCTO[_p]}, canal {_cn}, total del mercado")
 
 
+def _actual(descargar) -> tuple[str, bytes]:
+    """El archivo del mes, del sitio de Energía o, si no responde, del espejo más nuevo de argentina.gob.ar.
+
+    Solo puede entrar un archivo con los meses de 2020 en adelante: `leer` suma las filas de todos los que
+    recibe, así que dos copias del mismo período contarían doble. Se queda con el primero que baje bien.
+    """
+    # Un intento solo: si el host está caído, cada reintento son 60 s de timeout y el espejo está al lado.
+    for url, intentos in [(URL, 1), *[(e, 1) for e in URL_ESPEJOS]]:
+        try:
+            return url, descargar(url, intentos=intentos, minimo=1_000_000)
+        except Exception as e:  # noqa: BLE001  DescargaError vive en pipeline.actualizar (importarlo sería circular)
+            print(f"  sin suerte con {url.rsplit('/', 1)[1]}: {e}")
+    raise RuntimeError(f"No pude bajar el archivo de ventas ni de Energía ni de los {len(URL_ESPEJOS)} espejos.")
+
+
 def bajar(descargar, hoy: date) -> tuple[str, bytes]:
-    archivos = {"actual.zip": descargar(URL, minimo=1_000_000)}
-    urls = [URL]
+    url_actual, contenido = _actual(descargar)
+    archivos = {"actual.zip": contenido}
+    urls = [url_actual]
     # La historia 2010-2019 se vuelve a bajar si falta o si le faltan columnas (series nuevas).
     if not HISTORIA.exists() or not set(COLUMNAS) <= set(HISTORIA.open().readline().strip().split(",")):
         archivos["historia.zip"] = descargar(URL_HISTORIA, minimo=1_000_000)

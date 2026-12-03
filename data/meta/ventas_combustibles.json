@@ -1,11 +1,11 @@
 {
   "id": "ventas_combustibles",
   "nombre": "Ventas al mercado de gasoil y naftas (grados 2 y 3) por empresa",
-  "url": "https://www.energia.gob.ar/contenidos/archivos/Reorganizacion/informacion_del_mercado/mercado_hidrocarburos/tablas_dinamicas/dowstream/individuales/TD_ventas_mercado.zip",
+  "url": "https://www.argentina.gob.ar/sites/default/files/td_ventas_mercado_1.zip",
   "pagina": "https://www.argentina.gob.ar/economia/energia/hidrocarburos/refinacion-y-comercializacion-de-petroleo-gas-y-derivados-tablas-dinamicas",
   "frecuencia": "M",
   "unidad": "m³",
-  "sha256": "a043bccc374bccf4dbef7d300b55d71303005935fb94e526befd67606f45ce68",
+  "sha256": "9e4776b83a005107e35476a08341b2fe7da7c124904021302af37be69f8d4115",
   "columnas": {
     "gasoil_g2_ypf": {
       "nombre": "Ventas de gasoil grado 2 (común), YPF",
@@ -698,8 +698,8 @@
       "unidad": "m³"
     }
   },
-  "descargado": "2026-10-24T05:02:43Z",
-  "ultimo_periodo": "2026-09",
-  "observaciones": 201,
+  "descargado": "2026-12-03T19:57:30Z",
+  "ultimo_periodo": "2026-10",
+  "observaciones": 202,
   "original_guardado": null
 }

@@ -346,6 +346,13 @@ def fecha_cambio(fid: str) -> date | None:
 # descarga sigue andando, pero trae siempre lo mismo). Una fuente puede fijar el suyo con MAX_DIAS_SIN_NOVEDAD.
 TOLERANCIA_DIAS = {"D": 10, "M": 50, "Q": 130, "S": 220, "A": 420}
 
+# Días sin datos nuevos tras los cuales una fuente con ventana (DIAS_DEL_MES) se revisa todos los días, no solo
+# dentro de su ventana. La ventana ahorra descargas en los meses normales, pero si el organismo se atrasa (o su
+# sitio estuvo caído justo esos días) el dato puede aparecer fuera de ella y quedarse sin bajar hasta el mes
+# siguiente. Treinta y cinco días son más de un período mensual: en un mes normal nunca se llega. Una fuente
+# puede fijar el suyo con DIAS_PARA_INSISTIR.
+DIAS_PARA_INSISTIR = 35
+
 
 def atrasos(hoy: date) -> list[tuple[str, int, int]]:
     """(fuente, días sin novedades, días tolerados) de las fuentes que pasaron su tolerancia."""
@@ -634,12 +641,25 @@ def elegir(args, hoy: date, cal, avisar: bool = True, hora: str = "23:59") -> li
                 print(f"Publicaciones previstas hoy y todavía no descargadas: {', '.join(ids)}")
             else:
                 print(f"Hoy ({hoy:%d/%m/%Y}) no hay publicaciones pendientes de INDEC para estas series.")
-    # Fuentes que solo se revisan algunos días del mes (DIAS_DEL_MES), salvo que se pidan por nombre.
+    # Fuentes que solo se revisan algunos días del mes (DIAS_DEL_MES), salvo que se pidan por nombre o que ya
+    # hayan pasado su ventana sin traer nada: ahí se insiste todos los días hasta que el dato entre.
     if not args.fuentes:
-        fuera = [fid for fid in ids if hoy.day not in getattr(FUENTES[fid], "DIAS_DEL_MES", range(1, 32))]
+        fuera, insistiendo = [], []
+        for fid in ids:
+            if hoy.day in getattr(FUENTES[fid], "DIAS_DEL_MES", range(1, 32)):
+                continue
+            cambio = fecha_cambio(fid)
+            limite = getattr(FUENTES[fid], "DIAS_PARA_INSISTIR", DIAS_PARA_INSISTIR)
+            if cambio is None or (hoy - cambio).days > limite:
+                insistiendo.append(f"{fid} ({'nunca trajo datos' if cambio is None else f'{(hoy - cambio).days} días'})")
+            else:
+                fuera.append(fid)
         if avisar:
             for fid in fuera:
                 print(f"[{fid}]\n  no se revisa hoy (solo los días {FUENTES[fid].DIAS_DEL_MES.start} a fin de mes)")
+            if insistiendo:
+                print(f"Fuera de su ventana del mes pero sin datos nuevos hace tiempo, se revisan igual: "
+                      f"{', '.join(insistiendo)}")
         ids = [fid for fid in ids if fid not in fuera]
     return ids
 

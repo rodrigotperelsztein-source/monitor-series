@@ -80,6 +80,17 @@ class Horarios(unittest.TestCase):
         self.assertIn("ipc", despues)
         self.assertNotIn("bcra", despues)  # sin calendario: no entra en modo calendario
 
+    def test_ventana_del_mes_insiste_si_el_dato_se_atrasa(self):
+        """ventas_combustibles se revisa del 20 a fin de mes, salvo que haga más de 35 días que no trae nada."""
+        args = argparse.Namespace(fuentes=[], modo="completo")
+        cal = pd.DataFrame({"fecha": [], "titulo": []})
+        with mock.patch.object(a, "fecha_cambio", lambda fid: date(2026, 11, 24)):
+            self.assertIn("ventas_combustibles", a.elegir(args, date(2026, 11, 25), cal, avisar=False))  # en ventana
+            self.assertNotIn("ventas_combustibles", a.elegir(args, date(2026, 12, 3), cal, avisar=False))  # al día
+        with mock.patch.object(a, "fecha_cambio", lambda fid: date(2026, 10, 24)):
+            # 40 días sin novedades: el dato de octubre quedó sin bajar y no hay que esperar al 20 de diciembre.
+            self.assertIn("ventas_combustibles", a.elegir(args, date(2026, 12, 3), cal, avisar=False))
+
     def test_atrasos(self):
         cambios = {"bcra": date(2026, 11, 1), "ipc": date(2026, 10, 14), "electrodomesticos": date(2026, 8, 1)}
         with mock.patch.object(a, "fecha_cambio", lambda fid: cambios.get(fid)):

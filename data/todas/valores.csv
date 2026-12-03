@@ -759967,6 +759967,7 @@ fecha,id_serie,valor
 2026-11-27,petroleo.brent,99.910000
 2026-11-30,petroleo.brent,99.130000
 2026-12-01,petroleo.brent,98.280000
+2026-12-02,petroleo.brent,101.810000
 1987-05-20,petroleo.diferencial,-1.120000
 1987-05-21,petroleo.diferencial,-1.500000
 1987-05-22,petroleo.diferencial,-1.130000
@@ -768416,6 +768417,7 @@ fecha,id_serie,valor
 2026-11-27,petroleo.diferencial,16.470000
 2026-11-30,petroleo.diferencial,16.360000
 2026-12-01,petroleo.diferencial,11.560000
+2026-12-02,petroleo.diferencial,14.420000
 1986-01-02,petroleo.wti,25.560000
 1986-01-03,petroleo.wti,26.000000
 1986-01-06,petroleo.wti,26.530000
@@ -777972,6 +777974,7 @@ fecha,id_serie,valor
 2026-11-27,petroleo.wti,83.440000
 2026-11-30,petroleo.wti,82.770000
 2026-12-01,petroleo.wti,86.720000
+2026-12-02,petroleo.wti,87.390000
 1987-05-01,petroleo_mensual.brent,18.580000
 1987-06-01,petroleo_mensual.brent,18.860476
 1987-07-01,petroleo_mensual.brent,19.856522
@@ -802419,6 +802422,7 @@ fecha,id_serie,valor
 2026-11-27,refinados.gasoil_nyh,3.827000
 2026-11-30,refinados.gasoil_nyh,3.739000
 2026-12-01,refinados.gasoil_nyh,3.824000
+2026-12-02,refinados.gasoil_nyh,3.830000
 2006-06-14,refinados.gasoil_usgc,2.152000
 2006-06-15,refinados.gasoil_usgc,2.145000
 2006-06-16,refinados.gasoil_usgc,2.085000
@@ -807552,6 +807556,7 @@ fecha,id_serie,valor
 2026-11-27,refinados.gasoil_usgc,3.649000
 2026-11-30,refinados.gasoil_usgc,3.562000
 2026-12-01,refinados.gasoil_usgc,3.737000
+2026-12-02,refinados.gasoil_usgc,3.610000
 1986-06-02,refinados.ho_nyh,0.402000
 1986-06-03,refinados.ho_nyh,0.393000
 1986-06-04,refinados.ho_nyh,0.378000
@@ -816391,6 +816396,7 @@ fecha,id_serie,valor
 2026-11-27,refinados.ho_nyh,3.627000
 2026-11-30,refinados.ho_nyh,3.539000
 2026-12-01,refinados.ho_nyh,3.654000
+2026-12-02,refinados.ho_nyh,3.660000
 2026-10-20,refinados.ho_usgc,4.780000
 2026-10-21,refinados.ho_usgc,4.640000
 2026-10-22,refinados.ho_usgc,4.800000
@@ -816419,6 +816425,7 @@ fecha,id_serie,valor
 2026-11-27,refinados.ho_usgc,3.560000
 2026-11-30,refinados.ho_usgc,3.480000
 2026-12-01,refinados.ho_usgc,3.650000
+2026-12-02,refinados.ho_usgc,3.600000
 1986-06-02,refinados.nafta_nyh,0.468000
 1986-06-03,refinados.nafta_nyh,0.436000
 1986-06-04,refinados.nafta_nyh,0.418000
@@ -831268,6 +831275,7 @@ fecha,id_serie,valor
 2026-11-27,refinados.nafta_rbob_la,2.774000
 2026-11-30,refinados.nafta_rbob_la,2.740000
 2026-12-01,refinados.nafta_rbob_la,2.977000
+2026-12-02,refinados.nafta_rbob_la,3.020000
 2026-10-20,refinados.nafta_rbob_nyh,3.230000
 2026-10-21,refinados.nafta_rbob_nyh,3.250000
 2026-10-22,refinados.nafta_rbob_nyh,3.280000
@@ -831296,6 +831304,7 @@ fecha,id_serie,valor
 2026-11-27,refinados.nafta_rbob_nyh,2.470000
 2026-11-30,refinados.nafta_rbob_nyh,2.430000
 2026-12-01,refinados.nafta_rbob_nyh,2.560000
+2026-12-02,refinados.nafta_rbob_nyh,2.600000
 2026-10-20,refinados.nafta_rbob_usgc,3.070000
 2026-10-21,refinados.nafta_rbob_usgc,3.040000
 2026-10-22,refinados.nafta_rbob_usgc,3.060000
@@ -831324,6 +831333,7 @@ fecha,id_serie,valor
 2026-11-27,refinados.nafta_rbob_usgc,2.380000
 2026-11-30,refinados.nafta_rbob_usgc,2.350000
 2026-12-01,refinados.nafta_rbob_usgc,2.450000
+2026-12-02,refinados.nafta_rbob_usgc,2.470000
 1986-06-02,refinados.nafta_usgc,0.445000
 1986-06-03,refinados.nafta_usgc,0.418000
 1986-06-04,refinados.nafta_usgc,0.398000

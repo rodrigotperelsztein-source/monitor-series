@@ -5,7 +5,7 @@
   "pagina": "https://www.afcp.org.ar/despacho-mensual",
   "frecuencia": "M",
   "unidad": "Miles de toneladas",
-  "sha256": "cdbfc6791ad1dedbf12095ebc04e86d299ccd21fd2ac6667bc7ef4b551c8d4c6",
+  "sha256": "832ce3ae6c197f2d90b0cbec3cce10d11425ff96abd1b694bda1371bd5cc8634",
   "columnas": {
     "despacho": {
       "nombre": "Despacho de cemento al mercado interno",
@@ -23,8 +23,8 @@
       "unidad": "Miles de toneladas"
     }
   },
-  "descargado": "2026-11-06T18:01:30Z",
+  "descargado": "2026-12-04T01:31:17Z",
   "ultimo_periodo": "2026-10",
   "observaciones": 394,
-  "original_guardado": "data/raw/cemento/2026-11-06_f53fd642.csv"
+  "original_guardado": "data/raw/cemento/2026-12-04_832ce3ae.csv"
 }

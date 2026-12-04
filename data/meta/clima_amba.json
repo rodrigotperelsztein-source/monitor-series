@@ -5,7 +5,7 @@
   "pagina": "https://open-meteo.com/en/docs/historical-weather-api",
   "frecuencia": "D",
   "unidad": "°C y mm",
-  "sha256": "613fcfb110134a95d83957ecff9bbaa0f05fd4832ed89152eff7622a731cdf09",
+  "sha256": "2962ff41b05119cc8650139e63db1008df8e8790254338540328ac8892c8fdce",
   "columnas": {
     "caba_tmax": {
       "nombre": "Temperatura máxima (CABA)",
@@ -108,8 +108,8 @@
       "unidad": "mm"
     }
   },
-  "descargado": "2026-12-03T03:59:41Z",
-  "ultimo_periodo": "2026-11-26",
-  "observaciones": 756,
+  "descargado": "2026-12-04T01:31:17Z",
+  "ultimo_periodo": "2026-11-27",
+  "observaciones": 757,
   "original_guardado": null
 }

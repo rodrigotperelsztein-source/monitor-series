@@ -32,7 +32,7 @@
 [acero]
   sin cambios en el archivo
 [cemento]
-  actualizada: último período 2026-10 → 2026-10; valores revisados: 1
+  sin cambios en el archivo
 [construya]
   sin cambios en el archivo
 [supermercados]
@@ -86,12 +86,12 @@
 [balance_cambiario]
   sin cambios en el archivo
 [itcrm]
-  actualizada: último período 2026-12 → 2026-12-03; valores revisados: 0
+  sin cambios en el archivo
 [itcrm_mensual]
-  archivo distinto pero mismos datos
+  sin cambios en el archivo
 [bcra]
-  archivo distinto pero mismos datos
-  (tardó 54 s)
+  actualizada: último período 2026-12 → 2026-12-04; valores revisados: 0
+  (tardó 49 s)
 [imig]
   sin cambios en el archivo
 [recaudacion]
@@ -116,7 +116,7 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [refinados]
   archivo distinto pero mismos datos
 [acciones_energia]
-  archivo distinto pero mismos datos
+  actualizada: último período 2026-12 → 2026-12-03; valores revisados: 0
 [cammesa_balance]
   sin cambios en el archivo
 [cammesa_diaria]
@@ -137,9 +137,9 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [faena]
   sin cambios en el archivo
 [clima_amba]
-  actualizada: último período 2026-11 → 2026-11-27; valores revisados: 0
+  archivo distinto pero mismos datos
 [clima_amba_pronostico]
-  actualizada: último período 2026-12 → 2026-12-18; valores revisados: 370
+  actualizada: último período 2026-12 → 2026-12-19; valores revisados: 25
 [emae_letras_desest]
   sin cambios en las series de base
 [ipi_minero_desest]
@@ -159,7 +159,7 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [remuneraciones_provincias_real_desest]
   sin cambios en las series de base
 [bcra_mensual]
-  sin cambios en las series de base
+  recalculada: último período 2026-11 → 2026-11
 [bcra_real]
   sin cambios en las series de base
 [recaudacion_real]
@@ -171,7 +171,7 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [refinados_mensual]
   sin cambios en las series de base
 [acciones_energia_mensual]
-  sin cambios en las series de base
+  recalculada: último período 2026-11 → 2026-11
 [cammesa_gu_actividad_mensual]
   sin cambios en las series de base
 [sube_mensual]
@@ -181,7 +181,7 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [camiones_puertos_mensual]
   sin cambios en las series de base
 [clima_amba_mensual]
-  recalculada: último período 2026-10 → 2026-10
+  sin cambios en las series de base
 [catálogo de Monitor Argy]
   1053 series
 [series de Monitor Argy (copia)]

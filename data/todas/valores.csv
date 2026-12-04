@@ -2848,6 +2848,7 @@ fecha,id_serie,valor
 2026-11-30,acciones_energia.pampa,64.950000
 2026-12-01,acciones_energia.pampa,63.540000
 2026-12-02,acciones_energia.pampa,63.370000
+2026-12-03,acciones_energia.pampa,61.710000
 2016-10-28,acciones_energia.tgs,7.164200
 2016-10-31,acciones_energia.tgs,6.981300
 2016-11-01,acciones_energia.tgs,6.875400
@@ -5385,6 +5386,7 @@ fecha,id_serie,valor
 2026-11-30,acciones_energia.tgs,20.960000
 2026-12-01,acciones_energia.tgs,21.000000
 2026-12-02,acciones_energia.tgs,20.670000
+2026-12-03,acciones_energia.tgs,20.270000
 2019-07-26,acciones_energia.vista,9.100000
 2019-07-29,acciones_energia.vista,10.000000
 2019-07-30,acciones_energia.vista,10.100000
@@ -7234,6 +7236,7 @@ fecha,id_serie,valor
 2026-11-30,acciones_energia.vista,51.930000
 2026-12-01,acciones_energia.vista,52.860000
 2026-12-02,acciones_energia.vista,53.240000
+2026-12-03,acciones_energia.vista,50.950000
 2016-10-28,acciones_energia.ypf,17.770000
 2016-10-31,acciones_energia.ypf,17.760000
 2016-11-01,acciones_energia.ypf,17.380000
@@ -9771,6 +9774,7 @@ fecha,id_serie,valor
 2026-11-30,acciones_energia.ypf,33.110000
 2026-12-01,acciones_energia.ypf,34.490000
 2026-12-02,acciones_energia.ypf,34.120000
+2026-12-03,acciones_energia.ypf,32.480000
 2016-10-01,acciones_energia_mensual.pampa,34.070000
 2016-11-01,acciones_energia_mensual.pampa,34.930000
 2016-12-01,acciones_energia_mensual.pampa,34.810000
@@ -22312,6 +22316,7 @@ fecha,id_serie,valor
 2026-12-01,bcra.banda_inferior,697.940000
 2026-12-02,bcra.banda_inferior,697.440000
 2026-12-03,bcra.banda_inferior,696.940000
+2026-12-04,bcra.banda_inferior,696.440000
 2025-04-14,bcra.banda_superior,1400.000000
 2025-04-15,bcra.banda_superior,1400.460000
 2025-04-16,bcra.banda_superior,1400.930000
@@ -22707,6 +22712,7 @@ fecha,id_serie,valor
 2026-12-01,bcra.banda_superior,1990.510000
 2026-12-02,bcra.banda_superior,1991.910000
 2026-12-03,bcra.banda_superior,1993.310000
+2026-12-04,bcra.banda_superior,1994.710000
 1996-01-02,bcra.base_monetaria,13069.000000
 1996-01-03,bcra.base_monetaria,12970.000000
 1996-01-04,bcra.base_monetaria,13034.000000
@@ -46994,6 +47000,7 @@ fecha,id_serie,valor
 2026-12-01,bcra.cer,880.857578
 2026-12-02,bcra.cer,881.496769
 2026-12-03,bcra.cer,882.136424
+2026-12-04,bcra.cer,882.776543
 1996-01-02,bcra.circulacion_monetaria,13069.000000
 1996-01-03,bcra.circulacion_monetaria,12970.000000
 1996-01-04,bcra.circulacion_monetaria,13034.000000
@@ -127257,6 +127264,7 @@ fecha,id_serie,valor
 2026-12-01,bcra.icl,37.900000
 2026-12-02,bcra.icl,37.920000
 2026-12-03,bcra.icl,37.950000
+2026-12-04,bcra.icl,37.970000
 2002-12-31,bcra.m2,47874.740000
 2003-01-02,bcra.m2,47347.040000
 2003-01-03,bcra.m2,47206.850000
@@ -245450,6 +245458,7 @@ fecha,id_serie,valor
 2026-12-01,bcra.uva,2222.840000
 2026-12-02,bcra.uva,2224.450000
 2026-12-03,bcra.uva,2226.070000
+2026-12-04,bcra.uva,2227.680000
 2025-04-01,bcra_mensual.banda_inferior,997.173636
 2025-05-01,bcra_mensual.banda_inferior,988.843500
 2025-06-01,bcra_mensual.banda_inferior,979.464737
@@ -351712,7 +351721,6 @@ fecha,id_serie,valor
 2026-08-01,clima_amba_mensual.sur_tmin,7.350000
 2026-09-01,clima_amba_mensual.sur_tmin,8.630000
 2026-10-01,clima_amba_mensual.sur_tmin,11.170000
-2026-12-03,clima_amba_pronostico.amba_lluvia,0.000000
 2026-12-04,clima_amba_pronostico.amba_lluvia,0.000000
 2026-12-05,clima_amba_pronostico.amba_lluvia,0.010000
 2026-12-06,clima_amba_pronostico.amba_lluvia,2.330000
@@ -351728,13 +351736,12 @@ fecha,id_serie,valor
 2026-12-16,clima_amba_pronostico.amba_lluvia,1.620000
 2026-12-17,clima_amba_pronostico.amba_lluvia,2.770000
 2026-12-18,clima_amba_pronostico.amba_lluvia,0.670000
-2026-12-03,clima_amba_pronostico.amba_prob_lluvia,0.000000
 2026-12-04,clima_amba_pronostico.amba_prob_lluvia,0.000000
-2026-12-05,clima_amba_pronostico.amba_prob_lluvia,10.680000
-2026-12-06,clima_amba_pronostico.amba_prob_lluvia,35.450000
-2026-12-07,clima_amba_pronostico.amba_prob_lluvia,14.110000
-2026-12-08,clima_amba_pronostico.amba_prob_lluvia,15.020000
-2026-12-09,clima_amba_pronostico.amba_prob_lluvia,76.500000
+2026-12-05,clima_amba_pronostico.amba_prob_lluvia,16.390000
+2026-12-06,clima_amba_pronostico.amba_prob_lluvia,32.230000
+2026-12-07,clima_amba_pronostico.amba_prob_lluvia,11.550000
+2026-12-08,clima_amba_pronostico.amba_prob_lluvia,22.430000
+2026-12-09,clima_amba_pronostico.amba_prob_lluvia,73.820000
 2026-12-10,clima_amba_pronostico.amba_prob_lluvia,36.020000
 2026-12-11,clima_amba_pronostico.amba_prob_lluvia,31.840000
 2026-12-12,clima_amba_pronostico.amba_prob_lluvia,38.680000
@@ -351744,7 +351751,7 @@ fecha,id_serie,valor
 2026-12-16,clima_amba_pronostico.amba_prob_lluvia,19.320000
 2026-12-17,clima_amba_pronostico.amba_prob_lluvia,22.480000
 2026-12-18,clima_amba_pronostico.amba_prob_lluvia,19.320000
-2026-12-03,clima_amba_pronostico.amba_tmax,23.600000
+2026-12-19,clima_amba_pronostico.amba_prob_lluvia,20.500000
 2026-12-04,clima_amba_pronostico.amba_tmax,28.520000
 2026-12-05,clima_amba_pronostico.amba_tmax,30.200000
 2026-12-06,clima_amba_pronostico.amba_tmax,30.490000
@@ -351760,7 +351767,6 @@ fecha,id_serie,valor
 2026-12-16,clima_amba_pronostico.amba_tmax,27.060000
 2026-12-17,clima_amba_pronostico.amba_tmax,27.580000
 2026-12-18,clima_amba_pronostico.amba_tmax,31.080000
-2026-12-03,clima_amba_pronostico.amba_tmed,16.640000
 2026-12-04,clima_amba_pronostico.amba_tmed,21.310000
 2026-12-05,clima_amba_pronostico.amba_tmed,24.010000
 2026-12-06,clima_amba_pronostico.amba_tmed,24.810000
@@ -351776,7 +351782,6 @@ fecha,id_serie,valor
 2026-12-16,clima_amba_pronostico.amba_tmed,22.100000
 2026-12-17,clima_amba_pronostico.amba_tmed,22.180000
 2026-12-18,clima_amba_pronostico.amba_tmed,23.790000
-2026-12-03,clima_amba_pronostico.amba_tmin,8.590000
 2026-12-04,clima_amba_pronostico.amba_tmin,13.200000
 2026-12-05,clima_amba_pronostico.amba_tmin,16.450000
 2026-12-06,clima_amba_pronostico.amba_tmin,19.650000
@@ -351792,7 +351797,6 @@ fecha,id_serie,valor
 2026-12-16,clima_amba_pronostico.amba_tmin,17.380000
 2026-12-17,clima_amba_pronostico.amba_tmin,16.990000
 2026-12-18,clima_amba_pronostico.amba_tmin,18.540000
-2026-12-03,clima_amba_pronostico.caba_lluvia,0.000000
 2026-12-04,clima_amba_pronostico.caba_lluvia,0.000000
 2026-12-05,clima_amba_pronostico.caba_lluvia,0.000000
 2026-12-06,clima_amba_pronostico.caba_lluvia,2.800000
@@ -351808,13 +351812,12 @@ fecha,id_serie,valor
 2026-12-16,clima_amba_pronostico.caba_lluvia,1.500000
 2026-12-17,clima_amba_pronostico.caba_lluvia,5.100000
 2026-12-18,clima_amba_pronostico.caba_lluvia,0.350000
-2026-12-03,clima_amba_pronostico.caba_prob_lluvia,0.000000
 2026-12-04,clima_amba_pronostico.caba_prob_lluvia,0.000000
-2026-12-05,clima_amba_pronostico.caba_prob_lluvia,11.250000
-2026-12-06,clima_amba_pronostico.caba_prob_lluvia,30.000000
-2026-12-07,clima_amba_pronostico.caba_prob_lluvia,17.500000
-2026-12-08,clima_amba_pronostico.caba_prob_lluvia,14.500000
-2026-12-09,clima_amba_pronostico.caba_prob_lluvia,75.750000
+2026-12-05,clima_amba_pronostico.caba_prob_lluvia,16.000000
+2026-12-06,clima_amba_pronostico.caba_prob_lluvia,30.250000
+2026-12-07,clima_amba_pronostico.caba_prob_lluvia,13.750000
+2026-12-08,clima_amba_pronostico.caba_prob_lluvia,20.000000
+2026-12-09,clima_amba_pronostico.caba_prob_lluvia,72.750000
 2026-12-10,clima_amba_pronostico.caba_prob_lluvia,39.500000
 2026-12-11,clima_amba_pronostico.caba_prob_lluvia,28.750000
 2026-12-12,clima_amba_pronostico.caba_prob_lluvia,36.000000
@@ -351824,7 +351827,7 @@ fecha,id_serie,valor
 2026-12-16,clima_amba_pronostico.caba_prob_lluvia,20.500000
 2026-12-17,clima_amba_pronostico.caba_prob_lluvia,21.000000
 2026-12-18,clima_amba_pronostico.caba_prob_lluvia,19.500000
-2026-12-03,clima_amba_pronostico.caba_tmax,24.400000
+2026-12-19,clima_amba_pronostico.caba_prob_lluvia,17.000000
 2026-12-04,clima_amba_pronostico.caba_tmax,29.450000
 2026-12-05,clima_amba_pronostico.caba_tmax,30.700000
 2026-12-06,clima_amba_pronostico.caba_tmax,31.120000
@@ -351840,7 +351843,6 @@ fecha,id_serie,valor
 2026-12-16,clima_amba_pronostico.caba_tmax,26.920000
 2026-12-17,clima_amba_pronostico.caba_tmax,27.180000
 2026-12-18,clima_amba_pronostico.caba_tmax,28.850000
-2026-12-03,clima_amba_pronostico.caba_tmed,17.770000
 2026-12-04,clima_amba_pronostico.caba_tmed,23.020000
 2026-12-05,clima_amba_pronostico.caba_tmed,25.550000
 2026-12-06,clima_amba_pronostico.caba_tmed,26.320000
@@ -351856,7 +351858,6 @@ fecha,id_serie,valor
 2026-12-16,clima_amba_pronostico.caba_tmed,22.800000
 2026-12-17,clima_amba_pronostico.caba_tmed,22.520000
 2026-12-18,clima_amba_pronostico.caba_tmed,23.920000
-2026-12-03,clima_amba_pronostico.caba_tmin,9.680000
 2026-12-04,clima_amba_pronostico.caba_tmin,14.950000
 2026-12-05,clima_amba_pronostico.caba_tmin,19.350000
 2026-12-06,clima_amba_pronostico.caba_tmin,22.380000
@@ -351872,7 +351873,6 @@ fecha,id_serie,valor
 2026-12-16,clima_amba_pronostico.caba_tmin,19.270000
 2026-12-17,clima_amba_pronostico.caba_tmin,17.920000
 2026-12-18,clima_amba_pronostico.caba_tmin,20.020000
-2026-12-03,clima_amba_pronostico.norte_lluvia,0.000000
 2026-12-04,clima_amba_pronostico.norte_lluvia,0.000000
 2026-12-05,clima_amba_pronostico.norte_lluvia,0.020000
 2026-12-06,clima_amba_pronostico.norte_lluvia,0.980000
@@ -351888,13 +351888,12 @@ fecha,id_serie,valor
 2026-12-16,clima_amba_pronostico.norte_lluvia,0.880000
 2026-12-17,clima_amba_pronostico.norte_lluvia,1.980000
 2026-12-18,clima_amba_pronostico.norte_lluvia,0.240000
-2026-12-03,clima_amba_pronostico.norte_prob_lluvia,0.000000
 2026-12-04,clima_amba_pronostico.norte_prob_lluvia,0.000000
-2026-12-05,clima_amba_pronostico.norte_prob_lluvia,15.920000
-2026-12-06,clima_amba_pronostico.norte_prob_lluvia,25.230000
-2026-12-07,clima_amba_pronostico.norte_prob_lluvia,15.540000
-2026-12-08,clima_amba_pronostico.norte_prob_lluvia,15.920000
-2026-12-09,clima_amba_pronostico.norte_prob_lluvia,77.460000
+2026-12-05,clima_amba_pronostico.norte_prob_lluvia,23.150000
+2026-12-06,clima_amba_pronostico.norte_prob_lluvia,29.310000
+2026-12-07,clima_amba_pronostico.norte_prob_lluvia,6.770000
+2026-12-08,clima_amba_pronostico.norte_prob_lluvia,23.000000
+2026-12-09,clima_amba_pronostico.norte_prob_lluvia,74.380000
 2026-12-10,clima_amba_pronostico.norte_prob_lluvia,35.460000
 2026-12-11,clima_amba_pronostico.norte_prob_lluvia,31.080000
 2026-12-12,clima_amba_pronostico.norte_prob_lluvia,35.310000
@@ -351904,7 +351903,7 @@ fecha,id_serie,valor
 2026-12-16,clima_amba_pronostico.norte_prob_lluvia,18.150000
 2026-12-17,clima_amba_pronostico.norte_prob_lluvia,20.310000
 2026-12-18,clima_amba_pronostico.norte_prob_lluvia,18.080000
-2026-12-03,clima_amba_pronostico.norte_tmax,23.780000
+2026-12-19,clima_amba_pronostico.norte_prob_lluvia,21.920000
 2026-12-04,clima_amba_pronostico.norte_tmax,28.340000
 2026-12-05,clima_amba_pronostico.norte_tmax,30.080000
 2026-12-06,clima_amba_pronostico.norte_tmax,30.720000
@@ -351920,7 +351919,6 @@ fecha,id_serie,valor
 2026-12-16,clima_amba_pronostico.norte_tmax,27.150000
 2026-12-17,clima_amba_pronostico.norte_tmax,27.420000
 2026-12-18,clima_amba_pronostico.norte_tmax,32.070000
-2026-12-03,clima_amba_pronostico.norte_tmed,16.850000
 2026-12-04,clima_amba_pronostico.norte_tmed,20.740000
 2026-12-05,clima_amba_pronostico.norte_tmed,23.400000
 2026-12-06,clima_amba_pronostico.norte_tmed,24.730000
@@ -351936,7 +351934,6 @@ fecha,id_serie,valor
 2026-12-16,clima_amba_pronostico.norte_tmed,22.180000
 2026-12-17,clima_amba_pronostico.norte_tmed,22.380000
 2026-12-18,clima_amba_pronostico.norte_tmed,24.380000
-2026-12-03,clima_amba_pronostico.norte_tmin,9.060000
 2026-12-04,clima_amba_pronostico.norte_tmin,12.350000
 2026-12-05,clima_amba_pronostico.norte_tmin,15.480000
 2026-12-06,clima_amba_pronostico.norte_tmin,19.130000
@@ -351952,7 +351949,6 @@ fecha,id_serie,valor
 2026-12-16,clima_amba_pronostico.norte_tmin,17.420000
 2026-12-17,clima_amba_pronostico.norte_tmin,17.310000
 2026-12-18,clima_amba_pronostico.norte_tmin,18.650000
-2026-12-03,clima_amba_pronostico.oeste_lluvia,0.000000
 2026-12-04,clima_amba_pronostico.oeste_lluvia,0.000000
 2026-12-05,clima_amba_pronostico.oeste_lluvia,0.010000
 2026-12-06,clima_amba_pronostico.oeste_lluvia,1.800000
@@ -351968,13 +351964,12 @@ fecha,id_serie,valor
 2026-12-16,clima_amba_pronostico.oeste_lluvia,2.020000
 2026-12-17,clima_amba_pronostico.oeste_lluvia,2.670000
 2026-12-18,clima_amba_pronostico.oeste_lluvia,0.810000
-2026-12-03,clima_amba_pronostico.oeste_prob_lluvia,0.000000
 2026-12-04,clima_amba_pronostico.oeste_prob_lluvia,0.000000
-2026-12-05,clima_amba_pronostico.oeste_prob_lluvia,11.640000
-2026-12-06,clima_amba_pronostico.oeste_prob_lluvia,34.180000
-2026-12-07,clima_amba_pronostico.oeste_prob_lluvia,11.000000
-2026-12-08,clima_amba_pronostico.oeste_prob_lluvia,16.730000
-2026-12-09,clima_amba_pronostico.oeste_prob_lluvia,77.180000
+2026-12-05,clima_amba_pronostico.oeste_prob_lluvia,19.450000
+2026-12-06,clima_amba_pronostico.oeste_prob_lluvia,31.360000
+2026-12-07,clima_amba_pronostico.oeste_prob_lluvia,8.820000
+2026-12-08,clima_amba_pronostico.oeste_prob_lluvia,24.000000
+2026-12-09,clima_amba_pronostico.oeste_prob_lluvia,74.640000
 2026-12-10,clima_amba_pronostico.oeste_prob_lluvia,33.820000
 2026-12-11,clima_amba_pronostico.oeste_prob_lluvia,33.820000
 2026-12-12,clima_amba_pronostico.oeste_prob_lluvia,39.180000
@@ -351984,7 +351979,7 @@ fecha,id_serie,valor
 2026-12-16,clima_amba_pronostico.oeste_prob_lluvia,17.270000
 2026-12-17,clima_amba_pronostico.oeste_prob_lluvia,21.820000
 2026-12-18,clima_amba_pronostico.oeste_prob_lluvia,18.910000
-2026-12-03,clima_amba_pronostico.oeste_tmax,23.610000
+2026-12-19,clima_amba_pronostico.oeste_prob_lluvia,21.000000
 2026-12-04,clima_amba_pronostico.oeste_tmax,28.520000
 2026-12-05,clima_amba_pronostico.oeste_tmax,30.400000
 2026-12-06,clima_amba_pronostico.oeste_tmax,30.820000
@@ -352000,7 +351995,6 @@ fecha,id_serie,valor
 2026-12-16,clima_amba_pronostico.oeste_tmax,27.680000
 2026-12-17,clima_amba_pronostico.oeste_tmax,28.570000
 2026-12-18,clima_amba_pronostico.oeste_tmax,31.850000
-2026-12-03,clima_amba_pronostico.oeste_tmed,16.550000
 2026-12-04,clima_amba_pronostico.oeste_tmed,21.000000
 2026-12-05,clima_amba_pronostico.oeste_tmed,23.890000
 2026-12-06,clima_amba_pronostico.oeste_tmed,24.870000
@@ -352016,7 +352010,6 @@ fecha,id_serie,valor
 2026-12-16,clima_amba_pronostico.oeste_tmed,22.300000
 2026-12-17,clima_amba_pronostico.oeste_tmed,22.510000
 2026-12-18,clima_amba_pronostico.oeste_tmed,23.850000
-2026-12-03,clima_amba_pronostico.oeste_tmin,8.540000
 2026-12-04,clima_amba_pronostico.oeste_tmin,12.400000
 2026-12-05,clima_amba_pronostico.oeste_tmin,15.680000
 2026-12-06,clima_amba_pronostico.oeste_tmin,20.020000
@@ -352032,7 +352025,6 @@ fecha,id_serie,valor
 2026-12-16,clima_amba_pronostico.oeste_tmin,17.250000
 2026-12-17,clima_amba_pronostico.oeste_tmin,16.720000
 2026-12-18,clima_amba_pronostico.oeste_tmin,18.250000
-2026-12-03,clima_amba_pronostico.sur_lluvia,0.000000
 2026-12-04,clima_amba_pronostico.sur_lluvia,0.000000
 2026-12-05,clima_amba_pronostico.sur_lluvia,0.010000
 2026-12-06,clima_amba_pronostico.sur_lluvia,3.670000
@@ -352048,13 +352040,12 @@ fecha,id_serie,valor
 2026-12-16,clima_amba_pronostico.sur_lluvia,1.990000
 2026-12-17,clima_amba_pronostico.sur_lluvia,2.890000
 2026-12-18,clima_amba_pronostico.sur_lluvia,1.010000
-2026-12-03,clima_amba_pronostico.sur_prob_lluvia,0.000000
 2026-12-04,clima_amba_pronostico.sur_prob_lluvia,0.000000
-2026-12-05,clima_amba_pronostico.sur_prob_lluvia,5.620000
-2026-12-06,clima_amba_pronostico.sur_prob_lluvia,46.000000
-2026-12-07,clima_amba_pronostico.sur_prob_lluvia,14.250000
-2026-12-08,clima_amba_pronostico.sur_prob_lluvia,13.250000
-2026-12-09,clima_amba_pronostico.sur_prob_lluvia,75.440000
+2026-12-05,clima_amba_pronostico.sur_prob_lluvia,8.880000
+2026-12-06,clima_amba_pronostico.sur_prob_lluvia,35.690000
+2026-12-07,clima_amba_pronostico.sur_prob_lluvia,16.750000
+2026-12-08,clima_amba_pronostico.sur_prob_lluvia,21.500000
+2026-12-09,clima_amba_pronostico.sur_prob_lluvia,73.060000
 2026-12-10,clima_amba_pronostico.sur_prob_lluvia,37.120000
 2026-12-11,clima_amba_pronostico.sur_prob_lluvia,31.880000
 2026-12-12,clima_amba_pronostico.sur_prob_lluvia,41.750000
@@ -352064,7 +352055,7 @@ fecha,id_serie,valor
 2026-12-16,clima_amba_pronostico.sur_prob_lluvia,21.380000
 2026-12-17,clima_amba_pronostico.sur_prob_lluvia,25.060000
 2026-12-18,clima_amba_pronostico.sur_prob_lluvia,20.560000
-2026-12-03,clima_amba_pronostico.sur_tmax,23.260000
+2026-12-19,clima_amba_pronostico.sur_prob_lluvia,19.880000
 2026-12-04,clima_amba_pronostico.sur_tmax,28.450000
 2026-12-05,clima_amba_pronostico.sur_tmax,30.040000
 2026-12-06,clima_amba_pronostico.sur_tmax,29.910000
@@ -352080,7 +352071,6 @@ fecha,id_serie,valor
 2026-12-16,clima_amba_pronostico.sur_tmax,26.590000
 2026-12-17,clima_amba_pronostico.sur_tmax,27.140000
 2026-12-18,clima_amba_pronostico.sur_tmax,30.310000
-2026-12-03,clima_amba_pronostico.sur_tmed,16.240000
 2026-12-04,clima_amba_pronostico.sur_tmed,21.570000
 2026-12-05,clima_amba_pronostico.sur_tmed,24.210000
 2026-12-06,clima_amba_pronostico.sur_tmed,24.450000
@@ -352096,7 +352086,6 @@ fecha,id_serie,valor
 2026-12-16,clima_amba_pronostico.sur_tmed,21.720000
 2026-12-17,clima_amba_pronostico.sur_tmed,21.720000
 2026-12-18,clima_amba_pronostico.sur_tmed,23.240000
-2026-12-03,clima_amba_pronostico.sur_tmin,7.960000
 2026-12-04,clima_amba_pronostico.sur_tmin,14.010000
 2026-12-05,clima_amba_pronostico.sur_tmin,17.050000
 2026-12-06,clima_amba_pronostico.sur_tmin,19.140000

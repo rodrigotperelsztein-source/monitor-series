@@ -1,8 +1,6 @@
-[petroleo]
-  archivo distinto pero mismos datos
-[refinados]
-  archivo distinto pero mismos datos
-[petroleo_mensual]
-  sin cambios en las series de base
-[refinados_mensual]
-  sin cambios en las series de base
+Publicaciones previstas hoy y todavía no descargadas: ipi_pesquero, accesos_internet
+[ipi_pesquero]
+Aviso: desest tiene 131 meses revisados respecto de la versión guardada.
+  actualizada: último período 2026-09 → 2026-10; valores revisados: 368
+[accesos_internet]
+  actualizada: último período 2026-06 → 2026-09; valores revisados: 0

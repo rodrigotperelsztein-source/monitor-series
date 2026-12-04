@@ -5,7 +5,7 @@
   "pagina": "https://www.indec.gob.ar/Nivel4/Tema/4/26/153",
   "frecuencia": "M",
   "unidad": "Accesos",
-  "sha256": "ab3d4d76797fd3d66fb63b086d0e84317ce45bc29f34f6e0ff406b3315a9f167",
+  "sha256": "cecf8ed8d668c10a42ab2f22d0fe64d52bc03dca81fca520a741575720eda062",
   "columnas": {
     "total": {
       "nombre": "Accesos a internet, total",
@@ -38,8 +38,8 @@
       "unidad": "Accesos"
     }
   },
-  "descargado": "2026-11-13T13:48:29Z",
-  "ultimo_periodo": "2026-06",
-  "observaciones": 54,
-  "original_guardado": "data/raw/accesos_internet/2026-11-13_ab3d4d76.xlsx"
+  "descargado": "2026-12-04T20:41:09Z",
+  "ultimo_periodo": "2026-09",
+  "observaciones": 57,
+  "original_guardado": "data/raw/accesos_internet/2026-12-04_cecf8ed8.xlsx"
 }

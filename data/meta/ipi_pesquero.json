@@ -5,7 +5,7 @@
   "pagina": "https://www.indec.gob.ar/Nivel4/Tema/3/6/40",
   "frecuencia": "M",
   "unidad": "Índice base 2004=100",
-  "sha256": "5fb34ebfcaf00fb34f366a6aa380936dc907675a397d5808fe3f8f6517ef1e4c",
+  "sha256": "b4be7a4af3afd0b1996b5cadef8bf4e354ca8140279ec267b3476c552733e4bf",
   "columnas": {
     "original": {
       "nombre": "IPI pesquero, serie original",
@@ -38,8 +38,8 @@
       "unidad": "Índice base 2004=100"
     }
   },
-  "descargado": "2026-11-13T13:36:49Z",
-  "ultimo_periodo": "2026-09",
-  "observaciones": 177,
-  "original_guardado": "data/raw/ipi_pesquero/2026-11-13_5fb34ebf.xlsx"
+  "descargado": "2026-12-04T20:41:09Z",
+  "ultimo_periodo": "2026-10",
+  "observaciones": 178,
+  "original_guardado": "data/raw/ipi_pesquero/2026-12-04_b4be7a4a.xlsx"
 }

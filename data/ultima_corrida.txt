@@ -28,11 +28,11 @@
 [adimra]
   sin cambios en el archivo
 [adefa]
-  actualizada: último período 2026-10 → 2026-11; valores revisados: 0
+  sin cambios en el archivo
 [acero]
   sin cambios en el archivo
 [cemento]
-  archivo distinto pero mismos datos
+  sin cambios en el archivo
 [construya]
   sin cambios en el archivo
 [supermercados]
@@ -86,12 +86,12 @@
 [balance_cambiario]
   sin cambios en el archivo
 [itcrm]
-  actualizada: último período 2026-12 → 2026-12-04; valores revisados: 0
+  sin cambios en el archivo
 [itcrm_mensual]
-  archivo distinto pero mismos datos
+  sin cambios en el archivo
 [bcra]
-  actualizada: último período 2026-12 → 2026-12-05; valores revisados: 230
-  (tardó 60 s)
+  archivo distinto pero mismos datos
+  (tardó 46 s)
 [imig]
   sin cambios en el archivo
 [recaudacion]
@@ -119,15 +119,13 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [refinados]
   archivo distinto pero mismos datos
 [acciones_energia]
-  actualizada: último período 2026-12 → 2026-12-04; valores revisados: 0
+  archivo distinto pero mismos datos
 [cammesa_balance]
   sin cambios en el archivo
 [cammesa_diaria]
-  actualizada: último período 2026-11 → 2026-11-30; valores revisados: 0
+  sin cambios en el archivo
 [cammesa_gu_actividad]
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/openpyxl/worksheet/_reader.py:329: UserWarning: Sparkline Group extension is not supported and will be removed
-  warn(msg)
-  actualizada: último período 2026-11 → 2026-11-30; valores revisados: 0
+  sin cambios en el archivo
 [sube]
   ERROR: Validación fallida:
   - Los días no son consecutivos desde 2020-01-01; faltan 2: ['2026-11-22', '2026-11-23']
@@ -142,9 +140,9 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [faena]
   sin cambios en el archivo
 [clima_amba]
-  actualizada: último período 2026-11 → 2026-11-28; valores revisados: 0
+  archivo distinto pero mismos datos
 [clima_amba_pronostico]
-  actualizada: último período 2026-12 → 2026-12-20; valores revisados: 372
+  actualizada: último período 2026-12 → 2026-12-20; valores revisados: 246
 [emae_letras_desest]
   sin cambios en las series de base
 [ipi_minero_desest]
@@ -164,9 +162,9 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [remuneraciones_provincias_real_desest]
   sin cambios en las series de base
 [bcra_mensual]
-  recalculada: último período 2026-11 → 2026-11
+  sin cambios en las series de base
 [bcra_real]
-  recalculada: último período 2026-10 → 2026-10
+  sin cambios en las series de base
 [recaudacion_real]
   sin cambios en las series de base
 [ventas_combustibles_desest]
@@ -176,9 +174,9 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [refinados_mensual]
   sin cambios en las series de base
 [acciones_energia_mensual]
-  recalculada: último período 2026-11 → 2026-11
+  sin cambios en las series de base
 [cammesa_gu_actividad_mensual]
-  recalculada: último período 2026-10 → 2026-11
+  sin cambios en las series de base
 [sube_mensual]
   sin cambios en las series de base
 [sube_desest]
@@ -186,7 +184,7 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [camiones_puertos_mensual]
   sin cambios en las series de base
 [clima_amba_mensual]
-  recalculada: último período 2026-10 → 2026-10
+  sin cambios en las series de base
 [control de atrasos]
   aviso: sube no tiene datos nuevos hace 11 días (lo habitual es que no pasen más de 10). Conviene revisar la fuente.
 [catálogo de Monitor Argy]

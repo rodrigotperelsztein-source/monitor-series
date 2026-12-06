@@ -5,7 +5,7 @@
   "pagina": "https://open-meteo.com/en/docs",
   "frecuencia": "D",
   "unidad": "°C, mm y %",
-  "sha256": "b7ab2b9fee0eea2e0e525c793798a261fa350de766244a386662f566366f456c",
+  "sha256": "4b11895f1a3da18c610d0e2035ab3f62c92f58dc3e91f83c2cd7c6bd3b816c7e",
   "columnas": {
     "caba_tmax": {
       "nombre": "Temperatura máxima pronosticada (CABA)",
@@ -133,7 +133,7 @@
       "unidad": "%"
     }
   },
-  "descargado": "2026-12-06T08:15:52Z",
+  "descargado": "2026-12-06T13:41:33Z",
   "ultimo_periodo": "2026-12-21",
   "observaciones": 16,
   "original_guardado": null

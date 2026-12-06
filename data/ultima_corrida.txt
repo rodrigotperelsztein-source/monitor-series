@@ -90,8 +90,8 @@
 [itcrm_mensual]
   sin cambios en el archivo
 [bcra]
-  actualizada: último período 2026-12 → 2026-12-06; valores revisados: 0
-  (tardó 52 s)
+  archivo distinto pero mismos datos
+  (tardó 58 s)
 [imig]
   sin cambios en el archivo
 [recaudacion]
@@ -126,6 +126,7 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
   sin cambios en el archivo
 [cammesa_gu_actividad]
   sin cambios en el archivo
+  (tardó 32 s)
 [sube]
   ERROR: Validación fallida:
   - Los días no son consecutivos desde 2020-01-01; faltan 2: ['2026-11-22', '2026-11-23']
@@ -140,9 +141,9 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [faena]
   sin cambios en el archivo
 [clima_amba]
-  actualizada: último período 2026-11 → 2026-11-29; valores revisados: 0
+  archivo distinto pero mismos datos
 [clima_amba_pronostico]
-  actualizada: último período 2026-12 → 2026-12-21; valores revisados: 375
+  actualizada: último período 2026-12 → 2026-12-21; valores revisados: 239
 [emae_letras_desest]
   sin cambios en las series de base
 [ipi_minero_desest]
@@ -162,7 +163,7 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [remuneraciones_provincias_real_desest]
   sin cambios en las series de base
 [bcra_mensual]
-  recalculada: último período 2026-11 → 2026-11
+  sin cambios en las series de base
 [bcra_real]
   sin cambios en las series de base
 [recaudacion_real]
@@ -184,7 +185,7 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [camiones_puertos_mensual]
   sin cambios en las series de base
 [clima_amba_mensual]
-  recalculada: último período 2026-10 → 2026-10
+  sin cambios en las series de base
 [control de atrasos]
   aviso: sube no tiene datos nuevos hace 12 días (lo habitual es que no pasen más de 10). Conviene revisar la fuente.
 [catálogo de Monitor Argy]

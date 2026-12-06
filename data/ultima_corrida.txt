@@ -90,8 +90,8 @@
 [itcrm_mensual]
   sin cambios en el archivo
 [bcra]
-  archivo distinto pero mismos datos
-  (tardó 46 s)
+  actualizada: último período 2026-12 → 2026-12-06; valores revisados: 0
+  (tardó 52 s)
 [imig]
   sin cambios en el archivo
 [recaudacion]
@@ -140,9 +140,9 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [faena]
   sin cambios en el archivo
 [clima_amba]
-  archivo distinto pero mismos datos
+  actualizada: último período 2026-11 → 2026-11-29; valores revisados: 0
 [clima_amba_pronostico]
-  actualizada: último período 2026-12 → 2026-12-20; valores revisados: 246
+  actualizada: último período 2026-12 → 2026-12-21; valores revisados: 375
 [emae_letras_desest]
   sin cambios en las series de base
 [ipi_minero_desest]
@@ -162,7 +162,7 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [remuneraciones_provincias_real_desest]
   sin cambios en las series de base
 [bcra_mensual]
-  sin cambios en las series de base
+  recalculada: último período 2026-11 → 2026-11
 [bcra_real]
   sin cambios en las series de base
 [recaudacion_real]
@@ -184,9 +184,9 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [camiones_puertos_mensual]
   sin cambios en las series de base
 [clima_amba_mensual]
-  sin cambios en las series de base
+  recalculada: último período 2026-10 → 2026-10
 [control de atrasos]
-  aviso: sube no tiene datos nuevos hace 11 días (lo habitual es que no pasen más de 10). Conviene revisar la fuente.
+  aviso: sube no tiene datos nuevos hace 12 días (lo habitual es que no pasen más de 10). Conviene revisar la fuente.
 [catálogo de Monitor Argy]
   1053 series
 [series de Monitor Argy (copia)]

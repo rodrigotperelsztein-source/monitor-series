@@ -5,7 +5,7 @@
   "pagina": "https://www.argentina.gob.ar/economia/finanzas/datos-mensuales",
   "frecuencia": "M",
   "unidad": "Millones de USD",
-  "sha256": "840ccc2b9bf55ee8cd2bb1fc3537eb28a6e25013b59773b8aae25042907f3df9",
+  "sha256": "2456ae83480100a9a824fb124436d3d08c43dd0d0895d8cb48ca5f3b07214971",
   "columnas": {
     "deuda_bruta": {
       "nombre": "Deuda bruta de la Administración Central",

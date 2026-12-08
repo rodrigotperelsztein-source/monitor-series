@@ -5,7 +5,7 @@
   "pagina": "https://www.argentina.gob.ar/economia/sechacienda/coordinacion-fiscal-provincial/ejecucion-presupuestaria-provincial/ejecuciones",
   "frecuencia": "A",
   "unidad": "Millones de $",
-  "sha256": "a81316f7c4cd8d89b97d109927f5ca224cc3a503714397b4786404f5656b42c2",
+  "sha256": "8c389ce04d129c605ddfb77ab1d22a2e9fc4c130c1d33c8b568bf1912e0aa1e4",
   "columnas": {
     "ingresos_totales": {
       "nombre": "24 jurisdicciones: ingresos totales",

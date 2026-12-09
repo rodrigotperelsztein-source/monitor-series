@@ -5,7 +5,7 @@
   "pagina": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
   "frecuencia": "M",
   "unidad": "Dólares por galón",
-  "sha256": "25d84d46bdf5980fae95ab90392b522cf5855804b30af5d644d5202beeddb780",
+  "sha256": "15ee7838d96dc4773a84369d00f4ddfd34fecc8fac1b6885b048295207f62188",
   "derivada_de": [
     "refinados"
   ],
@@ -104,8 +104,8 @@
       "unidad": "%"
     }
   },
-  "descargado": "2026-12-08T15:41:37Z",
-  "calculado": "2026-12-08T15:41:37Z",
+  "descargado": "2026-12-09T18:02:10Z",
+  "calculado": "2026-12-09T18:02:10Z",
   "ultimo_periodo": "2026-11",
   "observaciones": 486
 }

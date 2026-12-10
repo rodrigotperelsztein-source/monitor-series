@@ -5,7 +5,7 @@
   "pagina": "https://www.grupoconstruya.com.ar/servicios/indice_construya",
   "frecuencia": "M",
   "unidad": "Índice jun-2002=100",
-  "sha256": "124a3984cd3f18073fc9aa43ad65d1b641c7dc612c0fa8ff2a056c6616e04607",
+  "sha256": "3393b70d963350f969f186914fe2072c81c670ef9596b971649c4091770531ad",
   "columnas": {
     "indice": {
       "nombre": "Índice Construya, con estacionalidad",
@@ -28,8 +28,8 @@
       "unidad": "%"
     }
   },
-  "descargado": "2026-11-06T18:01:30Z",
-  "ultimo_periodo": "2026-10",
-  "observaciones": 118,
-  "original_guardado": "data/raw/construya/2026-11-06_124a3984.html"
+  "descargado": "2026-12-10T19:52:38Z",
+  "ultimo_periodo": "2026-11",
+  "observaciones": 119,
+  "original_guardado": "data/raw/construya/2026-12-10_3393b70d.html"
 }

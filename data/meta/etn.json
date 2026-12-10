@@ -5,7 +5,7 @@
   "pagina": "https://www.indec.gob.ar/Nivel4/Tema/3/5/32",
   "frecuencia": "M",
   "unidad": "Saldo de respuestas (-100 a 100)",
-  "sha256": "acf487a2d9fe36e3c8fee0779c642f8c883d1a0ca30c560c058b07b30cb73e63",
+  "sha256": "4161f1b6b8b39ae6f6bb4e1e64b7c297002b778ae91b65c770554c14ee1d4705",
   "columnas": {
     "confianza_industria": {
       "nombre": "Confianza empresarial en la industria manufacturera",

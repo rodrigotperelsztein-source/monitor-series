@@ -5,7 +5,7 @@
   "pagina": "https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-11-53",
   "frecuencia": "M",
   "unidad": "Índice base 2004=100",
-  "sha256": "efe83d52ec1d25851ada56206059d09065a31b324c390505d67cbb6350e10c60",
+  "sha256": "2bbd7875bc118a8395825826640d59ffdbd1b6d6bfafceae41819aa7b795c640",
   "columnas": {
     "nivel_general": {
       "nombre": "ISSP, nivel general, serie original",
@@ -63,8 +63,8 @@
       "unidad": "Índice base 2004=100"
     }
   },
-  "descargado": "2026-11-11T21:16:20Z",
-  "ultimo_periodo": "2026-08",
-  "observaciones": 176,
-  "original_guardado": "data/raw/issp/2026-11-11_0ce098c2.xls"
+  "descargado": "2026-12-10T19:52:38Z",
+  "ultimo_periodo": "2026-09",
+  "observaciones": 177,
+  "original_guardado": "data/raw/issp/2026-12-10_2bbd7875.xls"
 }

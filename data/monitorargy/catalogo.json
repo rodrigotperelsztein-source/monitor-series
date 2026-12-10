@@ -1173,7 +1173,7 @@
 "unidad": "indice",
 "frecuencia": "M",
 "fuente": "Grupo Construya",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -1184,7 +1184,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Grupo Construya",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -1195,7 +1195,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Grupo Construya",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -6310,7 +6310,7 @@
 "unidad": "indice",
 "frecuencia": "M",
 "fuente": "INDEC — ISSP",
-"ultimo_periodo": "2026-08-01",
+"ultimo_periodo": "2026-09-01",
 "frescura": "vigente"
 },
 {
@@ -6321,7 +6321,7 @@
 "unidad": "indice",
 "frecuencia": "M",
 "fuente": "INDEC — ISSP",
-"ultimo_periodo": "2026-08-01",
+"ultimo_periodo": "2026-09-01",
 "frescura": "vigente"
 },
 {
@@ -6332,7 +6332,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC — ISSP",
-"ultimo_periodo": "2026-08-01",
+"ultimo_periodo": "2026-09-01",
 "frescura": "vigente"
 },
 {
@@ -6343,7 +6343,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC — ISSP",
-"ultimo_periodo": "2026-08-01",
+"ultimo_periodo": "2026-09-01",
 "frescura": "vigente"
 },
 {
@@ -11458,7 +11458,7 @@
 "unidad": "indice",
 "frecuencia": "M",
 "fuente": "CAME — Índice de Ventas Minoristas Pyme",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -11469,7 +11469,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "CAME — Índice de Ventas Minoristas Pyme",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -11480,7 +11480,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "CAME — Índice de Ventas Minoristas Pyme",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {

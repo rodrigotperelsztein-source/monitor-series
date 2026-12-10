@@ -5,7 +5,7 @@
   "pagina": "https://datos.transporte.gob.ar/dataset/sube-cantidad-de-transacciones-usos-por-fecha",
   "frecuencia": "M",
   "unidad": "Transacciones por mes",
-  "sha256": "a7e131dbe1aef6e18828cf658a40a35f87ea89c4e176f45c66d0a7c770939ad3",
+  "sha256": "9b9164b39418ee38f4f88dfe27f6388c394deaade54cded99af80f12dfab3d2f",
   "derivada_de": [
     "sube_mensual"
   ],
@@ -74,10 +74,10 @@
       "unidad": "%"
     }
   },
-  "descargado": "2026-11-22T12:42:53Z",
-  "calculado": "2026-11-22T13:53:05Z",
-  "ultimo_periodo": "2026-10",
-  "observaciones": 82,
+  "descargado": "2026-12-10T13:43:04Z",
+  "calculado": "2026-12-10T14:54:06Z",
+  "ultimo_periodo": "2026-11",
+  "observaciones": 83,
   "desestacionalizacion": {
     "programa": "X-13ARIMA-SEATS 1.1, compilación 57 (Oficina del Censo de EE.UU.)",
     "version_especificaciones": "2026-10-21",
@@ -109,16 +109,16 @@
         "programa": "X-13ARIMA-SEATS 1.1, compilación 57 (Oficina del Censo de EE.UU.)",
         "modelo": "(0 1 1)(0 1 1)",
         "transformacion": "No transformation",
-        "aicc": 617.276343401887,
+        "aicc": 625.51396158056,
         "calendario": {
           "dias_semana": {
-            "chi2": 89.83,
+            "chi2": 76.12,
             "gl": 7,
             "p": 0.0
           },
           "feriados": {
-            "coef": -5.024274,
-            "t": -3.77
+            "coef": -4.411418,
+            "t": -3.17
           },
           "pascua": null
         },
@@ -137,10 +137,10 @@
           }
         ],
         "calidad": {
-          "m7": 0.57,
-          "q": 0.53,
-          "qs_desest_p": 0.90423,
-          "qs_irregular_p": 0.04696,
+          "m7": 0.567,
+          "q": 0.5,
+          "qs_desest_p": 0.87379,
+          "qs_irregular_p": 0.02999,
           "ljungbox_rezagos_significativos": 0
         },
         "advertencias": []
@@ -168,16 +168,16 @@
         "programa": "X-13ARIMA-SEATS 1.1, compilación 57 (Oficina del Censo de EE.UU.)",
         "modelo": "(0 1 1)(0 1 1)",
         "transformacion": "No transformation",
-        "aicc": 593.172975413474,
+        "aicc": 600.937072758997,
         "calendario": {
           "dias_semana": {
-            "chi2": 51.26,
+            "chi2": 51.05,
             "gl": 7,
             "p": 0.0
           },
           "feriados": {
-            "coef": -1.562474,
-            "t": -1.03
+            "coef": -1.429866,
+            "t": -0.94
           },
           "pascua": null
         },
@@ -193,10 +193,10 @@
         ],
         "calidad": {
           "m7": 0.376,
-          "q": 0.28,
-          "qs_desest_p": 0.94325,
+          "q": 0.27,
+          "qs_desest_p": 0.95678,
           "qs_irregular_p": 1.0,
-          "ljungbox_rezagos_significativos": 0
+          "ljungbox_rezagos_significativos": 1
         },
         "advertencias": []
       },
@@ -219,16 +219,16 @@
         "programa": "X-13ARIMA-SEATS 1.1, compilación 57 (Oficina del Censo de EE.UU.)",
         "modelo": "(0 1 1)(0 1 1)",
         "transformacion": "No transformation",
-        "aicc": 421.628194987347,
+        "aicc": 426.289013376139,
         "calendario": {
           "dias_semana": {
-            "chi2": 94.14,
+            "chi2": 94.42,
             "gl": 7,
             "p": 0.0
           },
           "feriados": {
-            "coef": -0.975139,
-            "t": -2.61
+            "coef": -0.946661,
+            "t": -2.59
           },
           "pascua": null
         },
@@ -239,10 +239,10 @@
           }
         ],
         "calidad": {
-          "m7": 0.831,
-          "q": 0.51,
+          "m7": 0.826,
+          "q": 0.53,
           "qs_desest_p": 1.0,
-          "qs_irregular_p": 0.07145,
+          "qs_irregular_p": 0.06825,
           "ljungbox_rezagos_significativos": 0
         },
         "advertencias": []
@@ -270,16 +270,16 @@
         "programa": "X-13ARIMA-SEATS 1.1, compilación 57 (Oficina del Censo de EE.UU.)",
         "modelo": "(1 1 0)(0 1 1)",
         "transformacion": "No transformation",
-        "aicc": 606.982408569088,
+        "aicc": 614.481674031183,
         "calendario": {
           "dias_semana": {
-            "chi2": 66.23,
+            "chi2": 66.46,
             "gl": 7,
             "p": 0.0
           },
           "feriados": {
-            "coef": -2.761046,
-            "t": -1.8
+            "coef": -2.61781,
+            "t": -1.74
           },
           "pascua": null
         },
@@ -294,11 +294,11 @@
           }
         ],
         "calidad": {
-          "m7": 0.46,
-          "q": 0.35,
-          "qs_desest_p": 0.99993,
-          "qs_irregular_p": 0.26042,
-          "ljungbox_rezagos_significativos": 3
+          "m7": 0.458,
+          "q": 0.39,
+          "qs_desest_p": 1.0,
+          "qs_irregular_p": 0.22728,
+          "ljungbox_rezagos_significativos": 4
         },
         "advertencias": []
       },
@@ -357,16 +357,16 @@
         "programa": "X-13ARIMA-SEATS 1.1, compilación 57 (Oficina del Censo de EE.UU.)",
         "modelo": "(0 1 1)(0 1 1)",
         "transformacion": "No transformation",
-        "aicc": 211.228915241157,
+        "aicc": 212.288878428633,
         "calendario": {
           "dias_semana": {
-            "chi2": 236.7,
+            "chi2": 241.79,
             "gl": 7,
             "p": 0.0
           },
           "feriados": {
-            "coef": -0.082505,
-            "t": -1.23
+            "coef": -0.085515,
+            "t": -1.28
           },
           "pascua": null
         },
@@ -413,11 +413,11 @@
           }
         ],
         "calidad": {
-          "m7": 0.327,
-          "q": 0.46,
-          "qs_desest_p": 0.19475,
+          "m7": 0.333,
+          "q": 0.52,
+          "qs_desest_p": 0.1864,
           "qs_irregular_p": 1.0,
-          "ljungbox_rezagos_significativos": 11
+          "ljungbox_rezagos_significativos": 12
         },
         "advertencias": []
       },
@@ -452,16 +452,16 @@
         "programa": "X-13ARIMA-SEATS 1.1, compilación 57 (Oficina del Censo de EE.UU.)",
         "modelo": "(0 1 1)(0 1 1)",
         "transformacion": "Log(y)",
-        "aicc": 279.435784691495,
+        "aicc": 281.825321456205,
         "calendario": {
           "dias_semana": {
-            "chi2": 28.92,
+            "chi2": 28.97,
             "gl": 6,
             "p": 0.0001
           },
           "feriados": {
-            "coef": -0.019982,
-            "t": -2.39
+            "coef": -0.019172,
+            "t": -2.31
           },
           "pascua": null
         },
@@ -484,10 +484,10 @@
           }
         ],
         "calidad": {
-          "m7": 0.939,
-          "q": 0.89,
-          "qs_desest_p": 0.40907,
-          "qs_irregular_p": 0.90644,
+          "m7": 0.936,
+          "q": 0.9,
+          "qs_desest_p": 0.33641,
+          "qs_irregular_p": 0.85428,
           "ljungbox_rezagos_significativos": 0
         },
         "advertencias": []

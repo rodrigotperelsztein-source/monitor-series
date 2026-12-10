@@ -1,8 +1,12 @@
-[petroleo]
-  archivo distinto pero mismos datos
-[refinados]
-  archivo distinto pero mismos datos
-[petroleo_mensual]
-  sin cambios en las series de base
-[refinados_mensual]
-  sin cambios en las series de base
+[sube]
+  actualizada: último período 2026-11 → 2026-12-08; valores revisados: 0
+[acero]
+  sin cambios en el archivo
+[construya]
+  sin cambios en el archivo
+[shoppings]
+  sin cambios en el archivo
+[issp]
+  sin cambios en el archivo
+[sube_mensual]
+  recalculada: último período 2026-10 → 2026-11

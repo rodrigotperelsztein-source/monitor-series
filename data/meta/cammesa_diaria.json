@@ -5,7 +5,7 @@
   "pagina": "https://cammesaweb.cammesa.com/2026/10/16/covid-19-comportamiento-de-la-demanda-de-energia-electrica-en-el-mem/",
   "frecuencia": "D",
   "unidad": "MW (demanda media del día)",
-  "sha256": "47e9f958624f9fbf09adf50e7b236a7c4a91481b2617756b9f5652e3fd5a3f99",
+  "sha256": "a8413d7256da518bbb3ea8cbc8c0d3c004006ef88561a57e6732b5c6386672f2",
   "columnas": {
     "total": {
       "nombre": "Demanda eléctrica total del MEM",
@@ -33,8 +33,8 @@
       "unidad": "indicador"
     }
   },
-  "descargado": "2026-12-05T08:30:09Z",
-  "ultimo_periodo": "2026-11-30",
-  "observaciones": 1795,
+  "descargado": "2026-12-11T21:02:48Z",
+  "ultimo_periodo": "2026-12-10",
+  "observaciones": 1805,
   "original_guardado": null
 }

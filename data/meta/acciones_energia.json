@@ -5,7 +5,7 @@
   "pagina": "https://www.nasdaq.com/market-activity/stocks/ypf/historical",
   "frecuencia": "D",
   "unidad": "Dólares por acción (ADR)",
-  "sha256": "75a3a7116eb81e8af9af6ff56b58e16dd9d657b6e631bc3411b02ab2187ede93",
+  "sha256": "5f5e83aa7ff36bb6b1c099afdf2769b7b1de170ca0c75efc89862a4a3dad420a",
   "columnas": {
     "ypf": {
       "nombre": "YPF (YPF, Nueva York), precio de cierre en dólares",

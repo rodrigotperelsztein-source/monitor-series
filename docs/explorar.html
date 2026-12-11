@@ -545,6 +545,14 @@ function dibujar() {
     axisLabel: { color: "#93a8bd", formatter: v => fmtValor(v) },
   }));
   const apilar = E.tipo === "stack" || (E.tipo === "area" && series.length > 1 && unidades.length === 1 && E.transf === "nivel");
+  // ECharts apila por posición, no por fecha: si una serie tiene un mes sin dato, todo lo que sigue se corre y se apila
+  // sobre otro mes. Para apilar, cada serie se completa con todas las fechas (vacío donde no hay dato).
+  const fechasApiladas = apilar ? [...new Set(series.flatMap(s => s.vista.map(p => p[0])))].sort() : null;
+  const datosDe = s => {
+    if (!fechasApiladas) return s.vista;
+    const m = new Map(s.vista);
+    return fechasApiladas.map(f => [f, m.has(f) ? m.get(f) : null]);
+  };
   const opt = {
     ...comunes,
     color: series.map(s => s.color),
@@ -574,7 +582,7 @@ function dibujar() {
         textStyle: { color: "#93a8bd" }, labelFormatter: v => { const d = new Date(v); return `${MESES[d.getMonth()]} ${d.getFullYear()}`; } },
     ],
     series: series.map((s, i) => {
-      const base = { name: s.corto, data: s.vista, yAxisIndex: ejeDe(s), emphasis: { focus: "series" } };
+      const base = { name: s.corto, data: datosDe(s), yAxisIndex: ejeDe(s), emphasis: { focus: "series" } };
       if (E.tipo === "bar" || E.tipo === "stack") return { ...base, type: "bar", stack: E.tipo === "stack" ? "total" : undefined, barMaxWidth: 26,
         itemStyle: { borderRadius: E.tipo === "stack" ? 0 : [4, 4, 0, 0], color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [{ offset: 0, color: s.color }, { offset: 1, color: s.color + "88" }]) } };
       return { ...base, type: "line", smooth: 0.25, showSymbol: false, symbolSize: 6, stack: apilar ? "total" : undefined,

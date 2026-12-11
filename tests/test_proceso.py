@@ -31,6 +31,13 @@ class Camiones(unittest.TestCase):
         tabla = "".join(self.FILA.format(d, "nov") for d in range(1, 7))
         self.assertEqual(_callado(camiones_puertos._mes_de_la_tabla, tabla, 2026, 10), (2026, 11))
 
+    def test_titulo_dos_meses_atrasado(self):
+        # Diciembre de 2026: la página seguía titulada "Octubre 2026" con filas "1-dic", "2-dic"...
+        tabla = "".join(self.FILA.format(d, "dic") for d in range(1, 7))
+        self.assertEqual(_callado(camiones_puertos._mes_de_la_tabla, tabla, 2026, 10), (2026, 12))
+        tabla = "".join(self.FILA.format(d, "ene") for d in range(1, 4))
+        self.assertEqual(_callado(camiones_puertos._mes_de_la_tabla, tabla, 2026, 10), (2027, 1))
+
     def test_cambio_de_anio(self):
         tabla = "".join(self.FILA.format(d, "ene") for d in range(1, 4))
         self.assertEqual(_callado(camiones_puertos._mes_de_la_tabla, tabla, 2026, 12), (2027, 1))

@@ -98,6 +98,8 @@ def bajar(descargar, hoy: date) -> tuple[str, bytes]:
 
 
 CORREGIDOS: list[str] = []
+# Cuántos meses puede atrasarse el título de la tabla respecto de sus filas.
+TITULO_ATRASADO = 3
 
 
 def _numeros(texto: str) -> list[int]:
@@ -133,9 +135,10 @@ def _filas(texto: str, anio: int, mes: int) -> list[dict]:
 def _mes_de_la_tabla(tabla: str, anio: int, mes: int) -> tuple[int, int]:
     """Año y mes de la tabla de la página. Manda el título, salvo que las filas digan otro mes.
 
-    Al cambiar de mes la página a veces sigue titulada con el mes anterior ("Octubre 2026") cuando las filas ya son
-    del nuevo ("1-nov", "2-nov"...): si la mayoría de las filas nombra otro mes, se usa ese (el siguiente al del
-    título; cualquier otra diferencia es un error).
+    La página a veces sigue titulada con un mes viejo ("Octubre 2026") cuando las filas ya son de uno nuevo ("1-nov",
+    "2-nov"...; en diciembre de 2026 seguía diciendo "Octubre 2026" con filas "1-dic"): si la mayoría de las filas
+    nombra otro mes, se usa ese, siempre que sea uno de los TITULO_ATRASADO meses que siguen al del título. Cualquier
+    otra diferencia (p. ej. filas de un mes anterior al del título) es un error.
     """
     nombrados = [MESES[x[:3]] for x in re.findall(r"(?<![\d.])\d{1,2}-([a-z]{3,})", tabla) if x[:3] in MESES]
     if not nombrados:
@@ -143,11 +146,13 @@ def _mes_de_la_tabla(tabla: str, anio: int, mes: int) -> tuple[int, int]:
     comun = max(set(nombrados), key=nombrados.count)
     if comun == mes or nombrados.count(comun) <= len(nombrados) / 2:
         return anio, mes
-    siguiente = pd.Period(f"{anio}-{mes:02d}", freq="M") + 1
-    if comun != siguiente.month:
-        raise ValueError(f"La tabla de la página se titula {anio}-{mes:02d} pero sus filas son del mes {comun}.")
-    print(f"  aviso: la página se titula {anio}-{mes:02d} pero sus filas son de {siguiente}; se usa {siguiente}.")
-    return siguiente.year, siguiente.month
+    titulo = pd.Period(f"{anio}-{mes:02d}", freq="M")
+    for k in range(1, TITULO_ATRASADO + 1):
+        if (titulo + k).month == comun:
+            real = titulo + k
+            print(f"  aviso: la página se titula {titulo} pero sus filas son de {real}; se usa {real}.")
+            return real.year, real.month
+    raise ValueError(f"La tabla de la página se titula {anio}-{mes:02d} pero sus filas son del mes {comun}.")
 
 
 def _texto_html(html: str) -> str:

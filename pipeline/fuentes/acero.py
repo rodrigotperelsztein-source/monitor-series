@@ -8,6 +8,7 @@ fila con el total del año; se controla que sumen ese total.
 
 import io
 import re
+import time
 from datetime import date
 
 import pandas as pd
@@ -41,8 +42,17 @@ MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto
 NUM = r"(-?[\d.]+,\d|\d+)"
 
 
+PATRON = r"/wp-content/uploads/\d{4}/\d{2}/Produccion-Siderurgica-Argentina-[\w-]*\.pdf$"
+
+
 def bajar(descargar, hoy: date) -> tuple[str, bytes]:
-    url = _enlace.buscar(descargar, PAGINA, r"/wp-content/uploads/\d{4}/\d{2}/Produccion-Siderurgica-Argentina-[\w-]*\.pdf$")
+    # De vez en cuando la página sale sin el enlace (26/11, 7/12 y 10/12 de 2026, entre corridas que sí lo
+    # encontraron): se pide una vez más antes de darla por cambiada.
+    try:
+        url = _enlace.buscar(descargar, PAGINA, PATRON)
+    except ValueError:
+        time.sleep(30)
+        url = _enlace.buscar(descargar, PAGINA, PATRON)
     return url, descargar(url, minimo=20_000)
 
 

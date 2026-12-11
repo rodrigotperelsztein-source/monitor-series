@@ -5,7 +5,7 @@
   "pagina": "https://open-meteo.com/en/docs",
   "frecuencia": "D",
   "unidad": "°C, mm y %",
-  "sha256": "60fcb0d8a1c1e0421908a19c75a513f40ccbb9582e7a3dc94b8e303bbfb5d062",
+  "sha256": "46e621544143bfb35d773f2dc00d19130757ba265c78dad669d4d428bccfd7b2",
   "columnas": {
     "caba_tmax": {
       "nombre": "Temperatura máxima pronosticada (CABA)",

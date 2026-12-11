@@ -1,7 +1,2 @@
-[henry_hub]
-  actualizada: último período — → 2026-12-08; valores revisados: 0
-[gas_internacional]
-  actualizada: último período — → 2026-11; valores revisados: 0
-[comex_gas]
+[produccion_gas]
   actualizada: último período — → 2026-10; valores revisados: 0
-  (tardó 164 s)

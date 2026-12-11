@@ -1,0 +1,45 @@
+{
+  "id": "produccion_gas",
+  "nombre": "Producción de gas natural: total, convencional y no convencional",
+  "url": "https://www.argentina.gob.ar/sites/default/files/sescoweb_produccion_01.zip",
+  "pagina": "https://www.argentina.gob.ar/economia/energia/hidrocarburos/produccion-de-petroleo-y-gas",
+  "frecuencia": "M",
+  "unidad": "Millones de m³",
+  "sha256": "c55aae8e9e461c8d4698bf067911b95a1a57c0324e47d466628d39a5be577414",
+  "columnas": {
+    "gas_total": {
+      "nombre": "Producción de gas natural, total del país",
+      "tipo": "nivel",
+      "unidad": "Millones de m³"
+    },
+    "gas_convencional": {
+      "nombre": "Producción de gas natural convencional, total del país",
+      "tipo": "nivel",
+      "unidad": "Millones de m³"
+    },
+    "gas_no_convencional": {
+      "nombre": "Producción de gas natural no convencional (shale y tight), total del país",
+      "tipo": "nivel",
+      "unidad": "Millones de m³"
+    },
+    "gas_neuquina": {
+      "nombre": "Producción de gas natural, cuenca Neuquina",
+      "tipo": "nivel",
+      "unidad": "Millones de m³"
+    },
+    "gas_nc_neuquina": {
+      "nombre": "Producción de gas natural no convencional, cuenca Neuquina",
+      "tipo": "nivel",
+      "unidad": "Millones de m³"
+    },
+    "gas_total_diario": {
+      "nombre": "Producción de gas natural, total del país, promedio diario",
+      "tipo": "nivel",
+      "unidad": "Millones de m³ por día"
+    }
+  },
+  "descargado": "2026-12-11T18:53:26Z",
+  "ultimo_periodo": "2026-10",
+  "observaciones": 94,
+  "original_guardado": null
+}

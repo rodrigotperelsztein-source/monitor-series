@@ -14,7 +14,7 @@ import pandas as pd
 
 from pipeline import actualizar as a
 from pipeline import indec_api
-from pipeline.fuentes import _api_indec, _fechas, camiones_puertos, deuda, ventas_combustibles
+from pipeline.fuentes import _api_indec, _fechas, camiones_puertos, deuda, rem, ventas_combustibles
 from pipeline.fuentes import _trimestral
 
 
@@ -48,6 +48,52 @@ class Camiones(unittest.TestCase):
     def test_filas(self):
         filas = camiones_puertos._filas(self.FILA.format(3, "nov"), 2026, 11)
         self.assertEqual((filas[0]["fecha"], filas[0]["total"], filas[0]["soja"]), (pd.Timestamp(2026, 11, 3), 5175, 1882))
+
+
+class Rem(unittest.TestCase):
+    @staticmethod
+    def _serie(ultimo_mes: str, vacias: tuple[str, ...]) -> pd.DataFrame:
+        fechas = pd.date_range("2016-06-01", ultimo_mes, freq="MS")
+        df = pd.DataFrame({"fecha": fechas, **{c: 1.0 for c in rem.COLUMNAS}})
+        df.loc[df.index[-1], list(vacias)] = None
+        return df
+
+    def test_rotulos_de_noviembre_2026(self):
+        # Encuesta de noviembre de 2026: el IPC pasó a "IPC nivel general-Nacional", el horizonte a "próx. 12 meses"
+        # y los meses vienen como último día del mes. Se lee igual que una encuesta con el formato anterior.
+        ipc_viejo, ipc_nuevo = "Precios minoristas (IPC nivel general; INDEC)", "Precios minoristas (IPC nivel general-Nacional; INDEC)"
+        oct_, nov = pd.Timestamp(2026, 10, 31), pd.Timestamp(2026, 11, 30)
+        filas = [
+            (oct_, ipc_viejo, "var. % mensual", pd.Timestamp(2026, 10, 1), 1.8),
+            (oct_, ipc_viejo, "var. % i.a.", "Próx. 12 meses", 21.8),
+            (oct_, "PIB a precios constantes", "var. % prom. anual", 2026, 0.7),
+            (nov, ipc_nuevo, "var. % mensual", pd.Timestamp(2026, 11, 30), 1.8),
+            (nov, ipc_nuevo, "var. % mensual", pd.Timestamp(2026, 12, 31), 1.9),
+            (nov, ipc_nuevo, "var. % i.a.; nov-27", "próx. 12 meses", 23.5),
+            (nov, ipc_nuevo, "var. % i.a.; dic-26", "2026", 31.08),
+            (nov, "Tipo de cambio nominal", "$/USD", pd.Timestamp(2026, 12, 31), 1616),
+            (nov, "PIB a precios constantes", "var. % prom. anual", "2026", 0.6),
+        ]
+        d = pd.DataFrame(filas, columns=["Fecha de pronóstico", "Variable", "Referencia", "Período", "Mediana"])
+        buf = io.BytesIO()
+        with pd.ExcelWriter(buf, engine="openpyxl") as xw:
+            d.to_excel(xw, sheet_name="Base de Datos Completa", index=False, startrow=1)
+        out = rem.leer(buf.getvalue()).set_index("fecha")
+        self.assertEqual(out.loc["2026-10-01", "ipc_12m"], 21.8)
+        nov_ = out.loc["2026-11-01"]
+        self.assertEqual((nov_["ipc_mes"], nov_["ipc_mes_siguiente"], nov_["ipc_12m"], nov_["ipc_anio"]), (1.8, 1.9, 23.5, 31.08))
+        self.assertEqual((nov_["tc_mes_siguiente"], nov_["pib_anio"]), (1616, 0.6))
+
+    def test_encuesta_de_diciembre_sin_anio_en_curso(self):
+        # Diciembre: el BCRA ya no pregunta por el año en curso (como en 2024-12 y 2025-12).
+        df = self._serie("2026-12-01", ("pib_anio", "ipc_anio", "tc_fin_anio", "desocupacion_anio"))
+        self.assertEqual(rem.validar(df, None), [])
+
+    def test_falta_el_pib_en_una_encuesta_comun(self):
+        errores = rem.validar(self._serie("2026-11-01", ("pib_anio",)), None)
+        self.assertEqual(len(errores), 1)
+        self.assertIn("2026-11", errores[0])
+        self.assertIn("pib_anio", errores[0])
 
 
 class ApiIndec(unittest.TestCase):

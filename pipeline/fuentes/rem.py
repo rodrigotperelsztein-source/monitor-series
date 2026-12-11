@@ -69,7 +69,10 @@ def _trimestre(s) -> pd.Period | None:
 
 def _mes(s) -> pd.Period | None:
     try:
-        return pd.Timestamp(s).to_period("M") if not isinstance(s, str) or re.match(r"\d{4}-\d{2}", s) else None
+        if isinstance(s, str) and not re.match(r"\d{4}-\d{2}", s.strip()):
+            return None
+        t = pd.Timestamp(s)
+        return None if pd.isna(t) else t.to_period("M")
     except (ValueError, TypeError):
         return None
 
@@ -81,9 +84,15 @@ def leer(contenido: bytes, columnas=COLUMNAS) -> pd.DataFrame:
         raise ValueError(f"La planilla del REM cambió de formato: columnas {list(d.columns)}")
     d = d.dropna(subset=["Fecha de pronóstico", "Variable"])
     d["encuesta"] = pd.to_datetime(d["Fecha de pronóstico"]).dt.to_period("M")
-    d["var"] = d["Variable"].str.strip()
+    # Desde la encuesta de noviembre de 2026 el IPC se rotula "Precios minoristas (IPC nivel general-Nacional; INDEC)"
+    # (y "IPC núcleo-Nacional") en lugar de "(IPC nivel general; INDEC)": se quita el agregado para leer igual las dos.
+    d["var"] = d["Variable"].astype(str).str.strip().str.replace(r"\s*-\s*Nacional\s*;", ";", regex=True)
     d["ref"] = d["Referencia"].astype(str).str.strip()
-    d["per"] = d["Período"].astype(str).str.strip()
+    # Los años pueden venir como número entero o con decimales ("2026.0"): se normalizan.
+    d["per"] = d["Período"].astype(str).str.strip().str.replace(r"^(\d{4})\.0$", r"\1", regex=True)
+    # Los meses se comparan por mes y no por fecha exacta (en la planilla de noviembre de 2026 vienen como último día
+    # del mes: 2026-11-30).
+    d["per_mes"] = d["Período"].map(_mes)
     filas = []
     for m, g in d.groupby("encuesta"):
         f = {"fecha": m.to_timestamp()}
@@ -92,16 +101,21 @@ def leer(contenido: bytes, columnas=COLUMNAS) -> pd.DataFrame:
             r = g[(g["var"] == var) & g["ref"].str.startswith(ref_ini) & (g["per"] == periodo)]
             return float(r["Mediana"].iloc[0]) if len(r) and pd.notna(r["Mediana"].iloc[0]) else None
 
+        def val_mes(var, ref_ini, periodo: pd.Period):
+            r = g[(g["var"] == var) & g["ref"].str.startswith(ref_ini) & (g["per_mes"] == periodo)]
+            return float(r["Mediana"].iloc[0]) if len(r) and pd.notna(r["Mediana"].iloc[0]) else None
+
         ipc, nuc = "Precios minoristas (IPC nivel general; INDEC)", "Precios minoristas (IPC núcleo; INDEC)"
-        mes, sig, anio = str(m.to_timestamp().date()), str((m + 1).to_timestamp().date()), str(m.year)
-        mes_dt, sig_dt = f"{mes} 00:00:00", f"{sig} 00:00:00"
-        f["ipc_mes"] = val(ipc, "var. % mensual", mes_dt) or val(ipc, "var. % mensual", mes)
-        f["ipc_mes_siguiente"] = val(ipc, "var. % mensual", sig_dt) or val(ipc, "var. % mensual", sig)
-        f["ipc_nucleo_mes"] = val(nuc, "var. % mensual", mes_dt) or val(nuc, "var. % mensual", mes)
-        f["ipc_12m"] = val(ipc, "var. % i.a.", "Próx. 12 meses")
+        anio = str(m.year)
+        f["ipc_mes"] = val_mes(ipc, "var. % mensual", m)
+        f["ipc_mes_siguiente"] = val_mes(ipc, "var. % mensual", m + 1)
+        f["ipc_nucleo_mes"] = val_mes(nuc, "var. % mensual", m)
+        # El horizonte de 12 meses pasó de "Próx. 12 meses" a "próx. 12 meses" (noviembre de 2026).
+        doce = g.loc[g["per"].str.contains(r"pr[oó]x(?:\.|imos)?\s*12\s*meses", case=False, regex=True), "per"]
+        f["ipc_12m"] = val(ipc, "var. % i.a.", doce.iloc[0]) if len(doce) else None
         f["ipc_anio"] = val(ipc, "var. % i.a.", anio)
-        f["tamar_mes_siguiente"] = val("Tasa de interés (TAMAR)", "TNA", sig_dt) or val("Tasa de interés (TAMAR)", "TNA", sig)
-        f["tc_mes_siguiente"] = val("Tipo de cambio nominal", "$/USD", sig_dt) or val("Tipo de cambio nominal", "$/USD", sig)
+        f["tamar_mes_siguiente"] = val_mes("Tasa de interés (TAMAR)", "TNA", m + 1)
+        f["tc_mes_siguiente"] = val_mes("Tipo de cambio nominal", "$/USD", m + 1)
         f["tc_fin_anio"] = val("Tipo de cambio nominal", "$/USD", anio)
         pib = "PIB a precios constantes"
         q = m.asfreq("Q")
@@ -136,6 +150,11 @@ def validar(nuevo: pd.DataFrame, anterior: pd.DataFrame | None, columnas=COLUMNA
         if not nuevo[c].dropna().between(-30, 30).all():
             errores.append(f"{c}: fuera de rango.")
     ult = nuevo.iloc[-1]
-    if pd.isna(ult["pib_anio"]) or pd.isna(ult["ipc_12m"]):
-        errores.append("La última encuesta no trae PIB o inflación: revisar el formato de la planilla.")
+    # En la encuesta de diciembre el BCRA ya no pregunta por el año en curso (PIB, inflación anual, etc. de ese año
+    # quedan vacíos, como en 2024-12 y 2025-12): ahí el PIB que tiene que estar es el del año siguiente.
+    pib = "pib_anio_siguiente" if ult["fecha"].month == 12 else "pib_anio"
+    faltan = [c for c in (pib, "ipc_12m") if pd.isna(ult[c])]
+    if faltan:
+        errores.append(f"La última encuesta ({ult['fecha']:%Y-%m}) no trae {', '.join(faltan)}: "
+                       "revisar el formato de la planilla.")
     return errores

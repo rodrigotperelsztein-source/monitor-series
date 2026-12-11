@@ -14,7 +14,8 @@ import pandas as pd
 
 from pipeline import actualizar as a
 from pipeline import indec_api
-from pipeline.fuentes import _api_indec, _fechas, camiones_puertos, deuda, rem, ventas_combustibles
+from pipeline.fuentes import (_api_indec, _fechas, camiones_puertos, comex_gas, deuda, gas_internacional, rem,
+    ventas_combustibles)
 from pipeline.fuentes import _trimestral
 
 
@@ -187,6 +188,85 @@ class Utilidades(unittest.TestCase):
         (rotulo, serie), = _trimestral.filas(df)
         self.assertTrue(rotulo.startswith("B1B"))
         self.assertEqual((serie.index[0], serie.index[-1], serie.iloc[-1]), (pd.Period("2025Q1"), pd.Period("2026Q4"), 8))
+
+
+def _zip(archivos: dict[str, str]) -> bytes:
+    import zipfile
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w") as z:
+        for nombre, texto in archivos.items():
+            z.writestr(nombre, texto.encode("latin1"))
+    return buf.getvalue()
+
+
+class ComexGas(unittest.TestCase):
+    """Bases de comercio exterior del INDEC: el formato viejo (2002) y el nuevo (2025 en adelante)."""
+
+    VIEJO_EXPO = ("Año;Mes;NCM;Pdes;Pnet(kg);FOB(u$s)\n"
+                  "2002;01;27112100  ;208;   256717812,700;     20123126,00   \n"
+                  "2002;01;27112100  ;412;            ,700;            5,00   \n"
+                  "2002;02;10059010  ;208;         1000,000;          500,00   \n")
+    VIEJO_IMPO = ("Año;Mes;NCM;Porg;Pnet(kg);CIF(u$s)\n"
+                  "2002;01;27111100  ;212;          43,000;         1782,00   \n"
+                  "2002;02;27111100  ;212;               s;               s   \n")
+    NUEVO_EXPO = "Año;Mes;NCM;Pdes;Pnet(kg);FOB(USD)\n2026;03;27112100;203;5543339,500;1878778,98\n"
+    NUEVO_IMPO = ("Año;mes;NCM;Porg;Pnet(kg);FOB(USD);Flete(USD);Seguro(USD);CIF(USD)\n"
+                  "2026;03;27111100;224;1719920,000;985149,10;10000,00;9951,49;1005100,59\n")
+
+    def test_elige_el_csv_que_prioriza_la_ncm(self):
+        z = _zip({"expopm26.csv": "Año;Mes;NCM;Pdes;Pnet(kg);FOB(USD)\n2026;03;99999999;1;s;s\n",
+                  "exponm26.csv": self.NUEVO_EXPO, "etotnm26.csv": "Tabla;Año\n"})
+        filas, ultimo = comex_gas._filtrar(z, "exports")
+        self.assertEqual((filas, ultimo), (["exp;2026-03;27112100;203;5543339,500;1878778,98"], "2026-03"))
+
+    def test_formato_viejo_y_secreto(self):
+        lineas = ["flujo;mes;ncm;pais;kg;usd"]
+        for flujo, texto in (("exports", self.VIEJO_EXPO), ("imports", self.VIEJO_IMPO)):
+            filas, ultimo = comex_gas._filtrar(_zip({f"{flujo[:4]}m02.csv": texto}), flujo)
+            lineas += filas + [f"#ultimo;{flujo[:3]};2002;{ultimo}"]
+        df = comex_gas.leer("\n".join(lineas).encode())
+        self.assertEqual(list(df["fecha"]), [pd.Timestamp(2002, 1, 1), pd.Timestamp(2002, 2, 1)])
+        enero, febrero = df.iloc[0], df.iloc[1]
+        self.assertAlmostEqual(enero["gas_exp_t"], 256717.8134)  # incluye los 0,7 kg al país 412
+        self.assertAlmostEqual(enero["gas_exp_chile_usd"], 20.123126)
+        self.assertEqual(enero["gas_exp_brasil_usd"], 0)
+        self.assertAlmostEqual(enero["gnl_imp_t"], 0.043)
+        self.assertEqual(febrero["gas_exp_usd"], 0)  # sin operaciones: cero
+        self.assertTrue(pd.isna(febrero["gnl_imp_usd"]))  # secreto estadístico: vacío
+        self.assertEqual(df.attrs["meses_con_secreto"], ["2002-02"])
+
+    def test_el_fin_es_el_ultimo_mes_de_ambos_archivos(self):
+        lineas = ["flujo;mes;ncm;pais;kg;usd", "#ultimo;exp;2026;2026-10", "#ultimo;imp;2026;2026-09"]
+        df = comex_gas.leer("\n".join(lineas).encode())
+        self.assertEqual((df["fecha"].min(), df["fecha"].max()), (pd.Timestamp(2026, 1, 1), pd.Timestamp(2026, 9, 1)))
+
+
+class GasInternacional(unittest.TestCase):
+    def test_enlace_de_la_pagina(self):
+        html = ('<a href="https://thedocs.worldbank.org/en/doc/abc-0050012027/related/CMO-Historical-Data-Monthly.xlsx">'
+                '<a href="https://otro.example.com/CMO-Historical-Data-Monthly.xlsx">')
+        self.assertEqual(gas_internacional._enlace(html),
+                         "https://thedocs.worldbank.org/en/doc/abc-0050012027/related/CMO-Historical-Data-Monthly.xlsx")
+        self.assertIsNone(gas_internacional._enlace('<a href="https://otro.example.com/CMO-Historical-Data-Monthly.xlsx">'))
+
+    def test_leer(self):
+        enc = ["", "Crude oil, average", "Natural gas, US", "Natural gas, Europe", "Liquefied natural gas, Japan"]
+        uni = ["", "($/bbl)", "($/mmbtu)", "($/mmbtu)", "($/mmbtu)"]
+        filas = [["World Bank Commodity Price Data"], [""], [""], ["Updated on December 02, 2026"], enc, uni,
+                 ["1960M01", 1.63, 0.14, 0.40, "…"], ["1960M02", 1.63, 0.14, 0.40, "…"]]
+        buf = io.BytesIO()
+        pd.DataFrame(filas).to_excel(buf, sheet_name=gas_internacional.HOJA, header=False, index=False)
+        df = gas_internacional.leer(buf.getvalue())
+        self.assertEqual(list(df.columns), ["fecha", *gas_internacional.COLUMNAS])
+        self.assertEqual(df["fecha"].iloc[-1], pd.Timestamp(1960, 2, 1))
+        self.assertEqual(df["gas_europa"].iloc[0], 0.40)
+        self.assertTrue(df["gnl_japon"].isna().all())
+        self.assertEqual(df.attrs["actualizado"], "December 02, 2026")
+        uni[3] = "($/kg)"
+        buf = io.BytesIO()
+        pd.DataFrame(filas).to_excel(buf, sheet_name=gas_internacional.HOJA, header=False, index=False)
+        with self.assertRaises(ValueError):
+            gas_internacional.leer(buf.getvalue())
 
 
 if __name__ == "__main__":

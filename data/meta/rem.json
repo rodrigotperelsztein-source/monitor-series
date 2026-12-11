@@ -5,7 +5,7 @@
   "pagina": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Relevamiento_Expectativas_de_Mercado.asp",
   "frecuencia": "M",
   "unidad": "%",
-  "sha256": "4e759899dec322f3cc01bd2db3cc89a248c7c5e201a88bde860a7453cf18df9b",
+  "sha256": "f6faf3b2ef44fad53557a7d40ec7890ec4553610a9f9e8cf54d1ad6bcf10f639",
   "columnas": {
     "ipc_mes": {
       "nombre": "REM: inflación mensual esperada para el mes de la encuesta",
@@ -93,8 +93,8 @@
       "unidad": "Miles de millones de $"
     }
   },
-  "descargado": "2026-11-06T07:26:57Z",
-  "ultimo_periodo": "2026-10",
-  "observaciones": 125,
+  "descargado": "2026-12-11T15:38:04Z",
+  "ultimo_periodo": "2026-11",
+  "observaciones": 126,
   "original_guardado": null
 }

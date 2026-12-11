@@ -1,0 +1,31 @@
+{
+  "id": "gas_internacional",
+  "nombre": "Gas natural y GNL: precios internacionales, promedio mensual (Banco Mundial, Pink Sheet)",
+  "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+  "pagina": "https://www.worldbank.org/en/research/commodity-markets",
+  "frecuencia": "M",
+  "unidad": "Dólares por millón de BTU",
+  "sha256": "d7a0549513bec7dc4e3d86973f9ff723082cfd045b2c4a3283b6a4088ecc4e14",
+  "columnas": {
+    "gas_eeuu": {
+      "nombre": "Gas natural, EE.UU. (Henry Hub), promedio del mes",
+      "tipo": "nivel",
+      "unidad": "Dólares por millón de BTU"
+    },
+    "gas_europa": {
+      "nombre": "Gas natural, Europa (TTF), promedio del mes",
+      "tipo": "nivel",
+      "unidad": "Dólares por millón de BTU"
+    },
+    "gnl_japon": {
+      "nombre": "GNL puesto en Japón (precio de importación), promedio del mes",
+      "tipo": "nivel",
+      "unidad": "Dólares por millón de BTU"
+    }
+  },
+  "planilla_actualizada": "December 02, 2026",
+  "descargado": "2026-12-11T18:44:14Z",
+  "ultimo_periodo": "2026-11",
+  "observaciones": 803,
+  "original_guardado": null
+}

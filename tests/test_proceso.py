@@ -14,8 +14,8 @@ import pandas as pd
 
 from pipeline import actualizar as a
 from pipeline import indec_api
-from pipeline.fuentes import (_api_indec, _fechas, camiones_puertos, comex_gas, deuda, gas_internacional, rem,
-    ventas_combustibles)
+from pipeline.fuentes import (_api_indec, _fechas, camiones_puertos, comex_gas, deuda, gas_internacional,
+    produccion_gas, rem, ventas_combustibles)
 from pipeline.fuentes import _trimestral
 
 
@@ -267,6 +267,15 @@ class GasInternacional(unittest.TestCase):
         pd.DataFrame(filas).to_excel(buf, sheet_name=gas_internacional.HOJA, header=False, index=False)
         with self.assertRaises(ValueError):
             gas_internacional.leer(buf.getvalue())
+
+
+
+class ProduccionGas(unittest.TestCase):
+    def test_enlace_de_la_pagina(self):
+        self.assertEqual(produccion_gas._enlace('<a href="/sites/default/files/sescoweb_produccion_02.zip">'),
+                         "https://www.argentina.gob.ar/sites/default/files/sescoweb_produccion_02.zip")
+        self.assertIsNone(produccion_gas._enlace('<a href="https://otro.example.com/sescoweb_produccion_01.zip">'))
+        self.assertIsNone(produccion_gas._enlace('<a href="/sites/default/files/sescoweb_produccion_2009-2018.zip">'))
 
 
 if __name__ == "__main__":

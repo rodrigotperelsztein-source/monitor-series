@@ -45,13 +45,14 @@
   sin cambios en el archivo
 [came]
   archivo distinto pero mismos datos
+  (tardó 39 s)
 [patentamientos]
   archivo distinto pero mismos datos
+  (tardó 64 s)
 [ipc]
   sin cambios en el archivo
 [ipc_aperturas]
   sin cambios en el archivo
-  (tardó 34 s)
 [precios_mayoristas]
   sin cambios en el archivo
 [icc]
@@ -93,8 +94,8 @@
 [itcrm_mensual]
   sin cambios en el archivo
 [bcra]
-  archivo distinto pero mismos datos
-  (tardó 62 s)
+  actualizada: último período 2026-12 → 2026-12-13; valores revisados: 0
+  (tardó 57 s)
 [imig]
   sin cambios en el archivo
 [recaudacion]
@@ -131,7 +132,7 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [cammesa_gu_actividad]
   sin cambios en el archivo
 [sube]
-  sin cambios en el archivo
+  actualizada: último período 2026-12 → 2026-12-11; valores revisados: 0
 [turismo]
   archivo distinto pero mismos datos
 [accesos_internet]
@@ -145,9 +146,9 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [faena]
   sin cambios en el archivo
 [clima_amba]
-  archivo distinto pero mismos datos
+  actualizada: último período 2026-12 → 2026-12-06; valores revisados: 0
 [clima_amba_pronostico]
-  actualizada: último período 2026-12 → 2026-12-27; valores revisados: 309
+  actualizada: último período 2026-12 → 2026-12-28; valores revisados: 365
 [emae_letras_desest]
   sin cambios en las series de base
 [ipi_minero_desest]
@@ -167,7 +168,7 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [remuneraciones_provincias_real_desest]
   sin cambios en las series de base
 [bcra_mensual]
-  sin cambios en las series de base
+  recalculada: último período 2026-11 → 2026-11
 [bcra_real]
   sin cambios en las series de base
 [recaudacion_real]
@@ -183,13 +184,13 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [cammesa_gu_actividad_mensual]
   sin cambios en las series de base
 [sube_mensual]
-  sin cambios en las series de base
+  recalculada: último período 2026-11 → 2026-11
 [sube_desest]
   sin cambios en las series de base
 [camiones_puertos_mensual]
   sin cambios en las series de base
 [clima_amba_mensual]
-  sin cambios en las series de base
+  recalculada: último período 2026-11 → 2026-11
 [catálogo de Monitor Argy]
   1053 series
 [series de Monitor Argy (copia)]

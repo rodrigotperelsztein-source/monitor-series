@@ -5,7 +5,7 @@
   "pagina": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Principales_variables.asp",
   "frecuencia": "M",
   "unidad": "Según la serie",
-  "sha256": "29c63626edbc23f07447496c1d3f654528a723a48d909d1014780ef72885922c",
+  "sha256": "7f47fff93356d6545c7a19102fb10574161ddfc208055520d69b17dd1a46c6c7",
   "derivada_de": [
     "bcra"
   ],
@@ -374,8 +374,8 @@
       "unidad": "Millones de $"
     }
   },
-  "descargado": "2026-12-12T15:08:27Z",
-  "calculado": "2026-12-12T15:08:27Z",
+  "descargado": "2026-12-13T13:56:12Z",
+  "calculado": "2026-12-13T13:56:12Z",
   "ultimo_periodo": "2026-11",
   "observaciones": 371
 }

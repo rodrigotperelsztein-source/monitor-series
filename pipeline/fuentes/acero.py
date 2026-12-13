@@ -7,9 +7,12 @@ fila con el total del año; se controla que sumen ese total.
 """
 
 import io
+import json
 import re
 import time
 from datetime import date
+from pathlib import Path
+from urllib.parse import urlparse
 
 import pandas as pd
 import pdfplumber
@@ -45,14 +48,35 @@ NUM = r"(-?[\d.]+,\d|\d+)"
 PATRON = r"/wp-content/uploads/\d{4}/\d{2}/Produccion-Siderurgica-Argentina-[\w-]*\.pdf$"
 
 
+META = Path(__file__).resolve().parents[2] / "data" / "meta" / f"{ID}.json"
+
+
+def _ultimo_enlace() -> str | None:
+    """El enlace al PDF que se usó la última vez (data/meta/acero.json), si cumple el patrón y es del sitio."""
+    try:
+        url = json.loads(META.read_text(encoding="utf-8")).get("url", "")
+    except (OSError, ValueError):
+        return None
+    u = urlparse(url)
+    return url if u.scheme == "https" and u.hostname == urlparse(PAGINA).hostname and re.search(PATRON, u.path) else None
+
+
 def bajar(descargar, hoy: date) -> tuple[str, bytes]:
-    # De vez en cuando la página sale sin el enlace (26/11, 7/12 y 10/12 de 2026, entre corridas que sí lo
-    # encontraron): se pide una vez más antes de darla por cambiada.
+    # De vez en cuando la página sale sin el enlace (26/11, 7/12, 10/12 y 13/12 de 2026, entre corridas que sí lo
+    # encontraron, a veces dos pedidos seguidos): se pide una vez más y, si tampoco está, se usa el PDF de la última
+    # vez. Si la Cámara de verdad cambió el archivo de lugar, el control de atrasos avisa cuando pasan 50 días sin
+    # datos nuevos (MAX_DIAS_SIN_NOVEDAD de las mensuales).
     try:
         url = _enlace.buscar(descargar, PAGINA, PATRON)
     except ValueError:
         time.sleep(30)
-        url = _enlace.buscar(descargar, PAGINA, PATRON)
+        try:
+            url = _enlace.buscar(descargar, PAGINA, PATRON)
+        except ValueError:
+            url = _ultimo_enlace()
+            if url is None:
+                raise
+            print(f"  aviso: la página salió sin el enlace al PDF; se usa el de la última vez ({url}).")
     return url, descargar(url, minimo=20_000)
 
 

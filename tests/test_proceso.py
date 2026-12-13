@@ -14,7 +14,7 @@ import pandas as pd
 
 from pipeline import actualizar as a
 from pipeline import indec_api
-from pipeline.fuentes import (_api_indec, _fechas, camiones_puertos, comex_gas, deuda, gas_internacional,
+from pipeline.fuentes import (_api_indec, _fechas, acero, camiones_puertos, comex_gas, deuda, gas_internacional,
     produccion_gas, rem, ventas_combustibles)
 from pipeline.fuentes import _trimestral
 
@@ -56,6 +56,31 @@ class Camiones(unittest.TestCase):
     def test_filas(self):
         filas = camiones_puertos._filas(self.FILA.format(3, "nov"), 2026, 11)
         self.assertEqual((filas[0]["fecha"], filas[0]["total"], filas[0]["soja"]), (pd.Timestamp(2026, 11, 3), 5175, 1882))
+
+
+class Acero(unittest.TestCase):
+    PDF = "https://www.acero.org.ar/wp-content/uploads/2026/11/Produccion-Siderurgica-Argentina-1960-2026-.pdf"
+
+    def _bajar(self, html: bytes, meta: dict | None):
+        def descargar(url, minimo=0):
+            return html if url == acero.PAGINA else b"%PDF " + url.encode()
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(acero, "META", Path(d) / "acero.json"), \
+                mock.patch.object(acero.time, "sleep"):
+            if meta is not None:
+                (Path(d) / "acero.json").write_text(json.dumps(meta))
+            return _callado(acero.bajar, descargar, date(2026, 12, 13))
+
+    def test_enlace_en_la_pagina(self):
+        html = f'<a href="{self.PDF}">Producción</a>'.encode() + b" " * 3000
+        self.assertEqual(self._bajar(html, None)[0], self.PDF)
+
+    def test_pagina_sin_enlace_usa_el_de_la_ultima_vez(self):
+        self.assertEqual(self._bajar(b"x" * 3000, {"url": self.PDF})[0], self.PDF)
+
+    def test_sin_enlace_ni_uno_guardado_valido(self):
+        for meta in (None, {"url": "https://otro.sitio/wp-content/uploads/2026/11/Produccion-Siderurgica-Argentina-x.pdf"}):
+            with self.assertRaises(ValueError):
+                self._bajar(b"x" * 3000, meta)
 
 
 class Rem(unittest.TestCase):

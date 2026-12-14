@@ -45,7 +45,7 @@
   sin cambios en el archivo
 [came]
   archivo distinto pero mismos datos
-  (tardó 151 s)
+  (tardó 61 s)
 [patentamientos]
   archivo distinto pero mismos datos
 [ipc]
@@ -93,8 +93,8 @@
 [itcrm_mensual]
   sin cambios en el archivo
 [bcra]
-  actualizada: último período 2026-12 → 2026-12-14; valores revisados: 0
-  (tardó 73 s)
+  actualizada: último período 2026-12 → 2026-12-14; valores revisados: 184
+  (tardó 55 s)
 [imig]
   sin cambios en el archivo
 [recaudacion]
@@ -115,16 +115,15 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [biocombustibles]
   sin cambios en el archivo
 [petroleo]
-  archivo distinto pero mismos datos
+  actualizada: último período 2026-12 → 2026-12-11; valores revisados: 0
 [refinados]
-  archivo distinto pero mismos datos
+  actualizada: último período 2026-12 → 2026-12-11; valores revisados: 0
 [henry_hub]
   sin cambios en el archivo
 [gas_internacional]
   sin cambios en el archivo
 [acciones_energia]
   archivo distinto pero mismos datos
-  (tardó 68 s)
 [cammesa_balance]
   sin cambios en el archivo
 [cammesa_diaria]
@@ -132,7 +131,7 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [cammesa_gu_actividad]
   sin cambios en el archivo
 [sube]
-  actualizada: último período 2026-12 → 2026-12-12; valores revisados: 0
+  sin cambios en el archivo
 [turismo]
   archivo distinto pero mismos datos
 [accesos_internet]
@@ -140,15 +139,19 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [estimaciones_agricolas]
   archivo distinto pero mismos datos
 [camiones_puertos]
-  sin cambios en el archivo
+  aviso: la página se titula 2026-10 pero sus filas son de 2026-12; se usa 2026-12.
+  aviso: 4 días sin dato en la fuente: ['2024-08-31', '2025-02-28', '2025-12-31', '2026-11-29']
+  aviso: en 1 días la suma por zonas no da el total: ['2026-10-27']
+  aviso: en 1 días la suma por productos no da el total: ['2024-09-26']
+  actualizada: último período 2026-12 → 2026-12-14; valores revisados: 0
 [leche]
   sin cambios en el archivo
 [faena]
   sin cambios en el archivo
 [clima_amba]
-  actualizada: último período 2026-12 → 2026-12-07; valores revisados: 0
+  archivo distinto pero mismos datos
 [clima_amba_pronostico]
-  actualizada: último período 2026-12 → 2026-12-29; valores revisados: 358
+  actualizada: último período 2026-12 → 2026-12-29; valores revisados: 352
 [emae_letras_desest]
   sin cambios en las series de base
 [ipi_minero_desest]
@@ -170,27 +173,27 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [bcra_mensual]
   recalculada: último período 2026-11 → 2026-11
 [bcra_real]
-  sin cambios en las series de base
+  recalculada: último período 2026-10 → 2026-10
 [recaudacion_real]
   sin cambios en las series de base
 [ventas_combustibles_desest]
   sin cambios en las series de base
 [petroleo_mensual]
-  sin cambios en las series de base
+  recalculada: último período 2026-11 → 2026-11
 [refinados_mensual]
-  sin cambios en las series de base
+  recalculada: último período 2026-11 → 2026-11
 [acciones_energia_mensual]
   sin cambios en las series de base
 [cammesa_gu_actividad_mensual]
   sin cambios en las series de base
 [sube_mensual]
-  recalculada: último período 2026-11 → 2026-11
+  sin cambios en las series de base
 [sube_desest]
   sin cambios en las series de base
 [camiones_puertos_mensual]
-  sin cambios en las series de base
-[clima_amba_mensual]
   recalculada: último período 2026-11 → 2026-11
+[clima_amba_mensual]
+  sin cambios en las series de base
 [catálogo de Monitor Argy]
   1053 series
 [series de Monitor Argy (copia)]

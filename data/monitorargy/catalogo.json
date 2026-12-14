@@ -326,7 +326,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA — Informe monetario diario",
-"ultimo_periodo": "2026-12-10",
+"ultimo_periodo": "2026-12-11",
 "frescura": "vigente"
 },
 {
@@ -348,7 +348,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA — Informe monetario diario",
-"ultimo_periodo": "2026-12-10",
+"ultimo_periodo": "2026-12-11",
 "frescura": "vigente"
 },
 {
@@ -359,7 +359,7 @@
 "unidad": "musd",
 "frecuencia": "D",
 "fuente": "BCRA — Informe monetario diario",
-"ultimo_periodo": "2026-12-10",
+"ultimo_periodo": "2026-12-11",
 "frescura": "vigente"
 },
 {
@@ -403,7 +403,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA — Informe monetario diario",
-"ultimo_periodo": "2026-12-10",
+"ultimo_periodo": "2026-12-11",
 "frescura": "vigente"
 },
 {
@@ -414,7 +414,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA — Informe monetario diario",
-"ultimo_periodo": "2026-12-10",
+"ultimo_periodo": "2026-12-11",
 "frescura": "vigente"
 },
 {
@@ -425,7 +425,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-10",
+"ultimo_periodo": "2026-12-11",
 "frescura": "vigente"
 },
 {
@@ -887,7 +887,7 @@
 "unidad": "mars",
 "frecuencia": "M",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-09-01",
+"ultimo_periodo": "2026-10-01",
 "frescura": "vigente"
 },
 {
@@ -898,7 +898,7 @@
 "unidad": "mars",
 "frecuencia": "M",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-09-01",
+"ultimo_periodo": "2026-10-01",
 "frescura": "vigente"
 },
 {
@@ -1305,7 +1305,7 @@
 "unidad": "mars",
 "frecuencia": "M",
 "fuente": "BCRA — Balance consolidado de las entidades financieras",
-"ultimo_periodo": "2026-09-01",
+"ultimo_periodo": "2026-10-01",
 "frescura": "vigente"
 },
 {
@@ -1569,7 +1569,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-09",
 "frescura": "vigente"
 },
 {
@@ -3395,7 +3395,7 @@
 "unidad": "mars",
 "frecuencia": "M",
 "fuente": "BCRA — Estado de situación de deudores",
-"ultimo_periodo": "2026-09-01",
+"ultimo_periodo": "2026-10-01",
 "frescura": "vigente"
 },
 {
@@ -6541,7 +6541,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-09",
 "frescura": "vigente"
 },
 {
@@ -7003,7 +7003,7 @@
 "unidad": "mars",
 "frecuencia": "M",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-09-01",
+"ultimo_periodo": "2026-10-01",
 "frescura": "vigente"
 },
 {
@@ -7047,7 +7047,7 @@
 "unidad": "tasa",
 "frecuencia": "M",
 "fuente": "BCRA — Estado de situación de deudores",
-"ultimo_periodo": "2026-09-01",
+"ultimo_periodo": "2026-10-01",
 "frescura": "vigente"
 },
 {
@@ -7058,7 +7058,7 @@
 "unidad": "tasa",
 "frecuencia": "M",
 "fuente": "BCRA — Estado de situación de deudores",
-"ultimo_periodo": "2026-09-01",
+"ultimo_periodo": "2026-10-01",
 "frescura": "vigente"
 },
 {
@@ -7069,7 +7069,7 @@
 "unidad": "tasa",
 "frecuencia": "M",
 "fuente": "BCRA — Estado de situación de deudores",
-"ultimo_periodo": "2026-09-01",
+"ultimo_periodo": "2026-10-01",
 "frescura": "vigente"
 },
 {
@@ -7080,7 +7080,7 @@
 "unidad": "tasa",
 "frecuencia": "M",
 "fuente": "BCRA — Estado de situación de deudores",
-"ultimo_periodo": "2026-09-01",
+"ultimo_periodo": "2026-10-01",
 "frescura": "vigente"
 },
 {
@@ -7091,7 +7091,7 @@
 "unidad": "tasa",
 "frecuencia": "M",
 "fuente": "BCRA — Estado de situación de deudores",
-"ultimo_periodo": "2026-09-01",
+"ultimo_periodo": "2026-10-01",
 "frescura": "vigente"
 },
 {
@@ -7102,7 +7102,7 @@
 "unidad": "tasa",
 "frecuencia": "M",
 "fuente": "BCRA — Estado de situación de deudores",
-"ultimo_periodo": "2026-09-01",
+"ultimo_periodo": "2026-10-01",
 "frescura": "vigente"
 },
 {
@@ -7113,7 +7113,7 @@
 "unidad": "mars",
 "frecuencia": "M",
 "fuente": "BCRA — Estado de situación de deudores",
-"ultimo_periodo": "2026-09-01",
+"ultimo_periodo": "2026-10-01",
 "frescura": "vigente"
 },
 {
@@ -7124,7 +7124,7 @@
 "unidad": "mars",
 "frecuencia": "M",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-09-01",
+"ultimo_periodo": "2026-10-01",
 "frescura": "vigente"
 },
 {
@@ -7267,7 +7267,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-10",
+"ultimo_periodo": "2026-12-11",
 "frescura": "vigente"
 },
 {
@@ -7278,7 +7278,7 @@
 "unidad": "musd",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-09",
 "frescura": "vigente"
 },
 {
@@ -7289,7 +7289,7 @@
 "unidad": "musd",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-09",
 "frescura": "vigente"
 },
 {
@@ -7916,7 +7916,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-09",
 "frescura": "vigente"
 },
 {
@@ -7971,7 +7971,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-09",
 "frescura": "vigente"
 },
 {
@@ -8048,7 +8048,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-09",
 "frescura": "vigente"
 },
 {
@@ -8103,7 +8103,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-09",
 "frescura": "vigente"
 },
 {
@@ -8169,7 +8169,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-09",
 "frescura": "vigente"
 },
 {
@@ -8224,7 +8224,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-09",
 "frescura": "vigente"
 },
 {
@@ -8279,7 +8279,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-09",
 "frescura": "vigente"
 },
 {
@@ -8334,7 +8334,7 @@
 "unidad": "musd",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-09",
 "frescura": "vigente"
 },
 {
@@ -8378,7 +8378,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-09",
 "frescura": "vigente"
 },
 {
@@ -10941,7 +10941,7 @@
 "unidad": "tasa",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-10",
+"ultimo_periodo": "2026-12-11",
 "frescura": "vigente"
 },
 {
@@ -10952,7 +10952,7 @@
 "unidad": "tasa",
 "frecuencia": "D",
 "fuente": "BCRA, INDEC y REM · cálculo propio",
-"ultimo_periodo": "2026-12-10",
+"ultimo_periodo": "2026-12-11",
 "frescura": "vigente"
 },
 {
@@ -10963,7 +10963,7 @@
 "unidad": "tasa",
 "frecuencia": "D",
 "fuente": "BCRA, INDEC y REM · cálculo propio",
-"ultimo_periodo": "2026-12-10",
+"ultimo_periodo": "2026-12-11",
 "frescura": "vigente"
 },
 {
@@ -11161,7 +11161,7 @@
 "unidad": "ars",
 "frecuencia": "D",
 "fuente": "BCRA — Informe monetario diario",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-09",
 "frescura": "vigente"
 },
 {
@@ -11304,7 +11304,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-09",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {

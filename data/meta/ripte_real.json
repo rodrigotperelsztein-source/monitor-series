@@ -5,7 +5,7 @@
   "pagina": "https://www.argentina.gob.ar/trabajo/seguridadsocial/ripte",
   "frecuencia": "M",
   "unidad": "Pesos constantes",
-  "sha256": "9d703adc58adaf48d3011337a2eaf83d7242936a2da5678b0dffedc24c3387ee",
+  "sha256": "36404b47bcff05316ef82d89211dfd65d7411c44cb82264224d68f0e7c4b71eb",
   "derivada_de": [
     "ripte",
     "ipc"
@@ -36,10 +36,10 @@
       "unidad": "%"
     }
   },
-  "descargado": "2026-11-13T07:23:03Z",
-  "calculado": "2026-11-22T13:53:05Z",
+  "descargado": "2026-12-15T20:27:22Z",
+  "calculado": "2026-12-15T20:27:22Z",
   "ultimo_periodo": "2026-09",
   "observaciones": 118,
   "deflactor": "IPC nacional, nivel general (ipc.nacional_nivel_general_indice), base dic-2016=100",
-  "precios_del_ultimo_mes": "2026-10"
+  "precios_del_ultimo_mes": "2026-11"
 }

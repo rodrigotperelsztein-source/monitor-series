@@ -5,7 +5,7 @@
   "pagina": "https://www.indec.gob.ar/indec/web/Nivel4-Tema-4-43-149",
   "frecuencia": "M",
   "unidad": "Pesos por mes",
-  "sha256": "f61f048bbaf42d0b8b164be83bdf7476480ce91a705ca7c45cd031e8bb18ef4d",
+  "sha256": "ef3a75e8e5f5ef91e1da39ab298e1337f2b5be0b16256eb9eb3c040cddc82281",
   "columnas": {
     "cba": {
       "nombre": "CBA por adulto equivalente",
@@ -73,8 +73,8 @@
       "unidad": "Coeficiente"
     }
   },
-  "descargado": "2026-11-12T19:51:27Z",
-  "ultimo_periodo": "2026-10",
-  "observaciones": 127,
+  "descargado": "2026-12-15T20:27:22Z",
+  "ultimo_periodo": "2026-11",
+  "observaciones": 128,
   "original_guardado": null
 }

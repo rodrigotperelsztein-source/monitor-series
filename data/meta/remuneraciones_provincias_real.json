@@ -5,7 +5,7 @@
   "pagina": "https://www.argentina.gob.ar/trabajo/estadisticas/oede-estadisticas-provinciales",
   "frecuencia": "M",
   "unidad": "Pesos del último IPC publicado",
-  "sha256": "d72a77887e724501e4b950ac6b26703e75b3156493a5cacfad83039076afa9ac",
+  "sha256": "00750d057e1dfcd42a8703656d382fe2ec342480864a73d3fd07de94ee840e91",
   "derivada_de": [
     "remuneraciones_provincias",
     "ipc"
@@ -151,10 +151,10 @@
       "unidad": "%"
     }
   },
-  "descargado": "2026-11-12T19:51:27Z",
-  "calculado": "2026-11-22T13:53:05Z",
+  "descargado": "2026-12-15T20:27:22Z",
+  "calculado": "2026-12-15T20:27:22Z",
   "ultimo_periodo": "2026-06",
   "observaciones": 115,
   "deflactor": "IPC nacional, nivel general (ipc.nacional_nivel_general_indice)",
-  "precios_del_ultimo_mes": "2026-10"
+  "precios_del_ultimo_mes": "2026-11"
 }

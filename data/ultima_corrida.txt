@@ -1,8 +1,24 @@
-[petroleo]
-  archivo distinto pero mismos datos
-[refinados]
-  archivo distinto pero mismos datos
-[petroleo_mensual]
-  sin cambios en las series de base
-[refinados_mensual]
-  sin cambios en las series de base
+[ipc]
+  actualizada: último período 2026-10 → 2026-11; valores revisados: 0
+[ipc_aperturas]
+  actualizada: último período 2026-10 → 2026-11; valores revisados: 0
+[canastas]
+  actualizada: último período 2026-10 → 2026-11; valores revisados: 0
+[canasta_crianza]
+  sin cambios en el archivo
+[deuda]
+  ERROR de descarga: https://www.argentina.gob.ar/sites/default/files/boletin_mensual_30_11_2026.xlsx: no existe (404)
+[leche]
+  actualizada: último período 2026-10 → 2026-11; valores revisados: 0
+[salarios_real]
+  recalculada: último período 2026-09 → 2026-09
+[ripte_real]
+  recalculada: último período 2026-09 → 2026-09
+[salarios_ramas_real]
+  recalculada: último período 2026-06 → 2026-06
+[remuneraciones_provincias_real]
+  recalculada: último período 2026-06 → 2026-06
+[bcra_real]
+  recalculada: último período 2026-10 → 2026-11
+[recaudacion_real]
+  recalculada: último período 2026-10 → 2026-11

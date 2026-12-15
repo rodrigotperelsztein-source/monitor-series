@@ -5,7 +5,7 @@
   "pagina": "https://www.magyp.gob.ar/sitio/areas/ss_lecheria/estadisticas/_01_primaria/index.php",
   "frecuencia": "M",
   "unidad": "Millones de litros",
-  "sha256": "6546f8a851f2592607a7f1c07ec5e8d111d2431885607b5fa2a281fdaa53475e",
+  "sha256": "37a0a32f2937697739f55a0e8162c6dfaf424d533cfba837c8f773e396fd8efa",
   "columnas": {
     "produccion": {
       "nombre": "Producción primaria de leche",
@@ -18,8 +18,8 @@
       "unidad": "%"
     }
   },
-  "descargado": "2026-11-14T07:05:27Z",
-  "ultimo_periodo": "2026-10",
-  "observaciones": 142,
-  "original_guardado": "data/raw/leche/2026-11-14_6546f8a8.xlsx"
+  "descargado": "2026-12-15T20:27:22Z",
+  "ultimo_periodo": "2026-11",
+  "observaciones": 143,
+  "original_guardado": "data/raw/leche/2026-12-15_37a0a32f.xlsx"
 }

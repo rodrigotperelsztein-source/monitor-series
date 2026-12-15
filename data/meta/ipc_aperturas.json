@@ -5,7 +5,7 @@
   "pagina": "https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-5-31",
   "frecuencia": "M",
   "unidad": "Índice base dic-2016=100",
-  "sha256": "76387fe7fe3b4a53a72e5359bf0fe0b4ea966af76bf6f0c14563e078fb2030b0",
+  "sha256": "66c9f1020b181c72b2b66f7d53010706139af6ba4dd3620051076aaa7278ea79",
   "columnas": {
     "gba_01_1_indice": {
       "nombre": "IPC GBA - Alimentos (01.1 · pond. 20,33%) - índice",
@@ -2738,8 +2738,8 @@
       "unidad": "%"
     }
   },
-  "descargado": "2026-11-16T20:58:01Z",
-  "ultimo_periodo": "2026-10",
-  "observaciones": 119,
-  "original_guardado": "data/raw/ipc_aperturas/2026-11-16_76387fe7.csv"
+  "descargado": "2026-12-15T20:27:22Z",
+  "ultimo_periodo": "2026-11",
+  "observaciones": 120,
+  "original_guardado": "data/raw/ipc_aperturas/2026-12-15_66c9f102.csv"
 }

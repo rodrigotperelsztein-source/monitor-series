@@ -5,7 +5,7 @@
   "pagina": "https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-5-31",
   "frecuencia": "M",
   "unidad": "Índice base dic-2016=100",
-  "sha256": "59cfba453941fb682a293461275d7c169a84bf0a4b16979e1c2111bc4970efe3",
+  "sha256": "12994df3b48040f1f32c21addc67b15929743308c529c2f1fb9ccb0030e77ada",
   "columnas": {
     "nacional_nivel_general_indice": {
       "nombre": "IPC Nacional - Nivel general - índice",
@@ -1898,8 +1898,8 @@
       "unidad": "%"
     }
   },
-  "descargado": "2026-11-12T19:51:27Z",
-  "ultimo_periodo": "2026-10",
-  "observaciones": 119,
-  "original_guardado": "data/raw/ipc/2026-11-12_59cfba45.csv"
+  "descargado": "2026-12-15T20:27:22Z",
+  "ultimo_periodo": "2026-11",
+  "observaciones": 120,
+  "original_guardado": "data/raw/ipc/2026-12-15_12994df3.csv.gz"
 }

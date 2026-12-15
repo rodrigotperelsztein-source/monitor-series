@@ -5,7 +5,7 @@
   "pagina": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Principales_variables.asp",
   "frecuencia": "M",
   "unidad": "Millones de $ de dic-2016",
-  "sha256": "f3b84290ec84a9ac052a40967eb528dfe4dc081faaedc22d200330228f10c6b3",
+  "sha256": "ee5d4c9f3d54a4cf7877daae672c1c989c5066b35901b979bad7a1b28f95500e",
   "derivada_de": [
     "bcra_mensual",
     "ipc"
@@ -171,9 +171,9 @@
       "unidad": "%"
     }
   },
-  "descargado": "2026-12-14T21:08:10Z",
-  "calculado": "2026-12-14T21:08:10Z",
-  "ultimo_periodo": "2026-10",
-  "observaciones": 119,
+  "descargado": "2026-12-15T20:27:22Z",
+  "calculado": "2026-12-15T20:27:22Z",
+  "ultimo_periodo": "2026-11",
+  "observaciones": 120,
   "deflactor": "IPC nacional, nivel general (ipc.nacional_nivel_general_indice), base dic-2016=100"
 }

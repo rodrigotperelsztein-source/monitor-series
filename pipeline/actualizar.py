@@ -14,6 +14,7 @@ En ningún caso se modifica una fuente que falló.
 """
 
 import argparse
+import gzip
 import hashlib
 import json
 import os
@@ -274,7 +275,15 @@ def procesar(fuente, forzar: bool, ahora: str, hoy: date) -> str:
     if getattr(fuente, "GUARDAR_ORIGINAL", True):
         raw = DATA / "raw" / fid / f"{ahora[:10]}_{huella[:8]}.{fuente.EXTENSION}"
         raw.parent.mkdir(parents=True, exist_ok=True)
-        raw.write_bytes(contenido)
+        # GitHub rechaza cualquier archivo de más de 100 MB y el rechazo voltea el commit entero, así que
+        # una corrida pierde todas las fuentes por culpa de una. Pasó el 15 de diciembre de 2026: el
+        # original del IPC, que cuando viene de la API del INDEC es un JSON de todas las regiones desde
+        # 2016 en una sola línea, llegó a 106 MB. Comprimido ese mismo archivo baja a unos pocos MB.
+        if len(contenido) > LIMITE_RAW:
+            raw = raw.with_name(raw.name + ".gz")
+            raw.write_bytes(gzip.compress(contenido, 6))
+        else:
+            raw.write_bytes(contenido)
 
     nuevo.to_csv(p_csv, index=False, date_format="%Y-%m-%d", float_format="%.6f")
     formato = "%Y-%m-%d" if fuente.FRECUENCIA == "D" else "%Y-%m"
@@ -352,6 +361,10 @@ TOLERANCIA_DIAS = {"D": 10, "M": 50, "Q": 130, "S": 220, "A": 420}
 # siguiente. Treinta y cinco días son más de un período mensual: en un mes normal nunca se llega. Una fuente
 # puede fijar el suyo con DIAS_PARA_INSISTIR.
 DIAS_PARA_INSISTIR = 35
+
+# A partir de este tamaño el original se guarda comprimido, para no chocar con el límite de 100 MB por
+# archivo de GitHub. Quedan 50 MB de margen porque la huella se calcula sobre el contenido sin comprimir.
+LIMITE_RAW = 50_000_000
 
 
 def atrasos(hoy: date) -> list[tuple[str, int, int]]:

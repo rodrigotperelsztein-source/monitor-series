@@ -1,0 +1,2640 @@
+{
+  "id": "estimaciones_provinciales",
+  "nombre": "Estimaciones agrícolas por provincia: superficie y producción por cultivo (Secretaría de Agricultura)",
+  "url": "https://datos.magyp.gob.ar/dataset/9e1e77ba-267e-4eaa-a59f-3296e86b5f36/resource/95d066e6-8a0f-4a80-b59d-6f28f88eacd5/download/estimaciones-agricolas-2026-03.csv",
+  "pagina": "https://datos.magyp.gob.ar/dataset/estimaciones-agricolas",
+  "frecuencia": "A",
+  "unidad": "Toneladas",
+  "sha256": "7a47a6d356258a69ce0010031f9b2f45ea4c873901d8f812c7c394d9946f9395",
+  "columnas": {
+    "soja_total_buenos_aires_sembrada_ha": {
+      "nombre": "Soja total en Buenos Aires: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "soja_total_buenos_aires_cosechada_ha": {
+      "nombre": "Soja total en Buenos Aires: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "soja_total_buenos_aires_produccion_t": {
+      "nombre": "Soja total en Buenos Aires: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "soja_total_catamarca_sembrada_ha": {
+      "nombre": "Soja total en Catamarca: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "soja_total_catamarca_cosechada_ha": {
+      "nombre": "Soja total en Catamarca: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "soja_total_catamarca_produccion_t": {
+      "nombre": "Soja total en Catamarca: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "soja_total_chaco_sembrada_ha": {
+      "nombre": "Soja total en Chaco: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "soja_total_chaco_cosechada_ha": {
+      "nombre": "Soja total en Chaco: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "soja_total_chaco_produccion_t": {
+      "nombre": "Soja total en Chaco: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "soja_total_corrientes_sembrada_ha": {
+      "nombre": "Soja total en Corrientes: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "soja_total_corrientes_cosechada_ha": {
+      "nombre": "Soja total en Corrientes: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "soja_total_corrientes_produccion_t": {
+      "nombre": "Soja total en Corrientes: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "soja_total_cordoba_sembrada_ha": {
+      "nombre": "Soja total en Córdoba: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "soja_total_cordoba_cosechada_ha": {
+      "nombre": "Soja total en Córdoba: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "soja_total_cordoba_produccion_t": {
+      "nombre": "Soja total en Córdoba: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "soja_total_entre_rios_sembrada_ha": {
+      "nombre": "Soja total en Entre Ríos: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "soja_total_entre_rios_cosechada_ha": {
+      "nombre": "Soja total en Entre Ríos: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "soja_total_entre_rios_produccion_t": {
+      "nombre": "Soja total en Entre Ríos: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "soja_total_formosa_sembrada_ha": {
+      "nombre": "Soja total en Formosa: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "soja_total_formosa_cosechada_ha": {
+      "nombre": "Soja total en Formosa: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "soja_total_formosa_produccion_t": {
+      "nombre": "Soja total en Formosa: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "soja_total_jujuy_sembrada_ha": {
+      "nombre": "Soja total en Jujuy: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "soja_total_jujuy_cosechada_ha": {
+      "nombre": "Soja total en Jujuy: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "soja_total_jujuy_produccion_t": {
+      "nombre": "Soja total en Jujuy: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "soja_total_la_pampa_sembrada_ha": {
+      "nombre": "Soja total en La Pampa: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "soja_total_la_pampa_cosechada_ha": {
+      "nombre": "Soja total en La Pampa: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "soja_total_la_pampa_produccion_t": {
+      "nombre": "Soja total en La Pampa: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "soja_total_misiones_sembrada_ha": {
+      "nombre": "Soja total en Misiones: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "soja_total_misiones_cosechada_ha": {
+      "nombre": "Soja total en Misiones: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "soja_total_misiones_produccion_t": {
+      "nombre": "Soja total en Misiones: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "soja_total_salta_sembrada_ha": {
+      "nombre": "Soja total en Salta: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "soja_total_salta_cosechada_ha": {
+      "nombre": "Soja total en Salta: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "soja_total_salta_produccion_t": {
+      "nombre": "Soja total en Salta: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "soja_total_san_luis_sembrada_ha": {
+      "nombre": "Soja total en San Luis: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "soja_total_san_luis_cosechada_ha": {
+      "nombre": "Soja total en San Luis: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "soja_total_san_luis_produccion_t": {
+      "nombre": "Soja total en San Luis: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "soja_total_santa_fe_sembrada_ha": {
+      "nombre": "Soja total en Santa Fe: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "soja_total_santa_fe_cosechada_ha": {
+      "nombre": "Soja total en Santa Fe: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "soja_total_santa_fe_produccion_t": {
+      "nombre": "Soja total en Santa Fe: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "soja_total_santiago_del_estero_sembrada_ha": {
+      "nombre": "Soja total en Santiago del Estero: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "soja_total_santiago_del_estero_cosechada_ha": {
+      "nombre": "Soja total en Santiago del Estero: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "soja_total_santiago_del_estero_produccion_t": {
+      "nombre": "Soja total en Santiago del Estero: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "soja_total_tucuman_sembrada_ha": {
+      "nombre": "Soja total en Tucumán: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "soja_total_tucuman_cosechada_ha": {
+      "nombre": "Soja total en Tucumán: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "soja_total_tucuman_produccion_t": {
+      "nombre": "Soja total en Tucumán: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "maiz_buenos_aires_sembrada_ha": {
+      "nombre": "Maíz en Buenos Aires: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "maiz_buenos_aires_cosechada_ha": {
+      "nombre": "Maíz en Buenos Aires: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "maiz_buenos_aires_produccion_t": {
+      "nombre": "Maíz en Buenos Aires: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "maiz_catamarca_sembrada_ha": {
+      "nombre": "Maíz en Catamarca: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "maiz_catamarca_cosechada_ha": {
+      "nombre": "Maíz en Catamarca: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "maiz_catamarca_produccion_t": {
+      "nombre": "Maíz en Catamarca: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "maiz_chaco_sembrada_ha": {
+      "nombre": "Maíz en Chaco: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "maiz_chaco_cosechada_ha": {
+      "nombre": "Maíz en Chaco: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "maiz_chaco_produccion_t": {
+      "nombre": "Maíz en Chaco: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "maiz_corrientes_sembrada_ha": {
+      "nombre": "Maíz en Corrientes: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "maiz_corrientes_cosechada_ha": {
+      "nombre": "Maíz en Corrientes: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "maiz_corrientes_produccion_t": {
+      "nombre": "Maíz en Corrientes: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "maiz_cordoba_sembrada_ha": {
+      "nombre": "Maíz en Córdoba: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "maiz_cordoba_cosechada_ha": {
+      "nombre": "Maíz en Córdoba: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "maiz_cordoba_produccion_t": {
+      "nombre": "Maíz en Córdoba: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "maiz_entre_rios_sembrada_ha": {
+      "nombre": "Maíz en Entre Ríos: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "maiz_entre_rios_cosechada_ha": {
+      "nombre": "Maíz en Entre Ríos: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "maiz_entre_rios_produccion_t": {
+      "nombre": "Maíz en Entre Ríos: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "maiz_formosa_sembrada_ha": {
+      "nombre": "Maíz en Formosa: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "maiz_formosa_cosechada_ha": {
+      "nombre": "Maíz en Formosa: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "maiz_formosa_produccion_t": {
+      "nombre": "Maíz en Formosa: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "maiz_jujuy_sembrada_ha": {
+      "nombre": "Maíz en Jujuy: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "maiz_jujuy_cosechada_ha": {
+      "nombre": "Maíz en Jujuy: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "maiz_jujuy_produccion_t": {
+      "nombre": "Maíz en Jujuy: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "maiz_la_pampa_sembrada_ha": {
+      "nombre": "Maíz en La Pampa: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "maiz_la_pampa_cosechada_ha": {
+      "nombre": "Maíz en La Pampa: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "maiz_la_pampa_produccion_t": {
+      "nombre": "Maíz en La Pampa: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "maiz_misiones_sembrada_ha": {
+      "nombre": "Maíz en Misiones: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "maiz_misiones_cosechada_ha": {
+      "nombre": "Maíz en Misiones: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "maiz_misiones_produccion_t": {
+      "nombre": "Maíz en Misiones: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "maiz_salta_sembrada_ha": {
+      "nombre": "Maíz en Salta: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "maiz_salta_cosechada_ha": {
+      "nombre": "Maíz en Salta: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "maiz_salta_produccion_t": {
+      "nombre": "Maíz en Salta: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "maiz_san_luis_sembrada_ha": {
+      "nombre": "Maíz en San Luis: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "maiz_san_luis_cosechada_ha": {
+      "nombre": "Maíz en San Luis: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "maiz_san_luis_produccion_t": {
+      "nombre": "Maíz en San Luis: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "maiz_santa_fe_sembrada_ha": {
+      "nombre": "Maíz en Santa Fe: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "maiz_santa_fe_cosechada_ha": {
+      "nombre": "Maíz en Santa Fe: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "maiz_santa_fe_produccion_t": {
+      "nombre": "Maíz en Santa Fe: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "maiz_santiago_del_estero_sembrada_ha": {
+      "nombre": "Maíz en Santiago del Estero: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "maiz_santiago_del_estero_cosechada_ha": {
+      "nombre": "Maíz en Santiago del Estero: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "maiz_santiago_del_estero_produccion_t": {
+      "nombre": "Maíz en Santiago del Estero: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "maiz_tucuman_sembrada_ha": {
+      "nombre": "Maíz en Tucumán: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "maiz_tucuman_cosechada_ha": {
+      "nombre": "Maíz en Tucumán: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "maiz_tucuman_produccion_t": {
+      "nombre": "Maíz en Tucumán: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "trigo_total_buenos_aires_sembrada_ha": {
+      "nombre": "Trigo total en Buenos Aires: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_total_buenos_aires_cosechada_ha": {
+      "nombre": "Trigo total en Buenos Aires: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_total_buenos_aires_produccion_t": {
+      "nombre": "Trigo total en Buenos Aires: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "trigo_total_catamarca_sembrada_ha": {
+      "nombre": "Trigo total en Catamarca: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_total_catamarca_cosechada_ha": {
+      "nombre": "Trigo total en Catamarca: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_total_catamarca_produccion_t": {
+      "nombre": "Trigo total en Catamarca: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "trigo_total_chaco_sembrada_ha": {
+      "nombre": "Trigo total en Chaco: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_total_chaco_cosechada_ha": {
+      "nombre": "Trigo total en Chaco: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_total_chaco_produccion_t": {
+      "nombre": "Trigo total en Chaco: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "trigo_total_corrientes_sembrada_ha": {
+      "nombre": "Trigo total en Corrientes: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_total_corrientes_cosechada_ha": {
+      "nombre": "Trigo total en Corrientes: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_total_corrientes_produccion_t": {
+      "nombre": "Trigo total en Corrientes: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "trigo_total_cordoba_sembrada_ha": {
+      "nombre": "Trigo total en Córdoba: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_total_cordoba_cosechada_ha": {
+      "nombre": "Trigo total en Córdoba: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_total_cordoba_produccion_t": {
+      "nombre": "Trigo total en Córdoba: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "trigo_total_entre_rios_sembrada_ha": {
+      "nombre": "Trigo total en Entre Ríos: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_total_entre_rios_cosechada_ha": {
+      "nombre": "Trigo total en Entre Ríos: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_total_entre_rios_produccion_t": {
+      "nombre": "Trigo total en Entre Ríos: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "trigo_total_formosa_sembrada_ha": {
+      "nombre": "Trigo total en Formosa: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_total_formosa_cosechada_ha": {
+      "nombre": "Trigo total en Formosa: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_total_formosa_produccion_t": {
+      "nombre": "Trigo total en Formosa: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "trigo_total_jujuy_sembrada_ha": {
+      "nombre": "Trigo total en Jujuy: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_total_jujuy_cosechada_ha": {
+      "nombre": "Trigo total en Jujuy: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_total_jujuy_produccion_t": {
+      "nombre": "Trigo total en Jujuy: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "trigo_total_la_pampa_sembrada_ha": {
+      "nombre": "Trigo total en La Pampa: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_total_la_pampa_cosechada_ha": {
+      "nombre": "Trigo total en La Pampa: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_total_la_pampa_produccion_t": {
+      "nombre": "Trigo total en La Pampa: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "trigo_total_salta_sembrada_ha": {
+      "nombre": "Trigo total en Salta: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_total_salta_cosechada_ha": {
+      "nombre": "Trigo total en Salta: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_total_salta_produccion_t": {
+      "nombre": "Trigo total en Salta: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "trigo_total_san_luis_sembrada_ha": {
+      "nombre": "Trigo total en San Luis: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_total_san_luis_cosechada_ha": {
+      "nombre": "Trigo total en San Luis: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_total_san_luis_produccion_t": {
+      "nombre": "Trigo total en San Luis: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "trigo_total_santa_fe_sembrada_ha": {
+      "nombre": "Trigo total en Santa Fe: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_total_santa_fe_cosechada_ha": {
+      "nombre": "Trigo total en Santa Fe: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_total_santa_fe_produccion_t": {
+      "nombre": "Trigo total en Santa Fe: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "trigo_total_santiago_del_estero_sembrada_ha": {
+      "nombre": "Trigo total en Santiago del Estero: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_total_santiago_del_estero_cosechada_ha": {
+      "nombre": "Trigo total en Santiago del Estero: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_total_santiago_del_estero_produccion_t": {
+      "nombre": "Trigo total en Santiago del Estero: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "trigo_total_tucuman_sembrada_ha": {
+      "nombre": "Trigo total en Tucumán: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_total_tucuman_cosechada_ha": {
+      "nombre": "Trigo total en Tucumán: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_total_tucuman_produccion_t": {
+      "nombre": "Trigo total en Tucumán: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "trigo_candeal_buenos_aires_sembrada_ha": {
+      "nombre": "Trigo candeal en Buenos Aires: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_candeal_buenos_aires_cosechada_ha": {
+      "nombre": "Trigo candeal en Buenos Aires: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_candeal_buenos_aires_produccion_t": {
+      "nombre": "Trigo candeal en Buenos Aires: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "trigo_candeal_catamarca_sembrada_ha": {
+      "nombre": "Trigo candeal en Catamarca: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_candeal_catamarca_cosechada_ha": {
+      "nombre": "Trigo candeal en Catamarca: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_candeal_catamarca_produccion_t": {
+      "nombre": "Trigo candeal en Catamarca: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "trigo_candeal_cordoba_sembrada_ha": {
+      "nombre": "Trigo candeal en Córdoba: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_candeal_cordoba_cosechada_ha": {
+      "nombre": "Trigo candeal en Córdoba: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_candeal_cordoba_produccion_t": {
+      "nombre": "Trigo candeal en Córdoba: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "trigo_candeal_entre_rios_sembrada_ha": {
+      "nombre": "Trigo candeal en Entre Ríos: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_candeal_entre_rios_cosechada_ha": {
+      "nombre": "Trigo candeal en Entre Ríos: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_candeal_entre_rios_produccion_t": {
+      "nombre": "Trigo candeal en Entre Ríos: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "trigo_candeal_formosa_sembrada_ha": {
+      "nombre": "Trigo candeal en Formosa: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_candeal_formosa_cosechada_ha": {
+      "nombre": "Trigo candeal en Formosa: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_candeal_formosa_produccion_t": {
+      "nombre": "Trigo candeal en Formosa: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "trigo_candeal_la_pampa_sembrada_ha": {
+      "nombre": "Trigo candeal en La Pampa: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_candeal_la_pampa_cosechada_ha": {
+      "nombre": "Trigo candeal en La Pampa: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_candeal_la_pampa_produccion_t": {
+      "nombre": "Trigo candeal en La Pampa: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "trigo_candeal_salta_sembrada_ha": {
+      "nombre": "Trigo candeal en Salta: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_candeal_salta_cosechada_ha": {
+      "nombre": "Trigo candeal en Salta: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_candeal_salta_produccion_t": {
+      "nombre": "Trigo candeal en Salta: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "trigo_candeal_san_luis_sembrada_ha": {
+      "nombre": "Trigo candeal en San Luis: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_candeal_san_luis_cosechada_ha": {
+      "nombre": "Trigo candeal en San Luis: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_candeal_san_luis_produccion_t": {
+      "nombre": "Trigo candeal en San Luis: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "trigo_candeal_santa_fe_sembrada_ha": {
+      "nombre": "Trigo candeal en Santa Fe: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_candeal_santa_fe_cosechada_ha": {
+      "nombre": "Trigo candeal en Santa Fe: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_candeal_santa_fe_produccion_t": {
+      "nombre": "Trigo candeal en Santa Fe: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "trigo_candeal_santiago_del_estero_sembrada_ha": {
+      "nombre": "Trigo candeal en Santiago del Estero: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_candeal_santiago_del_estero_cosechada_ha": {
+      "nombre": "Trigo candeal en Santiago del Estero: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_candeal_santiago_del_estero_produccion_t": {
+      "nombre": "Trigo candeal en Santiago del Estero: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "trigo_candeal_tucuman_sembrada_ha": {
+      "nombre": "Trigo candeal en Tucumán: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_candeal_tucuman_cosechada_ha": {
+      "nombre": "Trigo candeal en Tucumán: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "trigo_candeal_tucuman_produccion_t": {
+      "nombre": "Trigo candeal en Tucumán: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "girasol_buenos_aires_sembrada_ha": {
+      "nombre": "Girasol en Buenos Aires: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "girasol_buenos_aires_cosechada_ha": {
+      "nombre": "Girasol en Buenos Aires: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "girasol_buenos_aires_produccion_t": {
+      "nombre": "Girasol en Buenos Aires: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "girasol_catamarca_sembrada_ha": {
+      "nombre": "Girasol en Catamarca: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "girasol_catamarca_cosechada_ha": {
+      "nombre": "Girasol en Catamarca: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "girasol_catamarca_produccion_t": {
+      "nombre": "Girasol en Catamarca: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "girasol_chaco_sembrada_ha": {
+      "nombre": "Girasol en Chaco: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "girasol_chaco_cosechada_ha": {
+      "nombre": "Girasol en Chaco: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "girasol_chaco_produccion_t": {
+      "nombre": "Girasol en Chaco: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "girasol_corrientes_sembrada_ha": {
+      "nombre": "Girasol en Corrientes: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "girasol_corrientes_cosechada_ha": {
+      "nombre": "Girasol en Corrientes: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "girasol_corrientes_produccion_t": {
+      "nombre": "Girasol en Corrientes: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "girasol_cordoba_sembrada_ha": {
+      "nombre": "Girasol en Córdoba: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "girasol_cordoba_cosechada_ha": {
+      "nombre": "Girasol en Córdoba: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "girasol_cordoba_produccion_t": {
+      "nombre": "Girasol en Córdoba: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "girasol_entre_rios_sembrada_ha": {
+      "nombre": "Girasol en Entre Ríos: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "girasol_entre_rios_cosechada_ha": {
+      "nombre": "Girasol en Entre Ríos: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "girasol_entre_rios_produccion_t": {
+      "nombre": "Girasol en Entre Ríos: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "girasol_formosa_sembrada_ha": {
+      "nombre": "Girasol en Formosa: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "girasol_formosa_cosechada_ha": {
+      "nombre": "Girasol en Formosa: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "girasol_formosa_produccion_t": {
+      "nombre": "Girasol en Formosa: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "girasol_la_pampa_sembrada_ha": {
+      "nombre": "Girasol en La Pampa: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "girasol_la_pampa_cosechada_ha": {
+      "nombre": "Girasol en La Pampa: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "girasol_la_pampa_produccion_t": {
+      "nombre": "Girasol en La Pampa: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "girasol_salta_sembrada_ha": {
+      "nombre": "Girasol en Salta: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "girasol_salta_cosechada_ha": {
+      "nombre": "Girasol en Salta: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "girasol_salta_produccion_t": {
+      "nombre": "Girasol en Salta: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "girasol_san_luis_sembrada_ha": {
+      "nombre": "Girasol en San Luis: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "girasol_san_luis_cosechada_ha": {
+      "nombre": "Girasol en San Luis: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "girasol_san_luis_produccion_t": {
+      "nombre": "Girasol en San Luis: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "girasol_santa_fe_sembrada_ha": {
+      "nombre": "Girasol en Santa Fe: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "girasol_santa_fe_cosechada_ha": {
+      "nombre": "Girasol en Santa Fe: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "girasol_santa_fe_produccion_t": {
+      "nombre": "Girasol en Santa Fe: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "girasol_santiago_del_estero_sembrada_ha": {
+      "nombre": "Girasol en Santiago del Estero: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "girasol_santiago_del_estero_cosechada_ha": {
+      "nombre": "Girasol en Santiago del Estero: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "girasol_santiago_del_estero_produccion_t": {
+      "nombre": "Girasol en Santiago del Estero: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "girasol_tucuman_sembrada_ha": {
+      "nombre": "Girasol en Tucumán: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "girasol_tucuman_cosechada_ha": {
+      "nombre": "Girasol en Tucumán: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "girasol_tucuman_produccion_t": {
+      "nombre": "Girasol en Tucumán: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "sorgo_buenos_aires_sembrada_ha": {
+      "nombre": "Sorgo en Buenos Aires: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "sorgo_buenos_aires_cosechada_ha": {
+      "nombre": "Sorgo en Buenos Aires: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "sorgo_buenos_aires_produccion_t": {
+      "nombre": "Sorgo en Buenos Aires: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "sorgo_catamarca_sembrada_ha": {
+      "nombre": "Sorgo en Catamarca: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "sorgo_catamarca_cosechada_ha": {
+      "nombre": "Sorgo en Catamarca: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "sorgo_catamarca_produccion_t": {
+      "nombre": "Sorgo en Catamarca: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "sorgo_chaco_sembrada_ha": {
+      "nombre": "Sorgo en Chaco: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "sorgo_chaco_cosechada_ha": {
+      "nombre": "Sorgo en Chaco: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "sorgo_chaco_produccion_t": {
+      "nombre": "Sorgo en Chaco: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "sorgo_corrientes_sembrada_ha": {
+      "nombre": "Sorgo en Corrientes: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "sorgo_corrientes_cosechada_ha": {
+      "nombre": "Sorgo en Corrientes: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "sorgo_corrientes_produccion_t": {
+      "nombre": "Sorgo en Corrientes: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "sorgo_cordoba_sembrada_ha": {
+      "nombre": "Sorgo en Córdoba: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "sorgo_cordoba_cosechada_ha": {
+      "nombre": "Sorgo en Córdoba: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "sorgo_cordoba_produccion_t": {
+      "nombre": "Sorgo en Córdoba: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "sorgo_entre_rios_sembrada_ha": {
+      "nombre": "Sorgo en Entre Ríos: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "sorgo_entre_rios_cosechada_ha": {
+      "nombre": "Sorgo en Entre Ríos: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "sorgo_entre_rios_produccion_t": {
+      "nombre": "Sorgo en Entre Ríos: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "sorgo_formosa_sembrada_ha": {
+      "nombre": "Sorgo en Formosa: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "sorgo_formosa_cosechada_ha": {
+      "nombre": "Sorgo en Formosa: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "sorgo_formosa_produccion_t": {
+      "nombre": "Sorgo en Formosa: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "sorgo_jujuy_sembrada_ha": {
+      "nombre": "Sorgo en Jujuy: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "sorgo_jujuy_cosechada_ha": {
+      "nombre": "Sorgo en Jujuy: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "sorgo_jujuy_produccion_t": {
+      "nombre": "Sorgo en Jujuy: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "sorgo_la_pampa_sembrada_ha": {
+      "nombre": "Sorgo en La Pampa: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "sorgo_la_pampa_cosechada_ha": {
+      "nombre": "Sorgo en La Pampa: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "sorgo_la_pampa_produccion_t": {
+      "nombre": "Sorgo en La Pampa: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "sorgo_salta_sembrada_ha": {
+      "nombre": "Sorgo en Salta: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "sorgo_salta_cosechada_ha": {
+      "nombre": "Sorgo en Salta: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "sorgo_salta_produccion_t": {
+      "nombre": "Sorgo en Salta: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "sorgo_san_luis_sembrada_ha": {
+      "nombre": "Sorgo en San Luis: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "sorgo_san_luis_cosechada_ha": {
+      "nombre": "Sorgo en San Luis: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "sorgo_san_luis_produccion_t": {
+      "nombre": "Sorgo en San Luis: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "sorgo_santa_fe_sembrada_ha": {
+      "nombre": "Sorgo en Santa Fe: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "sorgo_santa_fe_cosechada_ha": {
+      "nombre": "Sorgo en Santa Fe: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "sorgo_santa_fe_produccion_t": {
+      "nombre": "Sorgo en Santa Fe: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "sorgo_santiago_del_estero_sembrada_ha": {
+      "nombre": "Sorgo en Santiago del Estero: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "sorgo_santiago_del_estero_cosechada_ha": {
+      "nombre": "Sorgo en Santiago del Estero: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "sorgo_santiago_del_estero_produccion_t": {
+      "nombre": "Sorgo en Santiago del Estero: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "sorgo_tucuman_sembrada_ha": {
+      "nombre": "Sorgo en Tucumán: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "sorgo_tucuman_cosechada_ha": {
+      "nombre": "Sorgo en Tucumán: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "sorgo_tucuman_produccion_t": {
+      "nombre": "Sorgo en Tucumán: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "cebada_total_buenos_aires_sembrada_ha": {
+      "nombre": "Cebada total en Buenos Aires: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cebada_total_buenos_aires_cosechada_ha": {
+      "nombre": "Cebada total en Buenos Aires: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cebada_total_buenos_aires_produccion_t": {
+      "nombre": "Cebada total en Buenos Aires: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "cebada_total_cordoba_sembrada_ha": {
+      "nombre": "Cebada total en Córdoba: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cebada_total_cordoba_cosechada_ha": {
+      "nombre": "Cebada total en Córdoba: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cebada_total_cordoba_produccion_t": {
+      "nombre": "Cebada total en Córdoba: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "cebada_total_entre_rios_sembrada_ha": {
+      "nombre": "Cebada total en Entre Ríos: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cebada_total_entre_rios_cosechada_ha": {
+      "nombre": "Cebada total en Entre Ríos: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cebada_total_entre_rios_produccion_t": {
+      "nombre": "Cebada total en Entre Ríos: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "cebada_total_la_pampa_sembrada_ha": {
+      "nombre": "Cebada total en La Pampa: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cebada_total_la_pampa_cosechada_ha": {
+      "nombre": "Cebada total en La Pampa: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cebada_total_la_pampa_produccion_t": {
+      "nombre": "Cebada total en La Pampa: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "cebada_total_salta_sembrada_ha": {
+      "nombre": "Cebada total en Salta: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cebada_total_salta_cosechada_ha": {
+      "nombre": "Cebada total en Salta: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cebada_total_salta_produccion_t": {
+      "nombre": "Cebada total en Salta: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "cebada_total_san_luis_sembrada_ha": {
+      "nombre": "Cebada total en San Luis: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cebada_total_san_luis_cosechada_ha": {
+      "nombre": "Cebada total en San Luis: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cebada_total_san_luis_produccion_t": {
+      "nombre": "Cebada total en San Luis: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "cebada_total_santa_fe_sembrada_ha": {
+      "nombre": "Cebada total en Santa Fe: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cebada_total_santa_fe_cosechada_ha": {
+      "nombre": "Cebada total en Santa Fe: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cebada_total_santa_fe_produccion_t": {
+      "nombre": "Cebada total en Santa Fe: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "cebada_total_santiago_del_estero_sembrada_ha": {
+      "nombre": "Cebada total en Santiago del Estero: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cebada_total_santiago_del_estero_cosechada_ha": {
+      "nombre": "Cebada total en Santiago del Estero: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cebada_total_santiago_del_estero_produccion_t": {
+      "nombre": "Cebada total en Santiago del Estero: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "cebada_total_tucuman_sembrada_ha": {
+      "nombre": "Cebada total en Tucumán: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cebada_total_tucuman_cosechada_ha": {
+      "nombre": "Cebada total en Tucumán: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cebada_total_tucuman_produccion_t": {
+      "nombre": "Cebada total en Tucumán: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "arroz_chaco_sembrada_ha": {
+      "nombre": "Arroz en Chaco: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "arroz_chaco_cosechada_ha": {
+      "nombre": "Arroz en Chaco: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "arroz_chaco_produccion_t": {
+      "nombre": "Arroz en Chaco: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "arroz_corrientes_sembrada_ha": {
+      "nombre": "Arroz en Corrientes: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "arroz_corrientes_cosechada_ha": {
+      "nombre": "Arroz en Corrientes: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "arroz_corrientes_produccion_t": {
+      "nombre": "Arroz en Corrientes: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "arroz_entre_rios_sembrada_ha": {
+      "nombre": "Arroz en Entre Ríos: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "arroz_entre_rios_cosechada_ha": {
+      "nombre": "Arroz en Entre Ríos: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "arroz_entre_rios_produccion_t": {
+      "nombre": "Arroz en Entre Ríos: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "arroz_formosa_sembrada_ha": {
+      "nombre": "Arroz en Formosa: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "arroz_formosa_cosechada_ha": {
+      "nombre": "Arroz en Formosa: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "arroz_formosa_produccion_t": {
+      "nombre": "Arroz en Formosa: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "arroz_santa_fe_sembrada_ha": {
+      "nombre": "Arroz en Santa Fe: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "arroz_santa_fe_cosechada_ha": {
+      "nombre": "Arroz en Santa Fe: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "arroz_santa_fe_produccion_t": {
+      "nombre": "Arroz en Santa Fe: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "mani_buenos_aires_sembrada_ha": {
+      "nombre": "Maní en Buenos Aires: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "mani_buenos_aires_cosechada_ha": {
+      "nombre": "Maní en Buenos Aires: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "mani_buenos_aires_produccion_t": {
+      "nombre": "Maní en Buenos Aires: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "mani_catamarca_sembrada_ha": {
+      "nombre": "Maní en Catamarca: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "mani_catamarca_cosechada_ha": {
+      "nombre": "Maní en Catamarca: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "mani_catamarca_produccion_t": {
+      "nombre": "Maní en Catamarca: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "mani_cordoba_sembrada_ha": {
+      "nombre": "Maní en Córdoba: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "mani_cordoba_cosechada_ha": {
+      "nombre": "Maní en Córdoba: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "mani_cordoba_produccion_t": {
+      "nombre": "Maní en Córdoba: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "mani_jujuy_sembrada_ha": {
+      "nombre": "Maní en Jujuy: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "mani_jujuy_cosechada_ha": {
+      "nombre": "Maní en Jujuy: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "mani_jujuy_produccion_t": {
+      "nombre": "Maní en Jujuy: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "mani_la_pampa_sembrada_ha": {
+      "nombre": "Maní en La Pampa: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "mani_la_pampa_cosechada_ha": {
+      "nombre": "Maní en La Pampa: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "mani_la_pampa_produccion_t": {
+      "nombre": "Maní en La Pampa: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "mani_salta_sembrada_ha": {
+      "nombre": "Maní en Salta: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "mani_salta_cosechada_ha": {
+      "nombre": "Maní en Salta: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "mani_salta_produccion_t": {
+      "nombre": "Maní en Salta: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "mani_san_luis_sembrada_ha": {
+      "nombre": "Maní en San Luis: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "mani_san_luis_cosechada_ha": {
+      "nombre": "Maní en San Luis: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "mani_san_luis_produccion_t": {
+      "nombre": "Maní en San Luis: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "mani_santa_fe_sembrada_ha": {
+      "nombre": "Maní en Santa Fe: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "mani_santa_fe_cosechada_ha": {
+      "nombre": "Maní en Santa Fe: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "mani_santa_fe_produccion_t": {
+      "nombre": "Maní en Santa Fe: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "mani_santiago_del_estero_sembrada_ha": {
+      "nombre": "Maní en Santiago del Estero: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "mani_santiago_del_estero_cosechada_ha": {
+      "nombre": "Maní en Santiago del Estero: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "mani_santiago_del_estero_produccion_t": {
+      "nombre": "Maní en Santiago del Estero: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "mani_tucuman_sembrada_ha": {
+      "nombre": "Maní en Tucumán: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "mani_tucuman_cosechada_ha": {
+      "nombre": "Maní en Tucumán: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "mani_tucuman_produccion_t": {
+      "nombre": "Maní en Tucumán: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "centeno_buenos_aires_sembrada_ha": {
+      "nombre": "Centeno en Buenos Aires: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "centeno_buenos_aires_cosechada_ha": {
+      "nombre": "Centeno en Buenos Aires: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "centeno_buenos_aires_produccion_t": {
+      "nombre": "Centeno en Buenos Aires: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "centeno_catamarca_sembrada_ha": {
+      "nombre": "Centeno en Catamarca: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "centeno_catamarca_cosechada_ha": {
+      "nombre": "Centeno en Catamarca: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "centeno_catamarca_produccion_t": {
+      "nombre": "Centeno en Catamarca: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "centeno_corrientes_sembrada_ha": {
+      "nombre": "Centeno en Corrientes: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "centeno_corrientes_cosechada_ha": {
+      "nombre": "Centeno en Corrientes: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "centeno_corrientes_produccion_t": {
+      "nombre": "Centeno en Corrientes: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "centeno_cordoba_sembrada_ha": {
+      "nombre": "Centeno en Córdoba: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "centeno_cordoba_cosechada_ha": {
+      "nombre": "Centeno en Córdoba: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "centeno_cordoba_produccion_t": {
+      "nombre": "Centeno en Córdoba: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "centeno_entre_rios_sembrada_ha": {
+      "nombre": "Centeno en Entre Ríos: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "centeno_entre_rios_cosechada_ha": {
+      "nombre": "Centeno en Entre Ríos: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "centeno_entre_rios_produccion_t": {
+      "nombre": "Centeno en Entre Ríos: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "centeno_la_pampa_sembrada_ha": {
+      "nombre": "Centeno en La Pampa: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "centeno_la_pampa_cosechada_ha": {
+      "nombre": "Centeno en La Pampa: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "centeno_la_pampa_produccion_t": {
+      "nombre": "Centeno en La Pampa: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "centeno_salta_sembrada_ha": {
+      "nombre": "Centeno en Salta: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "centeno_salta_cosechada_ha": {
+      "nombre": "Centeno en Salta: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "centeno_salta_produccion_t": {
+      "nombre": "Centeno en Salta: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "centeno_san_luis_sembrada_ha": {
+      "nombre": "Centeno en San Luis: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "centeno_san_luis_cosechada_ha": {
+      "nombre": "Centeno en San Luis: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "centeno_san_luis_produccion_t": {
+      "nombre": "Centeno en San Luis: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "centeno_santa_fe_sembrada_ha": {
+      "nombre": "Centeno en Santa Fe: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "centeno_santa_fe_cosechada_ha": {
+      "nombre": "Centeno en Santa Fe: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "centeno_santa_fe_produccion_t": {
+      "nombre": "Centeno en Santa Fe: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "centeno_santiago_del_estero_sembrada_ha": {
+      "nombre": "Centeno en Santiago del Estero: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "centeno_santiago_del_estero_cosechada_ha": {
+      "nombre": "Centeno en Santiago del Estero: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "centeno_santiago_del_estero_produccion_t": {
+      "nombre": "Centeno en Santiago del Estero: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "centeno_tucuman_sembrada_ha": {
+      "nombre": "Centeno en Tucumán: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "centeno_tucuman_cosechada_ha": {
+      "nombre": "Centeno en Tucumán: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "centeno_tucuman_produccion_t": {
+      "nombre": "Centeno en Tucumán: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "avena_buenos_aires_sembrada_ha": {
+      "nombre": "Avena en Buenos Aires: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "avena_buenos_aires_cosechada_ha": {
+      "nombre": "Avena en Buenos Aires: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "avena_buenos_aires_produccion_t": {
+      "nombre": "Avena en Buenos Aires: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "avena_corrientes_sembrada_ha": {
+      "nombre": "Avena en Corrientes: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "avena_corrientes_cosechada_ha": {
+      "nombre": "Avena en Corrientes: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "avena_corrientes_produccion_t": {
+      "nombre": "Avena en Corrientes: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "avena_cordoba_sembrada_ha": {
+      "nombre": "Avena en Córdoba: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "avena_cordoba_cosechada_ha": {
+      "nombre": "Avena en Córdoba: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "avena_cordoba_produccion_t": {
+      "nombre": "Avena en Córdoba: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "avena_entre_rios_sembrada_ha": {
+      "nombre": "Avena en Entre Ríos: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "avena_entre_rios_cosechada_ha": {
+      "nombre": "Avena en Entre Ríos: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "avena_entre_rios_produccion_t": {
+      "nombre": "Avena en Entre Ríos: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "avena_jujuy_sembrada_ha": {
+      "nombre": "Avena en Jujuy: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "avena_jujuy_cosechada_ha": {
+      "nombre": "Avena en Jujuy: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "avena_jujuy_produccion_t": {
+      "nombre": "Avena en Jujuy: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "avena_la_pampa_sembrada_ha": {
+      "nombre": "Avena en La Pampa: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "avena_la_pampa_cosechada_ha": {
+      "nombre": "Avena en La Pampa: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "avena_la_pampa_produccion_t": {
+      "nombre": "Avena en La Pampa: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "avena_salta_sembrada_ha": {
+      "nombre": "Avena en Salta: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "avena_salta_cosechada_ha": {
+      "nombre": "Avena en Salta: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "avena_salta_produccion_t": {
+      "nombre": "Avena en Salta: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "avena_san_luis_sembrada_ha": {
+      "nombre": "Avena en San Luis: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "avena_san_luis_cosechada_ha": {
+      "nombre": "Avena en San Luis: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "avena_san_luis_produccion_t": {
+      "nombre": "Avena en San Luis: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "avena_santa_fe_sembrada_ha": {
+      "nombre": "Avena en Santa Fe: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "avena_santa_fe_cosechada_ha": {
+      "nombre": "Avena en Santa Fe: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "avena_santa_fe_produccion_t": {
+      "nombre": "Avena en Santa Fe: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "avena_santiago_del_estero_sembrada_ha": {
+      "nombre": "Avena en Santiago del Estero: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "avena_santiago_del_estero_cosechada_ha": {
+      "nombre": "Avena en Santiago del Estero: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "avena_santiago_del_estero_produccion_t": {
+      "nombre": "Avena en Santiago del Estero: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "avena_tucuman_sembrada_ha": {
+      "nombre": "Avena en Tucumán: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "avena_tucuman_cosechada_ha": {
+      "nombre": "Avena en Tucumán: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "avena_tucuman_produccion_t": {
+      "nombre": "Avena en Tucumán: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "alpiste_buenos_aires_sembrada_ha": {
+      "nombre": "Alpiste en Buenos Aires: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "alpiste_buenos_aires_cosechada_ha": {
+      "nombre": "Alpiste en Buenos Aires: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "alpiste_buenos_aires_produccion_t": {
+      "nombre": "Alpiste en Buenos Aires: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "alpiste_cordoba_sembrada_ha": {
+      "nombre": "Alpiste en Córdoba: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "alpiste_cordoba_cosechada_ha": {
+      "nombre": "Alpiste en Córdoba: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "alpiste_cordoba_produccion_t": {
+      "nombre": "Alpiste en Córdoba: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "alpiste_entre_rios_sembrada_ha": {
+      "nombre": "Alpiste en Entre Ríos: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "alpiste_entre_rios_cosechada_ha": {
+      "nombre": "Alpiste en Entre Ríos: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "alpiste_entre_rios_produccion_t": {
+      "nombre": "Alpiste en Entre Ríos: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "alpiste_la_pampa_sembrada_ha": {
+      "nombre": "Alpiste en La Pampa: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "alpiste_la_pampa_cosechada_ha": {
+      "nombre": "Alpiste en La Pampa: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "alpiste_la_pampa_produccion_t": {
+      "nombre": "Alpiste en La Pampa: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "alpiste_salta_sembrada_ha": {
+      "nombre": "Alpiste en Salta: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "alpiste_salta_cosechada_ha": {
+      "nombre": "Alpiste en Salta: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "alpiste_salta_produccion_t": {
+      "nombre": "Alpiste en Salta: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "alpiste_santa_fe_sembrada_ha": {
+      "nombre": "Alpiste en Santa Fe: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "alpiste_santa_fe_cosechada_ha": {
+      "nombre": "Alpiste en Santa Fe: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "alpiste_santa_fe_produccion_t": {
+      "nombre": "Alpiste en Santa Fe: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "cartamo_buenos_aires_sembrada_ha": {
+      "nombre": "Cártamo en Buenos Aires: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cartamo_buenos_aires_cosechada_ha": {
+      "nombre": "Cártamo en Buenos Aires: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cartamo_buenos_aires_produccion_t": {
+      "nombre": "Cártamo en Buenos Aires: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "cartamo_chaco_sembrada_ha": {
+      "nombre": "Cártamo en Chaco: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cartamo_chaco_cosechada_ha": {
+      "nombre": "Cártamo en Chaco: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cartamo_chaco_produccion_t": {
+      "nombre": "Cártamo en Chaco: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "cartamo_cordoba_sembrada_ha": {
+      "nombre": "Cártamo en Córdoba: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cartamo_cordoba_cosechada_ha": {
+      "nombre": "Cártamo en Córdoba: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cartamo_cordoba_produccion_t": {
+      "nombre": "Cártamo en Córdoba: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "cartamo_formosa_sembrada_ha": {
+      "nombre": "Cártamo en Formosa: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cartamo_formosa_cosechada_ha": {
+      "nombre": "Cártamo en Formosa: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cartamo_formosa_produccion_t": {
+      "nombre": "Cártamo en Formosa: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "cartamo_jujuy_sembrada_ha": {
+      "nombre": "Cártamo en Jujuy: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cartamo_jujuy_cosechada_ha": {
+      "nombre": "Cártamo en Jujuy: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cartamo_jujuy_produccion_t": {
+      "nombre": "Cártamo en Jujuy: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "cartamo_la_pampa_sembrada_ha": {
+      "nombre": "Cártamo en La Pampa: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cartamo_la_pampa_cosechada_ha": {
+      "nombre": "Cártamo en La Pampa: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cartamo_la_pampa_produccion_t": {
+      "nombre": "Cártamo en La Pampa: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "cartamo_salta_sembrada_ha": {
+      "nombre": "Cártamo en Salta: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cartamo_salta_cosechada_ha": {
+      "nombre": "Cártamo en Salta: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cartamo_salta_produccion_t": {
+      "nombre": "Cártamo en Salta: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "cartamo_santa_fe_sembrada_ha": {
+      "nombre": "Cártamo en Santa Fe: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cartamo_santa_fe_cosechada_ha": {
+      "nombre": "Cártamo en Santa Fe: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cartamo_santa_fe_produccion_t": {
+      "nombre": "Cártamo en Santa Fe: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "cartamo_santiago_del_estero_sembrada_ha": {
+      "nombre": "Cártamo en Santiago del Estero: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cartamo_santiago_del_estero_cosechada_ha": {
+      "nombre": "Cártamo en Santiago del Estero: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "cartamo_santiago_del_estero_produccion_t": {
+      "nombre": "Cártamo en Santiago del Estero: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "colza_buenos_aires_sembrada_ha": {
+      "nombre": "Colza en Buenos Aires: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "colza_buenos_aires_cosechada_ha": {
+      "nombre": "Colza en Buenos Aires: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "colza_buenos_aires_produccion_t": {
+      "nombre": "Colza en Buenos Aires: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "colza_catamarca_sembrada_ha": {
+      "nombre": "Colza en Catamarca: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "colza_catamarca_cosechada_ha": {
+      "nombre": "Colza en Catamarca: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "colza_catamarca_produccion_t": {
+      "nombre": "Colza en Catamarca: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "colza_chaco_sembrada_ha": {
+      "nombre": "Colza en Chaco: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "colza_chaco_cosechada_ha": {
+      "nombre": "Colza en Chaco: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "colza_chaco_produccion_t": {
+      "nombre": "Colza en Chaco: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "colza_cordoba_sembrada_ha": {
+      "nombre": "Colza en Córdoba: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "colza_cordoba_cosechada_ha": {
+      "nombre": "Colza en Córdoba: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "colza_cordoba_produccion_t": {
+      "nombre": "Colza en Córdoba: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "colza_entre_rios_sembrada_ha": {
+      "nombre": "Colza en Entre Ríos: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "colza_entre_rios_cosechada_ha": {
+      "nombre": "Colza en Entre Ríos: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "colza_entre_rios_produccion_t": {
+      "nombre": "Colza en Entre Ríos: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "colza_la_pampa_sembrada_ha": {
+      "nombre": "Colza en La Pampa: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "colza_la_pampa_cosechada_ha": {
+      "nombre": "Colza en La Pampa: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "colza_la_pampa_produccion_t": {
+      "nombre": "Colza en La Pampa: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "colza_salta_sembrada_ha": {
+      "nombre": "Colza en Salta: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "colza_salta_cosechada_ha": {
+      "nombre": "Colza en Salta: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "colza_salta_produccion_t": {
+      "nombre": "Colza en Salta: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "colza_san_luis_sembrada_ha": {
+      "nombre": "Colza en San Luis: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "colza_san_luis_cosechada_ha": {
+      "nombre": "Colza en San Luis: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "colza_san_luis_produccion_t": {
+      "nombre": "Colza en San Luis: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "colza_santa_fe_sembrada_ha": {
+      "nombre": "Colza en Santa Fe: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "colza_santa_fe_cosechada_ha": {
+      "nombre": "Colza en Santa Fe: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "colza_santa_fe_produccion_t": {
+      "nombre": "Colza en Santa Fe: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "colza_santiago_del_estero_sembrada_ha": {
+      "nombre": "Colza en Santiago del Estero: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "colza_santiago_del_estero_cosechada_ha": {
+      "nombre": "Colza en Santiago del Estero: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "colza_santiago_del_estero_produccion_t": {
+      "nombre": "Colza en Santiago del Estero: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "colza_tucuman_sembrada_ha": {
+      "nombre": "Colza en Tucumán: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "colza_tucuman_cosechada_ha": {
+      "nombre": "Colza en Tucumán: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "colza_tucuman_produccion_t": {
+      "nombre": "Colza en Tucumán: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "lino_buenos_aires_sembrada_ha": {
+      "nombre": "Lino en Buenos Aires: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "lino_buenos_aires_cosechada_ha": {
+      "nombre": "Lino en Buenos Aires: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "lino_buenos_aires_produccion_t": {
+      "nombre": "Lino en Buenos Aires: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "lino_cordoba_sembrada_ha": {
+      "nombre": "Lino en Córdoba: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "lino_cordoba_cosechada_ha": {
+      "nombre": "Lino en Córdoba: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "lino_cordoba_produccion_t": {
+      "nombre": "Lino en Córdoba: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "lino_entre_rios_sembrada_ha": {
+      "nombre": "Lino en Entre Ríos: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "lino_entre_rios_cosechada_ha": {
+      "nombre": "Lino en Entre Ríos: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "lino_entre_rios_produccion_t": {
+      "nombre": "Lino en Entre Ríos: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "lino_salta_sembrada_ha": {
+      "nombre": "Lino en Salta: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "lino_salta_cosechada_ha": {
+      "nombre": "Lino en Salta: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "lino_salta_produccion_t": {
+      "nombre": "Lino en Salta: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "lino_santa_fe_sembrada_ha": {
+      "nombre": "Lino en Santa Fe: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "lino_santa_fe_cosechada_ha": {
+      "nombre": "Lino en Santa Fe: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "lino_santa_fe_produccion_t": {
+      "nombre": "Lino en Santa Fe: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "mijo_buenos_aires_sembrada_ha": {
+      "nombre": "Mijo en Buenos Aires: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "mijo_buenos_aires_cosechada_ha": {
+      "nombre": "Mijo en Buenos Aires: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "mijo_buenos_aires_produccion_t": {
+      "nombre": "Mijo en Buenos Aires: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "mijo_chaco_sembrada_ha": {
+      "nombre": "Mijo en Chaco: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "mijo_chaco_cosechada_ha": {
+      "nombre": "Mijo en Chaco: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "mijo_chaco_produccion_t": {
+      "nombre": "Mijo en Chaco: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "mijo_cordoba_sembrada_ha": {
+      "nombre": "Mijo en Córdoba: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "mijo_cordoba_cosechada_ha": {
+      "nombre": "Mijo en Córdoba: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "mijo_cordoba_produccion_t": {
+      "nombre": "Mijo en Córdoba: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "mijo_entre_rios_sembrada_ha": {
+      "nombre": "Mijo en Entre Ríos: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "mijo_entre_rios_cosechada_ha": {
+      "nombre": "Mijo en Entre Ríos: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "mijo_entre_rios_produccion_t": {
+      "nombre": "Mijo en Entre Ríos: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "mijo_la_pampa_sembrada_ha": {
+      "nombre": "Mijo en La Pampa: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "mijo_la_pampa_cosechada_ha": {
+      "nombre": "Mijo en La Pampa: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "mijo_la_pampa_produccion_t": {
+      "nombre": "Mijo en La Pampa: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "mijo_salta_sembrada_ha": {
+      "nombre": "Mijo en Salta: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "mijo_salta_cosechada_ha": {
+      "nombre": "Mijo en Salta: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "mijo_salta_produccion_t": {
+      "nombre": "Mijo en Salta: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "mijo_san_luis_sembrada_ha": {
+      "nombre": "Mijo en San Luis: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "mijo_san_luis_cosechada_ha": {
+      "nombre": "Mijo en San Luis: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "mijo_san_luis_produccion_t": {
+      "nombre": "Mijo en San Luis: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "poroto_total_buenos_aires_sembrada_ha": {
+      "nombre": "Poroto total en Buenos Aires: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "poroto_total_buenos_aires_cosechada_ha": {
+      "nombre": "Poroto total en Buenos Aires: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "poroto_total_buenos_aires_produccion_t": {
+      "nombre": "Poroto total en Buenos Aires: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "poroto_total_catamarca_sembrada_ha": {
+      "nombre": "Poroto total en Catamarca: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "poroto_total_catamarca_cosechada_ha": {
+      "nombre": "Poroto total en Catamarca: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "poroto_total_catamarca_produccion_t": {
+      "nombre": "Poroto total en Catamarca: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "poroto_total_chaco_sembrada_ha": {
+      "nombre": "Poroto total en Chaco: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "poroto_total_chaco_cosechada_ha": {
+      "nombre": "Poroto total en Chaco: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "poroto_total_chaco_produccion_t": {
+      "nombre": "Poroto total en Chaco: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "poroto_total_cordoba_sembrada_ha": {
+      "nombre": "Poroto total en Córdoba: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "poroto_total_cordoba_cosechada_ha": {
+      "nombre": "Poroto total en Córdoba: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "poroto_total_cordoba_produccion_t": {
+      "nombre": "Poroto total en Córdoba: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "poroto_total_jujuy_sembrada_ha": {
+      "nombre": "Poroto total en Jujuy: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "poroto_total_jujuy_cosechada_ha": {
+      "nombre": "Poroto total en Jujuy: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "poroto_total_jujuy_produccion_t": {
+      "nombre": "Poroto total en Jujuy: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "poroto_total_salta_sembrada_ha": {
+      "nombre": "Poroto total en Salta: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "poroto_total_salta_cosechada_ha": {
+      "nombre": "Poroto total en Salta: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "poroto_total_salta_produccion_t": {
+      "nombre": "Poroto total en Salta: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "poroto_total_san_luis_sembrada_ha": {
+      "nombre": "Poroto total en San Luis: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "poroto_total_san_luis_cosechada_ha": {
+      "nombre": "Poroto total en San Luis: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "poroto_total_san_luis_produccion_t": {
+      "nombre": "Poroto total en San Luis: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "poroto_total_santiago_del_estero_sembrada_ha": {
+      "nombre": "Poroto total en Santiago del Estero: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "poroto_total_santiago_del_estero_cosechada_ha": {
+      "nombre": "Poroto total en Santiago del Estero: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "poroto_total_santiago_del_estero_produccion_t": {
+      "nombre": "Poroto total en Santiago del Estero: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    },
+    "poroto_total_tucuman_sembrada_ha": {
+      "nombre": "Poroto total en Tucumán: superficie sembrada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "poroto_total_tucuman_cosechada_ha": {
+      "nombre": "Poroto total en Tucumán: superficie cosechada",
+      "tipo": "nivel",
+      "unidad": "Hectáreas"
+    },
+    "poroto_total_tucuman_produccion_t": {
+      "nombre": "Poroto total en Tucumán: producción",
+      "tipo": "nivel",
+      "unidad": "Toneladas"
+    }
+  },
+  "descargado": "2026-12-16T18:45:42Z",
+  "ultimo_periodo": "2024-07",
+  "observaciones": 15,
+  "original_guardado": null
+}

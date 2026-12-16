@@ -1,11 +1,11 @@
 {
   "id": "cuentas_nacionales",
   "nombre": "Cuentas nacionales: PIB, oferta y demanda globales y valor agregado por sector (INDEC, trimestral)",
-  "url": "https://www.indec.gob.ar/ftp/cuadros/economia/sh_oferta_demanda_09_26.xls",
+  "url": "https://www.indec.gob.ar/ftp/cuadros/economia/sh_oferta_demanda_12_26.xls",
   "pagina": "https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-9-47",
   "frecuencia": "Q",
   "unidad": "Millones de $",
-  "sha256": "fbd4a5b6964cd49a1b5dd48c47b8af5bf3b238c4359503a55167806b8b74e55e",
+  "sha256": "e7e948e1206974b2f4bf466d84722651be9546f58a59fac5c9983a6091ec559f",
   "columnas": {
     "pib": {
       "nombre": "Producto interno bruto, a precios de 2004",
@@ -283,8 +283,8 @@
       "unidad": "%"
     }
   },
-  "descargado": "2026-11-05T18:58:10Z",
-  "ultimo_periodo": "2026-04",
-  "observaciones": 90,
-  "original_guardado": "data/raw/cuentas_nacionales/2026-11-05_fbd4a5b6.xls"
+  "descargado": "2026-12-16T20:58:57Z",
+  "ultimo_periodo": "2026-07",
+  "observaciones": 91,
+  "original_guardado": "data/raw/cuentas_nacionales/2026-12-16_e7e948e1.xls"
 }

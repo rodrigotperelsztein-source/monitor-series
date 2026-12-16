@@ -334289,6 +334289,7 @@ fecha,id_serie,valor
 2026-07-01,capacidad_instalada.alimentos,66.000000
 2026-08-01,capacidad_instalada.alimentos,66.400000
 2026-09-01,capacidad_instalada.alimentos,69.500000
+2026-10-01,capacidad_instalada.alimentos,67.000000
 2016-01-01,capacidad_instalada.automotriz,20.400000
 2016-02-01,capacidad_instalada.automotriz,43.100000
 2016-03-01,capacidad_instalada.automotriz,55.500000
@@ -334418,6 +334419,7 @@ fecha,id_serie,valor
 2026-07-01,capacidad_instalada.automotriz,39.000000
 2026-08-01,capacidad_instalada.automotriz,46.200000
 2026-09-01,capacidad_instalada.automotriz,49.500000
+2026-10-01,capacidad_instalada.automotriz,47.200000
 2016-01-01,capacidad_instalada.caucho_plastico,58.800000
 2016-02-01,capacidad_instalada.caucho_plastico,53.600000
 2016-03-01,capacidad_instalada.caucho_plastico,56.200000
@@ -334547,6 +334549,7 @@ fecha,id_serie,valor
 2026-07-01,capacidad_instalada.caucho_plastico,40.200000
 2026-08-01,capacidad_instalada.caucho_plastico,40.900000
 2026-09-01,capacidad_instalada.caucho_plastico,44.800000
+2026-10-01,capacidad_instalada.caucho_plastico,45.000000
 2016-01-01,capacidad_instalada.edicion,58.300000
 2016-02-01,capacidad_instalada.edicion,53.600000
 2016-03-01,capacidad_instalada.edicion,55.000000
@@ -334676,6 +334679,7 @@ fecha,id_serie,valor
 2026-07-01,capacidad_instalada.edicion,54.600000
 2026-08-01,capacidad_instalada.edicion,53.400000
 2026-09-01,capacidad_instalada.edicion,59.800000
+2026-10-01,capacidad_instalada.edicion,55.800000
 2016-01-01,capacidad_instalada.metalicas_basicas,65.200000
 2016-02-01,capacidad_instalada.metalicas_basicas,70.700000
 2016-03-01,capacidad_instalada.metalicas_basicas,63.600000
@@ -334805,6 +334809,7 @@ fecha,id_serie,valor
 2026-07-01,capacidad_instalada.metalicas_basicas,71.800000
 2026-08-01,capacidad_instalada.metalicas_basicas,70.100000
 2026-09-01,capacidad_instalada.metalicas_basicas,69.200000
+2026-10-01,capacidad_instalada.metalicas_basicas,64.100000
 2016-01-01,capacidad_instalada.metalmecanica,52.200000
 2016-02-01,capacidad_instalada.metalmecanica,51.100000
 2016-03-01,capacidad_instalada.metalmecanica,53.100000
@@ -334923,8 +334928,8 @@ fecha,id_serie,valor
 2025-08-01,capacidad_instalada.metalmecanica,44.600000
 2025-09-01,capacidad_instalada.metalmecanica,44.200000
 2025-10-01,capacidad_instalada.metalmecanica,48.200000
-2025-11-01,capacidad_instalada.metalmecanica,39.900000
-2025-12-01,capacidad_instalada.metalmecanica,38.900000
+2025-11-01,capacidad_instalada.metalmecanica,41.300000
+2025-12-01,capacidad_instalada.metalmecanica,39.900000
 2026-01-01,capacidad_instalada.metalmecanica,31.400000
 2026-02-01,capacidad_instalada.metalmecanica,33.900000
 2026-03-01,capacidad_instalada.metalmecanica,40.000000
@@ -334934,6 +334939,7 @@ fecha,id_serie,valor
 2026-07-01,capacidad_instalada.metalmecanica,38.300000
 2026-08-01,capacidad_instalada.metalmecanica,39.600000
 2026-09-01,capacidad_instalada.metalmecanica,40.500000
+2026-10-01,capacidad_instalada.metalmecanica,43.600000
 2016-01-01,capacidad_instalada.minerales_no_metalicos,63.200000
 2016-02-01,capacidad_instalada.minerales_no_metalicos,73.100000
 2016-03-01,capacidad_instalada.minerales_no_metalicos,75.400000
@@ -335063,6 +335069,7 @@ fecha,id_serie,valor
 2026-07-01,capacidad_instalada.minerales_no_metalicos,48.600000
 2026-08-01,capacidad_instalada.minerales_no_metalicos,54.500000
 2026-09-01,capacidad_instalada.minerales_no_metalicos,61.400000
+2026-10-01,capacidad_instalada.minerales_no_metalicos,60.500000
 2016-01-01,capacidad_instalada.nivel_general,62.900000
 2016-02-01,capacidad_instalada.nivel_general,64.200000
 2016-03-01,capacidad_instalada.nivel_general,64.800000
@@ -335181,8 +335188,8 @@ fecha,id_serie,valor
 2025-08-01,capacidad_instalada.nivel_general,59.600000
 2025-09-01,capacidad_instalada.nivel_general,61.400000
 2025-10-01,capacidad_instalada.nivel_general,60.900000
-2025-11-01,capacidad_instalada.nivel_general,57.700000
-2025-12-01,capacidad_instalada.nivel_general,53.800000
+2025-11-01,capacidad_instalada.nivel_general,57.900000
+2025-12-01,capacidad_instalada.nivel_general,54.000000
 2026-01-01,capacidad_instalada.nivel_general,53.900000
 2026-02-01,capacidad_instalada.nivel_general,54.600000
 2026-03-01,capacidad_instalada.nivel_general,59.800000
@@ -335192,6 +335199,7 @@ fecha,id_serie,valor
 2026-07-01,capacidad_instalada.nivel_general,58.200000
 2026-08-01,capacidad_instalada.nivel_general,59.100000
 2026-09-01,capacidad_instalada.nivel_general,60.100000
+2026-10-01,capacidad_instalada.nivel_general,59.300000
 2016-01-01,capacidad_instalada.papel,84.400000
 2016-02-01,capacidad_instalada.papel,79.000000
 2016-03-01,capacidad_instalada.papel,81.400000
@@ -335321,6 +335329,7 @@ fecha,id_serie,valor
 2026-07-01,capacidad_instalada.papel,69.600000
 2026-08-01,capacidad_instalada.papel,61.300000
 2026-09-01,capacidad_instalada.papel,70.700000
+2026-10-01,capacidad_instalada.papel,70.000000
 2016-01-01,capacidad_instalada.quimicos,66.100000
 2016-02-01,capacidad_instalada.quimicos,66.800000
 2016-03-01,capacidad_instalada.quimicos,66.300000
@@ -335450,6 +335459,7 @@ fecha,id_serie,valor
 2026-07-01,capacidad_instalada.quimicos,61.400000
 2026-08-01,capacidad_instalada.quimicos,65.200000
 2026-09-01,capacidad_instalada.quimicos,60.000000
+2026-10-01,capacidad_instalada.quimicos,61.800000
 2016-01-01,capacidad_instalada.refinacion_petroleo,85.100000
 2016-02-01,capacidad_instalada.refinacion_petroleo,86.800000
 2016-03-01,capacidad_instalada.refinacion_petroleo,83.400000
@@ -335579,6 +335589,7 @@ fecha,id_serie,valor
 2026-07-01,capacidad_instalada.refinacion_petroleo,89.900000
 2026-08-01,capacidad_instalada.refinacion_petroleo,88.800000
 2026-09-01,capacidad_instalada.refinacion_petroleo,82.900000
+2026-10-01,capacidad_instalada.refinacion_petroleo,83.800000
 2016-01-01,capacidad_instalada.tabaco,83.900000
 2016-02-01,capacidad_instalada.tabaco,81.300000
 2016-03-01,capacidad_instalada.tabaco,84.100000
@@ -335708,6 +335719,7 @@ fecha,id_serie,valor
 2026-07-01,capacidad_instalada.tabaco,45.200000
 2026-08-01,capacidad_instalada.tabaco,44.400000
 2026-09-01,capacidad_instalada.tabaco,50.200000
+2026-10-01,capacidad_instalada.tabaco,47.600000
 2016-01-01,capacidad_instalada.textiles,66.900000
 2016-02-01,capacidad_instalada.textiles,72.200000
 2016-03-01,capacidad_instalada.textiles,73.500000
@@ -335837,6 +335849,7 @@ fecha,id_serie,valor
 2026-07-01,capacidad_instalada.textiles,45.300000
 2026-08-01,capacidad_instalada.textiles,44.600000
 2026-09-01,capacidad_instalada.textiles,44.100000
+2026-10-01,capacidad_instalada.textiles,41.400000
 1994-01-01,cemento.asfalto,42.994000
 1994-02-01,cemento.asfalto,44.475000
 1994-03-01,cemento.asfalto,41.049000
@@ -369367,7 +369380,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.consumo_privado,522534.771833
 2025-10-01,cuentas_nacionales.consumo_privado,525445.783373
 2026-01-01,cuentas_nacionales.consumo_privado,584158.776639
-2026-04-01,cuentas_nacionales.consumo_privado,603428.129652
+2026-04-01,cuentas_nacionales.consumo_privado,602526.898958
+2026-07-01,cuentas_nacionales.consumo_privado,518414.518287
 2004-01-01,cuentas_nacionales.consumo_privado_corriente,291921.510612
 2004-04-01,cuentas_nacionales.consumo_privado_corriente,334394.658926
 2004-07-01,cuentas_nacionales.consumo_privado_corriente,314867.080277
@@ -369457,7 +369471,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.consumo_privado_corriente,609888243.381583
 2025-10-01,cuentas_nacionales.consumo_privado_corriente,656592117.884056
 2026-01-01,cuentas_nacionales.consumo_privado_corriente,759045843.883259
-2026-04-01,cuentas_nacionales.consumo_privado_corriente,769461984.981525
+2026-04-01,cuentas_nacionales.consumo_privado_corriente,768635301.151017
+2026-07-01,cuentas_nacionales.consumo_privado_corriente,803191130.324127
 2005-01-01,cuentas_nacionales.consumo_privado_var_ia,4.770909
 2005-04-01,cuentas_nacionales.consumo_privado_var_ia,13.866018
 2005-07-01,cuentas_nacionales.consumo_privado_var_ia,4.313480
@@ -369543,7 +369558,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.consumo_privado_var_ia,6.613791
 2025-10-01,cuentas_nacionales.consumo_privado_var_ia,4.235434
 2026-01-01,cuentas_nacionales.consumo_privado_var_ia,3.100654
-2026-04-01,cuentas_nacionales.consumo_privado_var_ia,0.376646
+2026-04-01,cuentas_nacionales.consumo_privado_var_ia,0.226732
+2026-07-01,cuentas_nacionales.consumo_privado_var_ia,-0.788513
 2004-01-01,cuentas_nacionales.consumo_publico,49687.342191
 2004-04-01,cuentas_nacionales.consumo_publico,52072.277957
 2004-07-01,cuentas_nacionales.consumo_publico,53720.816257
@@ -369633,7 +369649,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.consumo_publico,96837.224206
 2025-10-01,cuentas_nacionales.consumo_publico,101592.274613
 2026-01-01,cuentas_nacionales.consumo_publico,92898.306535
-2026-04-01,cuentas_nacionales.consumo_publico,95678.404363
+2026-04-01,cuentas_nacionales.consumo_publico,95428.622588
+2026-07-01,cuentas_nacionales.consumo_publico,93048.003490
 2004-01-01,cuentas_nacionales.consumo_publico_corriente,47170.595605
 2004-04-01,cuentas_nacionales.consumo_publico_corriente,50275.444499
 2004-07-01,cuentas_nacionales.consumo_publico_corriente,54912.188306
@@ -369723,7 +369740,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.consumo_publico_corriente,130035557.161328
 2025-10-01,cuentas_nacionales.consumo_publico_corriente,152620358.320819
 2026-01-01,cuentas_nacionales.consumo_publico_corriente,148320942.889880
-2026-04-01,cuentas_nacionales.consumo_publico_corriente,164854478.757542
+2026-04-01,cuentas_nacionales.consumo_publico_corriente,164738862.319179
+2026-07-01,cuentas_nacionales.consumo_publico_corriente,166383786.973774
 2005-01-01,cuentas_nacionales.consumo_publico_var_ia,9.040559
 2005-04-01,cuentas_nacionales.consumo_publico_var_ia,11.791099
 2005-07-01,cuentas_nacionales.consumo_publico_var_ia,9.785821
@@ -369809,7 +369827,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.consumo_publico_var_ia,1.278937
 2025-10-01,cuentas_nacionales.consumo_publico_var_ia,0.368437
 2026-01-01,cuentas_nacionales.consumo_publico_var_ia,1.320256
-2026-04-01,cuentas_nacionales.consumo_publico_var_ia,-4.064473
+2026-04-01,cuentas_nacionales.consumo_publico_var_ia,-4.314926
+2026-07-01,cuentas_nacionales.consumo_publico_var_ia,-3.912979
 2004-01-01,cuentas_nacionales.exportaciones,102774.202981
 2004-04-01,cuentas_nacionales.exportaciones,119462.277412
 2004-07-01,cuentas_nacionales.exportaciones,119619.171228
@@ -369899,7 +369918,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.exportaciones,189756.073466
 2025-10-01,cuentas_nacionales.exportaciones,192971.241233
 2026-01-01,cuentas_nacionales.exportaciones,172700.093563
-2026-04-01,cuentas_nacionales.exportaciones,193204.160765
+2026-04-01,cuentas_nacionales.exportaciones,192586.467508
+2026-07-01,cuentas_nacionales.exportaciones,192015.541117
 2004-01-01,cuentas_nacionales.exportaciones_corriente,100001.755290
 2004-04-01,cuentas_nacionales.exportaciones_corriente,120749.897102
 2004-07-01,cuentas_nacionales.exportaciones_corriente,120599.670625
@@ -369989,7 +370009,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.exportaciones_corriente,150355674.403113
 2025-10-01,cuentas_nacionales.exportaciones_corriente,163012347.514210
 2026-01-01,cuentas_nacionales.exportaciones_corriente,153698127.658134
-2026-04-01,cuentas_nacionales.exportaciones_corriente,182994556.336991
+2026-04-01,cuentas_nacionales.exportaciones_corriente,182837343.838287
+2026-07-01,cuentas_nacionales.exportaciones_corriente,195379789.902581
 2005-01-01,cuentas_nacionales.exportaciones_var_ia,15.969692
 2005-04-01,cuentas_nacionales.exportaciones_var_ia,15.699743
 2005-07-01,cuentas_nacionales.exportaciones_var_ia,13.219889
@@ -370075,7 +370096,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.exportaciones_var_ia,10.267193
 2025-10-01,cuentas_nacionales.exportaciones_var_ia,11.806100
 2026-01-01,cuentas_nacionales.exportaciones_var_ia,10.083279
-2026-04-01,cuentas_nacionales.exportaciones_var_ia,13.665203
+2026-04-01,cuentas_nacionales.exportaciones_var_ia,13.301804
+2026-07-01,cuentas_nacionales.exportaciones_var_ia,1.190722
 2004-01-01,cuentas_nacionales.importaciones,73073.434811
 2004-04-01,cuentas_nacionales.importaciones,80006.307217
 2004-07-01,cuentas_nacionales.importaciones,85416.072521
@@ -370165,7 +370187,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.importaciones,225859.212865
 2025-10-01,cuentas_nacionales.importaciones,221714.274103
 2026-01-01,cuentas_nacionales.importaciones,212744.972927
-2026-04-01,cuentas_nacionales.importaciones,208509.872018
+2026-04-01,cuentas_nacionales.importaciones,207434.998297
+2026-07-01,cuentas_nacionales.importaciones,210377.693434
 2004-01-01,cuentas_nacionales.importaciones_corriente,69300.986733
 2004-04-01,cuentas_nacionales.importaciones_corriente,78118.806134
 2004-07-01,cuentas_nacionales.importaciones_corriente,87675.425342
@@ -370255,7 +370278,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.importaciones_corriente,141289549.185659
 2025-10-01,cuentas_nacionales.importaciones_corriente,137911774.503319
 2026-01-01,cuentas_nacionales.importaciones_corriente,140949997.004397
-2026-04-01,cuentas_nacionales.importaciones_corriente,142775816.517302
+2026-04-01,cuentas_nacionales.importaciones_corriente,143006229.458040
+2026-07-01,cuentas_nacionales.importaciones_corriente,162637409.779315
 2005-01-01,cuentas_nacionales.importaciones_var_ia,16.191031
 2005-04-01,cuentas_nacionales.importaciones_var_ia,21.600667
 2005-07-01,cuentas_nacionales.importaciones_var_ia,13.380176
@@ -370341,7 +370365,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.importaciones_var_ia,25.210970
 2025-10-01,cuentas_nacionales.importaciones_var_ia,11.098927
 2026-01-01,cuentas_nacionales.importaciones_var_ia,-7.547358
-2026-04-01,cuentas_nacionales.importaciones_var_ia,-8.618451
+2026-04-01,cuentas_nacionales.importaciones_var_ia,-9.089525
+2026-07-01,cuentas_nacionales.importaciones_var_ia,-6.854500
 2004-01-01,cuentas_nacionales.inversion,71794.433853
 2004-04-01,cuentas_nacionales.inversion,81995.480316
 2004-07-01,cuentas_nacionales.inversion,79254.313812
@@ -370431,7 +370456,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.inversion,148829.507279
 2025-10-01,cuentas_nacionales.inversion,135974.003887
 2026-01-01,cuentas_nacionales.inversion,124665.902968
-2026-04-01,cuentas_nacionales.inversion,130869.553050
+2026-04-01,cuentas_nacionales.inversion,131078.217610
+2026-07-01,cuentas_nacionales.inversion,131956.589250
 2004-01-01,cuentas_nacionales.inversion_corriente,65561.353207
 2004-04-01,cuentas_nacionales.inversion_corriente,80070.028065
 2004-07-01,cuentas_nacionales.inversion_corriente,82294.818300
@@ -370521,7 +370547,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.inversion_corriente,155912463.739646
 2025-10-01,cuentas_nacionales.inversion_corriente,147017020.341148
 2026-01-01,cuentas_nacionales.inversion_corriente,139597733.797551
-2026-04-01,cuentas_nacionales.inversion_corriente,170146372.771805
+2026-04-01,cuentas_nacionales.inversion_corriente,169292115.164256
+2026-07-01,cuentas_nacionales.inversion_corriente,183535373.309298
 2005-01-01,cuentas_nacionales.inversion_var_ia,12.365862
 2005-04-01,cuentas_nacionales.inversion_var_ia,15.260449
 2005-07-01,cuentas_nacionales.inversion_var_ia,13.493638
@@ -370607,7 +370634,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.inversion_var_ia,10.244344
 2025-10-01,cuentas_nacionales.inversion_var_ia,-2.610307
 2026-01-01,cuentas_nacionales.inversion_var_ia,-11.971885
-2026-04-01,cuentas_nacionales.inversion_var_ia,-11.123776
+2026-04-01,cuentas_nacionales.inversion_var_ia,-10.982068
+2026-07-01,cuentas_nacionales.inversion_var_ia,-11.337078
 2004-01-01,cuentas_nacionales.pib,460369.442233
 2004-04-01,cuentas_nacionales.pib,514395.681772
 2004-07-01,cuentas_nacionales.pib,481151.979944
@@ -370697,7 +370725,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.pib,737135.067678
 2025-10-01,cuentas_nacionales.pib,735202.105508
 2026-01-01,cuentas_nacionales.pib,726163.281251
-2026-04-01,cuentas_nacionales.pib,792800.341478
+2026-04-01,cuentas_nacionales.pib,792453.505835
+2026-07-01,cuentas_nacionales.pib,727541.139060
 2004-01-01,cuentas_nacionales.pib_corriente,439195.865000
 2004-04-01,cuentas_nacionales.pib_corriente,509498.663247
 2004-07-01,cuentas_nacionales.pib_corriente,488462.382591
@@ -370787,7 +370816,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.pib_corriente,888000914.239184
 2025-10-01,cuentas_nacionales.pib_corriente,947812173.331166
 2026-01-01,cuentas_nacionales.pib_corriente,977714351.868854
-2026-04-01,cuentas_nacionales.pib_corriente,1127339492.456416
+2026-04-01,cuentas_nacionales.pib_corriente,1126423535.480172
+2026-07-01,cuentas_nacionales.pib_corriente,1164386484.845961
 2004-01-01,cuentas_nacionales.pib_deflactor,95.400742
 2004-04-01,cuentas_nacionales.pib_deflactor,99.048006
 2004-07-01,cuentas_nacionales.pib_deflactor,101.519354
@@ -370877,7 +370907,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.pib_deflactor,120466.513286
 2025-10-01,cuentas_nacionales.pib_deflactor,128918.587995
 2026-01-01,cuentas_nacionales.pib_deflactor,134641.116828
-2026-04-01,cuentas_nacionales.pib_deflactor,142197.150212
+2026-04-01,cuentas_nacionales.pib_deflactor,142143.801142
+2026-07-01,cuentas_nacionales.pib_deflactor,160044.074807
 2005-01-01,cuentas_nacionales.pib_deflactor_var_ia,8.452518
 2005-04-01,cuentas_nacionales.pib_deflactor_var_ia,5.144834
 2005-07-01,cuentas_nacionales.pib_deflactor_var_ia,12.956818
@@ -370963,7 +370994,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.pib_deflactor_var_ia,34.949419
 2025-10-01,cuentas_nacionales.pib_deflactor_var_ia,30.926010
 2026-01-01,cuentas_nacionales.pib_deflactor_var_ia,30.839514
-2026-04-01,cuentas_nacionales.pib_deflactor_var_ia,32.331178
+2026-04-01,cuentas_nacionales.pib_deflactor_var_ia,32.281530
+2026-07-01,cuentas_nacionales.pib_deflactor_var_ia,32.853579
 2005-01-01,cuentas_nacionales.pib_var_ia,7.218787
 2005-04-01,cuentas_nacionales.pib_var_ia,13.077981
 2005-07-01,cuentas_nacionales.pib_var_ia,6.971978
@@ -371049,7 +371081,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.pib_var_ia,3.196959
 2025-10-01,cuentas_nacionales.pib_var_ia,2.179052
 2026-01-01,cuentas_nacionales.pib_var_ia,2.407033
-2026-04-01,cuentas_nacionales.pib_var_ia,1.970177
+2026-04-01,cuentas_nacionales.pib_var_ia,1.925567
+2026-07-01,cuentas_nacionales.pib_var_ia,-1.301516
 2004-01-01,cuentas_nacionales.vab,390786.932709
 2004-04-01,cuentas_nacionales.vab,439742.584885
 2004-07-01,cuentas_nacionales.vab,406578.939213
@@ -371139,7 +371172,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.vab,600734.763082
 2025-10-01,cuentas_nacionales.vab,601190.265062
 2026-01-01,cuentas_nacionales.vab,597482.766855
-2026-04-01,cuentas_nacionales.vab,660900.729350
+2026-04-01,cuentas_nacionales.vab,660698.543030
+2026-07-01,cuentas_nacionales.vab,595477.030987
 2004-01-01,cuentas_nacionales.vab_administracion_publica,21071.474914
 2004-04-01,cuentas_nacionales.vab_administracion_publica,21445.432585
 2004-07-01,cuentas_nacionales.vab_administracion_publica,21755.432404
@@ -371230,6 +371264,7 @@ fecha,id_serie,valor
 2025-10-01,cuentas_nacionales.vab_administracion_publica,34661.429485
 2026-01-01,cuentas_nacionales.vab_administracion_publica,34580.873785
 2026-04-01,cuentas_nacionales.vab_administracion_publica,34280.678047
+2026-07-01,cuentas_nacionales.vab_administracion_publica,34176.527524
 2005-01-01,cuentas_nacionales.vab_administracion_publica_var_ia,5.473089
 2005-04-01,cuentas_nacionales.vab_administracion_publica_var_ia,5.338225
 2005-07-01,cuentas_nacionales.vab_administracion_publica_var_ia,4.732651
@@ -371316,6 +371351,7 @@ fecha,id_serie,valor
 2025-10-01,cuentas_nacionales.vab_administracion_publica_var_ia,-1.314326
 2026-01-01,cuentas_nacionales.vab_administracion_publica_var_ia,-1.382945
 2026-04-01,cuentas_nacionales.vab_administracion_publica_var_ia,-1.439889
+2026-07-01,cuentas_nacionales.vab_administracion_publica_var_ia,-1.692613
 2004-01-01,cuentas_nacionales.vab_agro,31507.326987
 2004-04-01,cuentas_nacionales.vab_agro,65745.371141
 2004-07-01,cuentas_nacionales.vab_agro,28753.566747
@@ -371405,7 +371441,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.vab_agro,35561.472995
 2025-10-01,cuentas_nacionales.vab_agro,40157.731225
 2026-01-01,cuentas_nacionales.vab_agro,49146.002242
-2026-04-01,cuentas_nacionales.vab_agro,97139.886664
+2026-04-01,cuentas_nacionales.vab_agro,97303.982082
+2026-07-01,cuentas_nacionales.vab_agro,35530.565174
 2005-01-01,cuentas_nacionales.vab_agro_var_ia,13.196112
 2005-04-01,cuentas_nacionales.vab_agro_var_ia,39.118572
 2005-07-01,cuentas_nacionales.vab_agro_var_ia,0.535480
@@ -371491,7 +371528,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.vab_agro_var_ia,1.005881
 2025-10-01,cuentas_nacionales.vab_agro_var_ia,18.710639
 2026-01-01,cuentas_nacionales.vab_agro_var_ia,19.627569
-2026-04-01,cuentas_nacionales.vab_agro_var_ia,6.948638
+2026-04-01,cuentas_nacionales.vab_agro_var_ia,7.129304
+2026-07-01,cuentas_nacionales.vab_agro_var_ia,-0.086914
 2004-01-01,cuentas_nacionales.vab_comercio,58565.315974
 2004-04-01,cuentas_nacionales.vab_comercio,60894.070950
 2004-07-01,cuentas_nacionales.vab_comercio,60102.615771
@@ -371581,7 +371619,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.vab_comercio,92209.250584
 2025-10-01,cuentas_nacionales.vab_comercio,91703.152916
 2026-01-01,cuentas_nacionales.vab_comercio,90261.707552
-2026-04-01,cuentas_nacionales.vab_comercio,95230.330543
+2026-04-01,cuentas_nacionales.vab_comercio,95163.324785
+2026-07-01,cuentas_nacionales.vab_comercio,90044.289026
 2005-01-01,cuentas_nacionales.vab_comercio_var_ia,8.560987
 2005-04-01,cuentas_nacionales.vab_comercio_var_ia,11.921213
 2005-07-01,cuentas_nacionales.vab_comercio_var_ia,10.917156
@@ -371667,7 +371706,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.vab_comercio_var_ia,-0.507517
 2025-10-01,cuentas_nacionales.vab_comercio_var_ia,-2.391438
 2026-01-01,cuentas_nacionales.vab_comercio_var_ia,-0.027661
-2026-04-01,cuentas_nacionales.vab_comercio_var_ia,0.049735
+2026-04-01,cuentas_nacionales.vab_comercio_var_ia,-0.020661
+2026-07-01,cuentas_nacionales.vab_comercio_var_ia,-2.347879
 2004-01-01,cuentas_nacionales.vab_construccion,14801.185460
 2004-04-01,cuentas_nacionales.vab_construccion,14555.301100
 2004-07-01,cuentas_nacionales.vab_construccion,15289.959686
@@ -371757,7 +371797,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.vab_construccion,20245.114071
 2025-10-01,cuentas_nacionales.vab_construccion,18848.763361
 2026-01-01,cuentas_nacionales.vab_construccion,20193.735980
-2026-04-01,cuentas_nacionales.vab_construccion,18998.084115
+2026-04-01,cuentas_nacionales.vab_construccion,19004.838379
+2026-07-01,cuentas_nacionales.vab_construccion,20252.161412
 2005-01-01,cuentas_nacionales.vab_construccion_var_ia,10.287078
 2005-04-01,cuentas_nacionales.vab_construccion_var_ia,13.263448
 2005-07-01,cuentas_nacionales.vab_construccion_var_ia,10.641286
@@ -371843,7 +371884,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.vab_construccion_var_ia,0.848007
 2025-10-01,cuentas_nacionales.vab_construccion_var_ia,0.300083
 2026-01-01,cuentas_nacionales.vab_construccion_var_ia,2.400750
-2026-04-01,cuentas_nacionales.vab_construccion_var_ia,0.235114
+2026-04-01,cuentas_nacionales.vab_construccion_var_ia,0.270750
+2026-07-01,cuentas_nacionales.vab_construccion_var_ia,0.034810
 2004-01-01,cuentas_nacionales.vab_electricidad_gas_agua,8603.245520
 2004-04-01,cuentas_nacionales.vab_electricidad_gas_agua,8742.807661
 2004-07-01,cuentas_nacionales.vab_electricidad_gas_agua,8906.931528
@@ -371933,7 +371975,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.vab_electricidad_gas_agua,13146.039393
 2025-10-01,cuentas_nacionales.vab_electricidad_gas_agua,12672.441457
 2026-01-01,cuentas_nacionales.vab_electricidad_gas_agua,13467.738318
-2026-04-01,cuentas_nacionales.vab_electricidad_gas_agua,13356.112303
+2026-04-01,cuentas_nacionales.vab_electricidad_gas_agua,13363.298365
+2026-07-01,cuentas_nacionales.vab_electricidad_gas_agua,13620.243147
 2005-01-01,cuentas_nacionales.vab_electricidad_gas_agua_var_ia,6.603237
 2005-04-01,cuentas_nacionales.vab_electricidad_gas_agua_var_ia,5.348778
 2005-07-01,cuentas_nacionales.vab_electricidad_gas_agua_var_ia,7.622525
@@ -372019,7 +372062,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.vab_electricidad_gas_agua_var_ia,-1.020712
 2025-10-01,cuentas_nacionales.vab_electricidad_gas_agua_var_ia,4.592080
 2026-01-01,cuentas_nacionales.vab_electricidad_gas_agua_var_ia,-1.006420
-2026-04-01,cuentas_nacionales.vab_electricidad_gas_agua_var_ia,5.019191
+2026-04-01,cuentas_nacionales.vab_electricidad_gas_agua_var_ia,5.075695
+2026-07-01,cuentas_nacionales.vab_electricidad_gas_agua_var_ia,3.607199
 2004-01-01,cuentas_nacionales.vab_ensenanza,16380.347905
 2004-04-01,cuentas_nacionales.vab_ensenanza,17003.853733
 2004-07-01,cuentas_nacionales.vab_ensenanza,17267.575984
@@ -372109,7 +372153,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.vab_ensenanza,29640.752669
 2025-10-01,cuentas_nacionales.vab_ensenanza,29669.388374
 2026-01-01,cuentas_nacionales.vab_ensenanza,28932.736469
-2026-04-01,cuentas_nacionales.vab_ensenanza,29393.914507
+2026-04-01,cuentas_nacionales.vab_ensenanza,29345.189166
+2026-07-01,cuentas_nacionales.vab_ensenanza,29577.766238
 2005-01-01,cuentas_nacionales.vab_ensenanza_var_ia,6.710018
 2005-04-01,cuentas_nacionales.vab_ensenanza_var_ia,5.993984
 2005-07-01,cuentas_nacionales.vab_ensenanza_var_ia,5.662842
@@ -372195,7 +372240,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.vab_ensenanza_var_ia,0.617482
 2025-10-01,cuentas_nacionales.vab_ensenanza_var_ia,0.139125
 2026-01-01,cuentas_nacionales.vab_ensenanza_var_ia,0.142571
-2026-04-01,cuentas_nacionales.vab_ensenanza_var_ia,0.116672
+2026-04-01,cuentas_nacionales.vab_ensenanza_var_ia,-0.049288
+2026-07-01,cuentas_nacionales.vab_ensenanza_var_ia,-0.212499
 2004-01-01,cuentas_nacionales.vab_hoteles_restaurantes,7234.787298
 2004-04-01,cuentas_nacionales.vab_hoteles_restaurantes,6353.045380
 2004-07-01,cuentas_nacionales.vab_hoteles_restaurantes,6872.978025
@@ -372285,7 +372331,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.vab_hoteles_restaurantes,11899.423817
 2025-10-01,cuentas_nacionales.vab_hoteles_restaurantes,13379.193580
 2026-01-01,cuentas_nacionales.vab_hoteles_restaurantes,12622.442069
-2026-04-01,cuentas_nacionales.vab_hoteles_restaurantes,11163.567160
+2026-04-01,cuentas_nacionales.vab_hoteles_restaurantes,11225.444475
+2026-07-01,cuentas_nacionales.vab_hoteles_restaurantes,12895.259519
 2005-01-01,cuentas_nacionales.vab_hoteles_restaurantes_var_ia,9.275852
 2005-04-01,cuentas_nacionales.vab_hoteles_restaurantes_var_ia,10.107308
 2005-07-01,cuentas_nacionales.vab_hoteles_restaurantes_var_ia,16.441409
@@ -372371,7 +372418,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.vab_hoteles_restaurantes_var_ia,7.478804
 2025-10-01,cuentas_nacionales.vab_hoteles_restaurantes_var_ia,1.976153
 2026-01-01,cuentas_nacionales.vab_hoteles_restaurantes_var_ia,2.827850
-2026-04-01,cuentas_nacionales.vab_hoteles_restaurantes_var_ia,1.646320
+2026-04-01,cuentas_nacionales.vab_hoteles_restaurantes_var_ia,2.209725
+2026-07-01,cuentas_nacionales.vab_hoteles_restaurantes_var_ia,8.368772
 2004-01-01,cuentas_nacionales.vab_industria,86448.022169
 2004-04-01,cuentas_nacionales.vab_industria,91700.169045
 2004-07-01,cuentas_nacionales.vab_industria,93728.825751
@@ -372461,7 +372509,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.vab_industria,113743.734228
 2025-10-01,cuentas_nacionales.vab_industria,112646.044892
 2026-01-01,cuentas_nacionales.vab_industria,99446.791490
-2026-04-01,cuentas_nacionales.vab_industria,106823.390626
+2026-04-01,cuentas_nacionales.vab_industria,106691.184340
+2026-07-01,cuentas_nacionales.vab_industria,109480.314108
 2005-01-01,cuentas_nacionales.vab_industria_var_ia,6.117498
 2005-04-01,cuentas_nacionales.vab_industria_var_ia,8.513868
 2005-07-01,cuentas_nacionales.vab_industria_var_ia,6.848364
@@ -372547,7 +372596,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.vab_industria_var_ia,-2.174436
 2025-10-01,cuentas_nacionales.vab_industria_var_ia,-5.083958
 2026-01-01,cuentas_nacionales.vab_industria_var_ia,-1.817299
-2026-04-01,cuentas_nacionales.vab_industria_var_ia,-2.132016
+2026-04-01,cuentas_nacionales.vab_industria_var_ia,-2.253139
+2026-07-01,cuentas_nacionales.vab_industria_var_ia,-3.748268
 2004-01-01,cuentas_nacionales.vab_inmobiliarias,50450.334458
 2004-04-01,cuentas_nacionales.vab_inmobiliarias,52928.428033
 2004-07-01,cuentas_nacionales.vab_inmobiliarias,54046.680788
@@ -372637,7 +372687,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.vab_inmobiliarias,84689.328525
 2025-10-01,cuentas_nacionales.vab_inmobiliarias,85871.647716
 2026-01-01,cuentas_nacionales.vab_inmobiliarias,82511.040317
-2026-04-01,cuentas_nacionales.vab_inmobiliarias,85616.367822
+2026-04-01,cuentas_nacionales.vab_inmobiliarias,85444.988817
+2026-07-01,cuentas_nacionales.vab_inmobiliarias,84727.472402
 2005-01-01,cuentas_nacionales.vab_inmobiliarias_var_ia,4.322633
 2005-04-01,cuentas_nacionales.vab_inmobiliarias_var_ia,5.975968
 2005-07-01,cuentas_nacionales.vab_inmobiliarias_var_ia,5.316257
@@ -372723,7 +372774,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.vab_inmobiliarias_var_ia,3.659605
 2025-10-01,cuentas_nacionales.vab_inmobiliarias_var_ia,1.903594
 2026-01-01,cuentas_nacionales.vab_inmobiliarias_var_ia,0.889548
-2026-04-01,cuentas_nacionales.vab_inmobiliarias_var_ia,0.679209
+2026-04-01,cuentas_nacionales.vab_inmobiliarias_var_ia,0.477679
+2026-07-01,cuentas_nacionales.vab_inmobiliarias_var_ia,0.045040
 2004-01-01,cuentas_nacionales.vab_intermediacion_financiera,15012.872756
 2004-04-01,cuentas_nacionales.vab_intermediacion_financiera,14558.300557
 2004-07-01,cuentas_nacionales.vab_intermediacion_financiera,15130.093408
@@ -372813,7 +372865,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.vab_intermediacion_financiera,31314.302749
 2025-10-01,cuentas_nacionales.vab_intermediacion_financiera,30592.098248
 2026-01-01,cuentas_nacionales.vab_intermediacion_financiera,29937.982143
-2026-04-01,cuentas_nacionales.vab_intermediacion_financiera,29279.508421
+2026-04-01,cuentas_nacionales.vab_intermediacion_financiera,29367.780063
+2026-07-01,cuentas_nacionales.vab_intermediacion_financiera,29491.450260
 2005-01-01,cuentas_nacionales.vab_intermediacion_financiera_var_ia,4.914591
 2005-04-01,cuentas_nacionales.vab_intermediacion_financiera_var_ia,12.852266
 2005-07-01,cuentas_nacionales.vab_intermediacion_financiera_var_ia,10.719682
@@ -372899,7 +372952,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.vab_intermediacion_financiera_var_ia,28.461447
 2025-10-01,cuentas_nacionales.vab_intermediacion_financiera_var_ia,17.352518
 2026-01-01,cuentas_nacionales.vab_intermediacion_financiera_var_ia,7.085116
-2026-04-01,cuentas_nacionales.vab_intermediacion_financiera_var_ia,4.815918
+2026-04-01,cuentas_nacionales.vab_intermediacion_financiera_var_ia,5.131916
+2026-07-01,cuentas_nacionales.vab_intermediacion_financiera_var_ia,-5.821150
 2004-01-01,cuentas_nacionales.vab_mineria,24027.489534
 2004-04-01,cuentas_nacionales.vab_mineria,24441.463708
 2004-07-01,cuentas_nacionales.vab_mineria,24618.477685
@@ -372989,7 +373043,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.vab_mineria,30888.834421
 2025-10-01,cuentas_nacionales.vab_mineria,30847.862661
 2026-01-01,cuentas_nacionales.vab_mineria,31866.263331
-2026-04-01,cuentas_nacionales.vab_mineria,34220.002463
+2026-04-01,cuentas_nacionales.vab_mineria,34258.636050
+2026-07-01,cuentas_nacionales.vab_mineria,34056.806446
 2005-01-01,cuentas_nacionales.vab_mineria_var_ia,-0.120712
 2005-04-01,cuentas_nacionales.vab_mineria_var_ia,0.480822
 2005-07-01,cuentas_nacionales.vab_mineria_var_ia,0.424881
@@ -373075,7 +373130,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.vab_mineria_var_ia,10.289467
 2025-10-01,cuentas_nacionales.vab_mineria_var_ia,8.405077
 2026-01-01,cuentas_nacionales.vab_mineria_var_ia,12.367621
-2026-04-01,cuentas_nacionales.vab_mineria_var_ia,16.365239
+2026-04-01,cuentas_nacionales.vab_mineria_var_ia,16.496612
+2026-07-01,cuentas_nacionales.vab_mineria_var_ia,10.256043
 2004-01-01,cuentas_nacionales.vab_otros_servicios,11844.979806
 2004-04-01,cuentas_nacionales.vab_otros_servicios,12086.240277
 2004-07-01,cuentas_nacionales.vab_otros_servicios,12625.696734
@@ -373165,7 +373221,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.vab_otros_servicios,15608.941672
 2025-10-01,cuentas_nacionales.vab_otros_servicios,15558.778907
 2026-01-01,cuentas_nacionales.vab_otros_servicios,17172.472602
-2026-04-01,cuentas_nacionales.vab_otros_servicios,14521.040026
+2026-04-01,cuentas_nacionales.vab_otros_servicios,14569.687503
+2026-07-01,cuentas_nacionales.vab_otros_servicios,15423.969353
 2005-01-01,cuentas_nacionales.vab_otros_servicios_var_ia,9.252521
 2005-04-01,cuentas_nacionales.vab_otros_servicios_var_ia,9.559077
 2005-07-01,cuentas_nacionales.vab_otros_servicios_var_ia,11.670035
@@ -373251,7 +373308,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.vab_otros_servicios_var_ia,0.760347
 2025-10-01,cuentas_nacionales.vab_otros_servicios_var_ia,1.494972
 2026-01-01,cuentas_nacionales.vab_otros_servicios_var_ia,0.662227
-2026-04-01,cuentas_nacionales.vab_otros_servicios_var_ia,-0.902993
+2026-04-01,cuentas_nacionales.vab_otros_servicios_var_ia,-0.571004
+2026-07-01,cuentas_nacionales.vab_otros_servicios_var_ia,-1.185041
 2004-01-01,cuentas_nacionales.vab_pesca,1341.873285
 2004-04-01,cuentas_nacionales.vab_pesca,2140.640207
 2004-07-01,cuentas_nacionales.vab_pesca,1177.366832
@@ -373341,7 +373399,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.vab_pesca,3169.968588
 2025-10-01,cuentas_nacionales.vab_pesca,1803.085217
 2026-01-01,cuentas_nacionales.vab_pesca,3130.643264
-2026-04-01,cuentas_nacionales.vab_pesca,2719.951917
+2026-04-01,cuentas_nacionales.vab_pesca,2680.412870
+2026-07-01,cuentas_nacionales.vab_pesca,3504.012163
 2005-01-01,cuentas_nacionales.vab_pesca_var_ia,-2.718367
 2005-04-01,cuentas_nacionales.vab_pesca_var_ia,-4.154394
 2005-07-01,cuentas_nacionales.vab_pesca_var_ia,-29.676588
@@ -373427,7 +373486,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.vab_pesca_var_ia,-16.985092
 2025-10-01,cuentas_nacionales.vab_pesca_var_ia,12.904105
 2026-01-01,cuentas_nacionales.vab_pesca_var_ia,27.459822
-2026-04-01,cuentas_nacionales.vab_pesca_var_ia,44.652720
+2026-04-01,cuentas_nacionales.vab_pesca_var_ia,42.549951
+2026-07-01,cuentas_nacionales.vab_pesca_var_ia,10.537757
 2004-01-01,cuentas_nacionales.vab_salud,12435.382071
 2004-04-01,cuentas_nacionales.vab_salud,13606.637987
 2004-07-01,cuentas_nacionales.vab_salud,13687.034254
@@ -373517,7 +373577,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.vab_salud,24355.683080
 2025-10-01,cuentas_nacionales.vab_salud,23042.681966
 2026-01-01,cuentas_nacionales.vab_salud,24458.308349
-2026-04-01,cuentas_nacionales.vab_salud,26301.382535
+2026-04-01,cuentas_nacionales.vab_salud,26225.378917
+2026-07-01,cuentas_nacionales.vab_salud,24407.121861
 2005-01-01,cuentas_nacionales.vab_salud_var_ia,11.180455
 2005-04-01,cuentas_nacionales.vab_salud_var_ia,9.675667
 2005-07-01,cuentas_nacionales.vab_salud_var_ia,9.757001
@@ -373603,7 +373664,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.vab_salud_var_ia,0.033088
 2025-10-01,cuentas_nacionales.vab_salud_var_ia,0.059439
 2026-01-01,cuentas_nacionales.vab_salud_var_ia,0.367748
-2026-04-01,cuentas_nacionales.vab_salud_var_ia,0.465144
+2026-04-01,cuentas_nacionales.vab_salud_var_ia,0.174827
+2026-07-01,cuentas_nacionales.vab_salud_var_ia,0.211198
 2004-01-01,cuentas_nacionales.vab_servicio_domestico,2918.887328
 2004-04-01,cuentas_nacionales.vab_servicio_domestico,3062.277711
 2004-07-01,cuentas_nacionales.vab_servicio_domestico,3029.860090
@@ -373693,7 +373755,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.vab_servicio_domestico,3983.025518
 2025-10-01,cuentas_nacionales.vab_servicio_domestico,4237.672683
 2026-01-01,cuentas_nacionales.vab_servicio_domestico,4475.444484
-2026-04-01,cuentas_nacionales.vab_servicio_domestico,3857.089643
+2026-04-01,cuentas_nacionales.vab_servicio_domestico,3856.292756
+2026-07-01,cuentas_nacionales.vab_servicio_domestico,4080.923027
 2005-01-01,cuentas_nacionales.vab_servicio_domestico_var_ia,12.433035
 2005-04-01,cuentas_nacionales.vab_servicio_domestico_var_ia,6.179006
 2005-07-01,cuentas_nacionales.vab_servicio_domestico_var_ia,8.170602
@@ -373779,7 +373842,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.vab_servicio_domestico_var_ia,-0.385649
 2025-10-01,cuentas_nacionales.vab_servicio_domestico_var_ia,2.043419
 2026-01-01,cuentas_nacionales.vab_servicio_domestico_var_ia,5.909925
-2026-04-01,cuentas_nacionales.vab_servicio_domestico_var_ia,0.869087
+2026-04-01,cuentas_nacionales.vab_servicio_domestico_var_ia,0.848247
+2026-07-01,cuentas_nacionales.vab_servicio_domestico_var_ia,2.457868
 2004-01-01,cuentas_nacionales.vab_transporte_comunicaciones,28143.407244
 2004-04-01,cuentas_nacionales.vab_transporte_comunicaciones,30478.544812
 2004-07-01,cuentas_nacionales.vab_transporte_comunicaciones,29585.843525
@@ -373869,7 +373933,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.vab_transporte_comunicaciones,55513.926877
 2025-10-01,cuentas_nacionales.vab_transporte_comunicaciones,55498.292376
 2026-01-01,cuentas_nacionales.vab_transporte_comunicaciones,55278.584458
-2026-04-01,cuentas_nacionales.vab_transporte_comunicaciones,57999.422558
+2026-04-01,cuentas_nacionales.vab_transporte_comunicaciones,57917.426415
+2026-07-01,cuentas_nacionales.vab_transporte_comunicaciones,54208.149328
 2005-01-01,cuentas_nacionales.vab_transporte_comunicaciones_var_ia,13.066842
 2005-04-01,cuentas_nacionales.vab_transporte_comunicaciones_var_ia,16.662312
 2005-07-01,cuentas_nacionales.vab_transporte_comunicaciones_var_ia,16.268753
@@ -373955,7 +374020,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.vab_transporte_comunicaciones_var_ia,2.136785
 2025-10-01,cuentas_nacionales.vab_transporte_comunicaciones_var_ia,2.113298
 2026-01-01,cuentas_nacionales.vab_transporte_comunicaciones_var_ia,2.199262
-2026-04-01,cuentas_nacionales.vab_transporte_comunicaciones_var_ia,1.619681
+2026-04-01,cuentas_nacionales.vab_transporte_comunicaciones_var_ia,1.476017
+2026-07-01,cuentas_nacionales.vab_transporte_comunicaciones_var_ia,-2.352162
 2004-01-01,cuentas_nacionales.variacion_existencias,3949.821259
 2004-04-01,cuentas_nacionales.variacion_existencias,2071.933135
 2004-07-01,cuentas_nacionales.variacion_existencias,3533.150723
@@ -374045,7 +374111,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.variacion_existencias,19392.457399
 2025-10-01,cuentas_nacionales.variacion_existencias,17703.807045
 2026-01-01,cuentas_nacionales.variacion_existencias,-30751.698525
-2026-04-01,cuentas_nacionales.variacion_existencias,-10289.449303
+2026-04-01,cuentas_nacionales.variacion_existencias,-10422.665061
+2026-07-01,cuentas_nacionales.variacion_existencias,17485.504797
 2004-01-01,cuentas_nacionales.variacion_existencias_corriente,3841.418525
 2004-04-01,cuentas_nacionales.variacion_existencias_corriente,2127.356691
 2004-07-01,cuentas_nacionales.variacion_existencias_corriente,3464.200150
@@ -374135,7 +374202,8 @@ fecha,id_serie,valor
 2025-07-01,cuentas_nacionales.variacion_existencias_corriente,25988418.850987
 2025-10-01,cuentas_nacionales.variacion_existencias_corriente,10545583.235093
 2026-01-01,cuentas_nacionales.variacion_existencias_corriente,-36516884.685495
-2026-04-01,cuentas_nacionales.variacion_existencias_corriente,-22246480.031380
+2026-04-01,cuentas_nacionales.variacion_existencias_corriente,-20861781.587976
+2026-07-01,cuentas_nacionales.variacion_existencias_corriente,33170259.266219
 2019-01-01,deuda.corto_plazo,39654.500000
 2019-02-01,deuda.corto_plazo,36097.200000
 2019-03-01,deuda.corto_plazo,34101.800000
@@ -893156,6 +893224,7 @@ fecha,id_serie,valor
 2026-07-01,salarios.no_registrado,11656.040000
 2026-08-01,salarios.no_registrado,12005.540000
 2026-09-01,salarios.no_registrado,11910.130000
+2026-10-01,salarios.no_registrado,11888.900000
 2017-10-01,salarios.no_registrado_var_ia,28.500000
 2017-11-01,salarios.no_registrado_var_ia,30.993746
 2017-12-01,salarios.no_registrado_var_ia,31.501938
@@ -893264,6 +893333,7 @@ fecha,id_serie,valor
 2026-07-01,salarios.no_registrado_var_ia,59.937540
 2026-08-01,salarios.no_registrado_var_ia,55.355211
 2026-09-01,salarios.no_registrado_var_ia,45.771510
+2026-10-01,salarios.no_registrado_var_ia,39.592526
 2016-11-01,salarios.no_registrado_var_m,0.730000
 2016-12-01,salarios.no_registrado_var_m,2.452100
 2017-01-01,salarios.no_registrado_var_m,-1.162791
@@ -893383,6 +893453,7 @@ fecha,id_serie,valor
 2026-07-01,salarios.no_registrado_var_m,3.886089
 2026-08-01,salarios.no_registrado_var_m,2.998445
 2026-09-01,salarios.no_registrado_var_m,-0.794716
+2026-10-01,salarios.no_registrado_var_m,-0.178252
 2015-10-01,salarios.privado_registrado,73.970000
 2015-11-01,salarios.privado_registrado,75.950000
 2015-12-01,salarios.privado_registrado,77.360000
@@ -893515,6 +893586,7 @@ fecha,id_serie,valor
 2026-07-01,salarios.privado_registrado,9879.870000
 2026-08-01,salarios.privado_registrado,10159.650000
 2026-09-01,salarios.privado_registrado,10357.140000
+2026-10-01,salarios.privado_registrado,10574.770000
 2016-10-01,salarios.privado_registrado_var_ia,35.189942
 2016-11-01,salarios.privado_registrado_var_ia,34.035550
 2016-12-01,salarios.privado_registrado_var_ia,33.001551
@@ -893635,6 +893707,7 @@ fecha,id_serie,valor
 2026-07-01,salarios.privado_registrado_var_ia,29.673934
 2026-08-01,salarios.privado_registrado_var_ia,30.420132
 2026-09-01,salarios.privado_registrado_var_ia,31.154504
+2026-10-01,salarios.privado_registrado_var_ia,31.182554
 2015-11-01,salarios.privado_registrado_var_m,2.676761
 2015-12-01,salarios.privado_registrado_var_m,1.856485
 2016-01-01,salarios.privado_registrado_var_m,2.029473
@@ -893766,6 +893839,7 @@ fecha,id_serie,valor
 2026-07-01,salarios.privado_registrado_var_m,2.251530
 2026-08-01,salarios.privado_registrado_var_m,2.831819
 2026-09-01,salarios.privado_registrado_var_m,1.943866
+2026-10-01,salarios.privado_registrado_var_m,2.101256
 2015-10-01,salarios.publico,75.240000
 2015-11-01,salarios.publico,76.280000
 2015-12-01,salarios.publico,77.180000
@@ -893898,6 +893972,7 @@ fecha,id_serie,valor
 2026-07-01,salarios.publico,8123.880000
 2026-08-01,salarios.publico,8307.480000
 2026-09-01,salarios.publico,8457.140000
+2026-10-01,salarios.publico,8635.690000
 2016-10-01,salarios.publico_var_ia,32.908028
 2016-11-01,salarios.publico_var_ia,32.695333
 2016-12-01,salarios.publico_var_ia,32.637989
@@ -894018,6 +894093,7 @@ fecha,id_serie,valor
 2026-07-01,salarios.publico_var_ia,30.985534
 2026-08-01,salarios.publico_var_ia,30.307075
 2026-09-01,salarios.publico_var_ia,31.160340
+2026-10-01,salarios.publico_var_ia,31.446050
 2015-11-01,salarios.publico_var_m,1.382243
 2015-12-01,salarios.publico_var_m,1.179864
 2016-01-01,salarios.publico_var_m,0.362788
@@ -894149,6 +894225,7 @@ fecha,id_serie,valor
 2026-07-01,salarios.publico_var_m,2.971828
 2026-08-01,salarios.publico_var_m,2.260004
 2026-09-01,salarios.publico_var_m,1.801509
+2026-10-01,salarios.publico_var_m,2.111234
 2016-10-01,salarios.total,100.000000
 2016-11-01,salarios.total,101.410000
 2016-12-01,salarios.total,102.790000
@@ -894269,6 +894346,7 @@ fecha,id_serie,valor
 2026-07-01,salarios.total,9708.640000
 2026-08-01,salarios.total,9973.550000
 2026-09-01,salarios.total,10098.360000
+2026-10-01,salarios.total,10256.690000
 2015-10-01,salarios.total_registrado,74.440000
 2015-11-01,salarios.total_registrado,76.070000
 2015-12-01,salarios.total_registrado,77.290000
@@ -894401,6 +894479,7 @@ fecha,id_serie,valor
 2026-07-01,salarios.total_registrado,9223.920000
 2026-08-01,salarios.total_registrado,9467.780000
 2026-09-01,salarios.total_registrado,9647.400000
+2026-10-01,salarios.total_registrado,9850.430000
 2016-10-01,salarios.total_registrado_var_ia,34.336378
 2016-11-01,salarios.total_registrado_var_ia,33.534902
 2016-12-01,salarios.total_registrado_var_ia,32.863242
@@ -894521,6 +894600,7 @@ fecha,id_serie,valor
 2026-07-01,salarios.total_registrado_var_ia,30.102557
 2026-08-01,salarios.total_registrado_var_ia,30.383075
 2026-09-01,salarios.total_registrado_var_ia,31.156500
+2026-10-01,salarios.total_registrado_var_ia,31.268707
 2015-11-01,salarios.total_registrado_var_m,2.189683
 2015-12-01,salarios.total_registrado_var_m,1.603786
 2016-01-01,salarios.total_registrado_var_m,1.410273
@@ -894652,6 +894732,7 @@ fecha,id_serie,valor
 2026-07-01,salarios.total_registrado_var_m,2.487317
 2026-08-01,salarios.total_registrado_var_m,2.643778
 2026-09-01,salarios.total_registrado_var_m,1.897171
+2026-10-01,salarios.total_registrado_var_m,2.104505
 2017-10-01,salarios.total_var_ia,27.620000
 2017-11-01,salarios.total_var_ia,27.807908
 2017-12-01,salarios.total_var_ia,27.473490
@@ -894760,6 +894841,7 @@ fecha,id_serie,valor
 2026-07-01,salarios.total_var_ia,36.180957
 2026-08-01,salarios.total_var_ia,35.612637
 2026-09-01,salarios.total_var_ia,34.321890
+2026-10-01,salarios.total_var_ia,33.102125
 2016-11-01,salarios.total_var_m,1.410000
 2016-12-01,salarios.total_var_m,1.360813
 2017-01-01,salarios.total_var_m,1.546843
@@ -894879,6 +894961,7 @@ fecha,id_serie,valor
 2026-07-01,salarios.total_var_m,2.818533
 2026-08-01,salarios.total_var_m,2.728601
 2026-09-01,salarios.total_var_m,1.251410
+2026-10-01,salarios.total_var_m,1.567878
 1996-01-01,salarios_ramas.agro,394.214632
 1996-02-01,salarios_ramas.agro,395.064021
 1996-03-01,salarios_ramas.agro,392.908396
@@ -910692,6 +910775,7 @@ fecha,id_serie,valor
 2026-07-01,salarios_real.no_registrado_real,96.519212
 2026-08-01,salarios_real.no_registrado_real,97.790737
 2026-09-01,salarios_real.no_registrado_real,95.173298
+2026-10-01,salarios_real.no_registrado_real,92.984226
 2017-12-01,salarios_real.no_registrado_real_var_ia,5.373858
 2018-01-01,salarios_real.no_registrado_real_var_ia,7.108390
 2018-02-01,salarios_real.no_registrado_real_var_ia,4.980710
@@ -910798,6 +910882,7 @@ fecha,id_serie,valor
 2026-07-01,salarios_real.no_registrado_real_var_ia,19.511841
 2026-08-01,salarios_real.no_registrado_real_var_ia,16.335066
 2026-09-01,salarios_real.no_registrado_real_var_ia,9.310916
+2026-10-01,salarios_real.no_registrado_real_var_ia,4.851753
 2017-01-01,salarios_real.no_registrado_real_var_m,-2.705780
 2017-02-01,salarios_real.no_registrado_real_var_m,0.798628
 2017-03-01,salarios_real.no_registrado_real_var_m,2.465316
@@ -910915,6 +911000,7 @@ fecha,id_serie,valor
 2026-07-01,salarios_real.no_registrado_real_var_m,1.735630
 2026-08-01,salarios_real.no_registrado_real_var_m,1.317381
 2026-09-01,salarios_real.no_registrado_real_var_m,-2.676572
+2026-10-01,salarios_real.no_registrado_real_var_m,-2.300090
 2016-12-01,salarios_real.privado_registrado_real,102.890000
 2017-01-01,salarios_real.privado_registrado_real,104.679882
 2017-02-01,salarios_real.privado_registrado_real,103.861759
@@ -911033,6 +911119,7 @@ fecha,id_serie,valor
 2026-07-01,salarios_real.privado_registrado_real,81.811427
 2026-08-01,salarios_real.privado_registrado_real,82.755100
 2026-09-01,salarios_real.privado_registrado_real,82.763427
+2026-10-01,salarios_real.privado_registrado_real,82.706289
 2017-12-01,salarios_real.privado_registrado_real_var_ia,2.030968
 2018-01-01,salarios_real.privado_registrado_real_var_ia,0.239506
 2018-02-01,salarios_real.privado_registrado_real_var_ia,-0.572408
@@ -911139,6 +911226,7 @@ fecha,id_serie,valor
 2026-07-01,salarios_real.privado_registrado_real_var_ia,-3.102358
 2026-08-01,salarios_real.privado_registrado_real_var_ia,-2.337138
 2026-09-01,salarios_real.privado_registrado_real_var_ia,-1.650062
+2026-10-01,salarios_real.privado_registrado_real_var_ia,-1.465206
 2017-01-01,salarios_real.privado_registrado_real_var_m,1.739607
 2017-02-01,salarios_real.privado_registrado_real_var_m,-0.781547
 2017-03-01,salarios_real.privado_registrado_real_var_m,-0.895051
@@ -911256,6 +911344,7 @@ fecha,id_serie,valor
 2026-07-01,salarios_real.privado_registrado_real_var_m,0.134906
 2026-08-01,salarios_real.privado_registrado_real_var_m,1.153474
 2026-09-01,salarios_real.privado_registrado_real_var_m,0.010061
+2026-10-01,salarios_real.privado_registrado_real_var_m,-0.069037
 2016-12-01,salarios_real.publico_real,102.370000
 2017-01-01,salarios_real.publico_real,101.077020
 2017-02-01,salarios_real.publico_real,99.415639
@@ -911374,6 +911463,7 @@ fecha,id_serie,valor
 2026-07-01,salarios_real.publico_real,67.270745
 2026-08-01,salarios_real.publico_real,67.668309
 2026-09-01,salarios_real.publico_real,67.580614
+2026-10-01,salarios_real.publico_real,67.540559
 2017-12-01,salarios_real.publico_real_var_ia,0.146176
 2018-01-01,salarios_real.publico_real_var_ia,0.072927
 2018-02-01,salarios_real.publico_real_var_ia,0.015022
@@ -911480,6 +911570,7 @@ fecha,id_serie,valor
 2026-07-01,salarios_real.publico_real_var_ia,-2.122277
 2026-08-01,salarios_real.publico_real_var_ia,-2.421798
 2026-09-01,salarios_real.publico_real_var_ia,-1.645686
+2026-10-01,salarios_real.publico_real_var_ia,-1.267287
 2017-01-01,salarios_real.publico_real_var_m,-1.263046
 2017-02-01,salarios_real.publico_real_var_m,-1.643678
 2017-03-01,salarios_real.publico_real_var_m,1.622978
@@ -911597,6 +911688,7 @@ fecha,id_serie,valor
 2026-07-01,salarios_real.publico_real_var_m,0.840294
 2026-08-01,salarios_real.publico_real_var_m,0.590992
 2026-09-01,salarios_real.publico_real_var_m,-0.129595
+2026-10-01,salarios_real.publico_real_var_m,-0.059271
 2016-12-01,salarios_real.total_real,102.790000
 2017-01-01,salarios_real.total_real,102.750480
 2017-02-01,salarios_real.total_real,102.000368
@@ -911715,6 +911807,7 @@ fecha,id_serie,valor
 2026-07-01,salarios_real.total_real,80.393537
 2026-08-01,salarios_real.total_real,81.239229
 2026-09-01,salarios_real.total_real,80.695527
+2026-10-01,salarios_real.total_real,80.218555
 2017-12-01,salarios_real.total_real_var_ia,2.145821
 2018-01-01,salarios_real.total_real_var_ia,1.531636
 2018-02-01,salarios_real.total_real_var_ia,0.699301
@@ -911821,6 +911914,7 @@ fecha,id_serie,valor
 2026-07-01,salarios_real.total_real_var_ia,1.759955
 2026-08-01,salarios_real.total_real_var_ia,1.551180
 2026-09-01,salarios_real.total_real_var_ia,0.725093
+2026-10-01,salarios_real.total_real_var_ia,-0.023364
 2017-01-01,salarios_real.total_real_var_m,-0.038447
 2017-02-01,salarios_real.total_real_var_m,-0.730032
 2017-03-01,salarios_real.total_real_var_m,0.507114
@@ -911938,6 +912032,7 @@ fecha,id_serie,valor
 2026-07-01,salarios_real.total_real_var_m,0.690172
 2026-08-01,salarios_real.total_real_var_m,1.051940
 2026-09-01,salarios_real.total_real_var_m,-0.669259
+2026-10-01,salarios_real.total_real_var_m,-0.591076
 2016-12-01,salarios_real.total_registrado_real,102.690000
 2017-01-01,salarios_real.total_registrado_real,103.341113
 2017-02-01,salarios_real.total_registrado_real,102.202903
@@ -912056,6 +912151,7 @@ fecha,id_serie,valor
 2026-07-01,salarios_real.total_registrado_real,76.379756
 2026-08-01,salarios_real.total_registrado_real,77.119495
 2026-09-01,salarios_real.total_registrado_real,77.091927
+2026-10-01,salarios_real.total_registrado_real,77.041157
 2017-12-01,salarios_real.total_registrado_real_var_ia,1.332317
 2018-01-01,salarios_real.total_registrado_real_var_ia,0.174092
 2018-02-01,salarios_real.total_registrado_real_var_ia,-0.365399
@@ -912162,6 +912258,7 @@ fecha,id_serie,valor
 2026-07-01,salarios_real.total_registrado_real_var_ia,-2.782073
 2026-08-01,salarios_real.total_registrado_real_var_ia,-2.364887
 2026-09-01,salarios_real.total_registrado_real_var_ia,-1.648565
+2026-10-01,salarios_real.total_registrado_real_var_ia,-1.400494
 2017-01-01,salarios_real.total_registrado_real_var_m,0.634057
 2017-02-01,salarios_real.total_registrado_real_var_m,-1.101411
 2017-03-01,salarios_real.total_registrado_real_var_m,0.012970
@@ -912279,6 +912376,7 @@ fecha,id_serie,valor
 2026-07-01,salarios_real.total_registrado_real_var_m,0.365812
 2026-08-01,salarios_real.total_registrado_real_var_m,0.968502
 2026-09-01,salarios_real.total_registrado_real_var_m,-0.035748
+2026-10-01,salarios_real.total_registrado_real_var_m,-0.065857
 2017-01-01,shoppings.indice,85.431183
 2017-02-01,shoppings.indice,78.683914
 2017-03-01,shoppings.indice,86.594582

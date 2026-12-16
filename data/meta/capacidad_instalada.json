@@ -1,11 +1,11 @@
 {
   "id": "capacidad_instalada",
   "nombre": "Utilización de la capacidad instalada en la industria (INDEC)",
-  "url": "https://www.indec.gob.ar/ftp/cuadros/economia/sh_capacidad_11_26.xls",
+  "url": "https://www.indec.gob.ar/ftp/cuadros/economia/sh_capacidad_12_26.xls",
   "pagina": "https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-6-15",
   "frecuencia": "M",
   "unidad": "% de la capacidad instalada",
-  "sha256": "2ca049c5047c79a8613cf199a86f13f3597c7064a74420d826e04b84103c0935",
+  "sha256": "c5dac2c56eaac43315d95ba354be6b2d36b5d98bb3ba009400cf445a19e91785",
   "columnas": {
     "nivel_general": {
       "nombre": "Capacidad instalada utilizada: nivel general",
@@ -73,8 +73,8 @@
       "unidad": "% de la capacidad instalada"
     }
   },
-  "descargado": "2026-11-13T19:33:26Z",
-  "ultimo_periodo": "2026-09",
-  "observaciones": 129,
-  "original_guardado": "data/raw/capacidad_instalada/2026-11-13_2ca049c5.xls"
+  "descargado": "2026-12-16T20:58:57Z",
+  "ultimo_periodo": "2026-10",
+  "observaciones": 130,
+  "original_guardado": "data/raw/capacidad_instalada/2026-12-16_c5dac2c5.xls"
 }

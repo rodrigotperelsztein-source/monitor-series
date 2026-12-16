@@ -14,8 +14,8 @@ import pandas as pd
 
 from pipeline import actualizar as a
 from pipeline import indec_api
-from pipeline.fuentes import (_api_indec, _fechas, acero, camiones_puertos, comex_gas, deuda, gas_internacional,
-    produccion_gas, rem, ventas_combustibles)
+from pipeline.fuentes import (_api_indec, _fechas, acero, camiones_puertos, comercio_exterior, comex_gas, deuda,
+    gas_internacional, produccion_gas, rem, ventas_combustibles)
 from pipeline.fuentes import _trimestral
 
 
@@ -222,6 +222,34 @@ def _zip(archivos: dict[str, str]) -> bytes:
         for nombre, texto in archivos.items():
             z.writestr(nombre, texto.encode("latin1"))
     return buf.getvalue()
+
+
+class ComercioExterior(unittest.TestCase):
+    """Control de atraso: no falla en los días previos a la publicación del ICA, sí con un atraso real."""
+
+    def _datos(self, ultimo: str) -> pd.DataFrame:
+        fechas = pd.date_range("2024-01-01", ultimo, freq="MS")
+        cols = list(comercio_exterior.COLUMNAS)
+        d = pd.DataFrame({c: 100.0 for c in cols}, index=range(len(fechas)))
+        rubros = [c for c in cols if c.startswith("expo_") and c[5:] in comercio_exterior.RUBROS]
+        usos = [c for c in cols if c.startswith("impo_") and c[5:] in comercio_exterior.USOS]
+        d["exportaciones"] = 100.0 * len(rubros)
+        d["importaciones"] = 100.0 * len(usos)
+        d["saldo"] = d["exportaciones"] - d["importaciones"]
+        d.insert(0, "fecha", fechas)
+        return d
+
+    def _validar(self, ultimo: str, hoy: str) -> list[str]:
+        with mock.patch.object(comercio_exterior, "_hoy", return_value=pd.Timestamp(hoy)):
+            return comercio_exterior.validar(self._datos(ultimo), None)
+
+    def test_dias_previos_a_la_publicacion(self):
+        self.assertEqual(self._validar("2026-10-01", "2026-12-16"), [])
+
+    def test_atraso_real(self):
+        errores = self._validar("2026-08-01", "2026-12-16")
+        self.assertEqual(len(errores), 1)
+        self.assertIn("días de atraso", errores[0])
 
 
 class ComexGas(unittest.TestCase):

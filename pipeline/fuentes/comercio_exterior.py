@@ -36,6 +36,12 @@ UNIDAD = "Millones de USD"
 PRIMER_PERIODO = "1986-01-01"
 CALENDARIO = "Intercambio comercial argentino"
 GUARDAR_ORIGINAL = False
+# El INDEC publica el ICA de un mes entre el 17 y el 22 del mes siguiente, así que justo antes de cada publicación el
+# último mes guardado tiene unos 80 días (se cuentan desde el primer día de ese mes). El límite de 75 días
+# que había hacía fallar la corrida completa todos los meses en esos días previos (pasó del 15 al 18 de diciembre de
+# 2026, con octubre como último mes y noviembre previsto para el 18). Un atraso real lo avisa además el control del
+# calendario.
+ATRASO_MAXIMO = 95
 URL_RUBROS = "https://infra.datos.gob.ar/catalog/sspm/dataset/74/distribution/74.3/download/intercambio-comercial-argentino-mensual.csv"
 CSV_RUBROS = {"expo_primarios": "ica_exportacion_productos_primarios", "expo_moa": "ica_exportacion_manufacturas_origen_agropecuario",
               "expo_moi": "ica_exportacion_manufacturas_origen_industrial", "expo_combustibles": "ica_exportacion_combustible_energia",
@@ -143,6 +149,11 @@ def validar(nuevo: pd.DataFrame, anterior: pd.DataFrame | None, columnas=COLUMNA
             errores.append(f"Faltan rubros o usos de {total} antes de los dos últimos meses.")
     if not nuevo["exportaciones"].between(100, 20_000).all():
         errores.append("Exportaciones mensuales fuera de rango (100 a 20.000 millones de USD).")
-    if (pd.Timestamp.today() - nuevo["fecha"].max()).days > 75:
-        errores.append("El último mes tiene más de dos meses de atraso.")
+    atraso = (_hoy() - nuevo["fecha"].max()).days
+    if atraso > ATRASO_MAXIMO:
+        errores.append(f"El último mes tiene {atraso} días de atraso (más de {ATRASO_MAXIMO}).")
     return errores
+
+
+def _hoy() -> pd.Timestamp:
+    return pd.Timestamp.today().normalize()

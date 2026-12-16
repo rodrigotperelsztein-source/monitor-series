@@ -5,7 +5,7 @@
   "pagina": "https://www.magyp.gob.ar/sitio/areas/estimaciones/estimaciones/informes/",
   "frecuencia": "M",
   "unidad": "Toneladas",
-  "sha256": "a3026d4bd49d6ae9994cc82fa4b32758c0e9c86a64781fd91caa05a7bf46b2d2",
+  "sha256": "d3cc604c9c861680e4664c9f4ff7bb30a9f0f986c2fe82be8b2e18d5ea642f1b",
   "columnas": {
     "trigo_campania": {
       "nombre": "Trigo: año de inicio de la campaña estimada",

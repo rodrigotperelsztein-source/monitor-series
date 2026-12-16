@@ -1,11 +1,8 @@
-Publicaciones previstas hoy y todavía no descargadas: cuentas_nacionales, capacidad_instalada, salarios
-[cuentas_nacionales]
-  actualizada: último período 2026-04 → 2026-07; valores revisados: 53
-[capacidad_instalada]
-Aviso: nivel_general tiene 2 meses revisados respecto de la versión guardada.
-Aviso: metalmecanica tiene 2 meses revisados respecto de la versión guardada.
-  actualizada: último período 2026-09 → 2026-10; valores revisados: 4
-[salarios]
-  actualizada: último período 2026-09 → 2026-10; valores revisados: 0
-[salarios_real]
-  recalculada: último período 2026-09 → 2026-10
+[petroleo]
+  archivo distinto pero mismos datos
+[refinados]
+  actualizada: último período 2026-12 → 2026-12-15; valores revisados: 28
+[petroleo_mensual]
+  sin cambios en las series de base
+[refinados_mensual]
+  recalculada: último período 2026-11 → 2026-11

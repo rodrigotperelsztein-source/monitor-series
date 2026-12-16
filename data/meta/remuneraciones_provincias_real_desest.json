@@ -5,7 +5,7 @@
   "pagina": "https://www.argentina.gob.ar/trabajo/estadisticas/oede-estadisticas-provinciales",
   "frecuencia": "M",
   "unidad": "Pesos del último IPC publicado",
-  "sha256": "6c46579f71df38bfa4fce65aede5b45ffcda55b2c1966a2040039bbb511d9094",
+  "sha256": "137ef8b56e08303bb00ea341c2e89d0654b3ce57472ab68961c94898d3af23ec",
   "derivada_de": [
     "remuneraciones_provincias_real"
   ],
@@ -149,8 +149,8 @@
       "unidad": "%"
     }
   },
-  "descargado": "2026-11-12T19:51:27Z",
-  "calculado": "2026-11-22T13:53:05Z",
+  "descargado": "2026-12-15T20:27:22Z",
+  "calculado": "2026-12-16T00:31:57Z",
   "ultimo_periodo": "2026-06",
   "observaciones": 115,
   "desestacionalizacion": {
@@ -172,7 +172,7 @@
         "programa": "X-13ARIMA-SEATS 1.1, compilación 57 (Oficina del Censo de EE.UU.)",
         "modelo": "(0 1 1)(0 1 1)",
         "transformacion": "Log(y)",
-        "aicc": 1075.08195675817,
+        "aicc": 1078.16570876936,
         "calendario": {
           "dias_semana": null,
           "feriados": null,
@@ -210,7 +210,7 @@
         "programa": "X-13ARIMA-SEATS 1.1, compilación 57 (Oficina del Censo de EE.UU.)",
         "modelo": "(0 1 1)(0 1 1)",
         "transformacion": "Log(y)",
-        "aicc": 1102.68704693485,
+        "aicc": 1105.77079920805,
         "calendario": {
           "dias_semana": null,
           "feriados": null,
@@ -248,7 +248,7 @@
         "programa": "X-13ARIMA-SEATS 1.1, compilación 57 (Oficina del Censo de EE.UU.)",
         "modelo": "(1 1 0)(0 1 1)",
         "transformacion": "Log(y)",
-        "aicc": 1115.89407629957,
+        "aicc": 1118.97782829491,
         "calendario": {
           "dias_semana": null,
           "feriados": null,
@@ -286,7 +286,7 @@
         "programa": "X-13ARIMA-SEATS 1.1, compilación 57 (Oficina del Censo de EE.UU.)",
         "modelo": "(0 1 1)(0 1 1)",
         "transformacion": "Log(y)",
-        "aicc": 1086.83003697378,
+        "aicc": 1089.91378927201,
         "calendario": {
           "dias_semana": null,
           "feriados": null,
@@ -324,7 +324,7 @@
         "programa": "X-13ARIMA-SEATS 1.1, compilación 57 (Oficina del Censo de EE.UU.)",
         "modelo": "(0 1 1)(0 1 1)",
         "transformacion": "Log(y)",
-        "aicc": 1138.66609053641,
+        "aicc": 1141.74984262543,
         "calendario": {
           "dias_semana": null,
           "feriados": null,
@@ -367,7 +367,7 @@
         "programa": "X-13ARIMA-SEATS 1.1, compilación 57 (Oficina del Censo de EE.UU.)",
         "modelo": "(0 1 1)(0 1 1)",
         "transformacion": "Log(y)",
-        "aicc": 1080.54520563211,
+        "aicc": 1083.6289579564,
         "calendario": {
           "dias_semana": null,
           "feriados": null,
@@ -405,7 +405,7 @@
         "programa": "X-13ARIMA-SEATS 1.1, compilación 57 (Oficina del Censo de EE.UU.)",
         "modelo": "(2 1 0)(0 1 1)",
         "transformacion": "Log(y)",
-        "aicc": 1057.59837081074,
+        "aicc": 1060.68212260606,
         "calendario": {
           "dias_semana": null,
           "feriados": null,
@@ -443,7 +443,7 @@
         "programa": "X-13ARIMA-SEATS 1.1, compilación 57 (Oficina del Censo de EE.UU.)",
         "modelo": "(0 1 1)(0 1 1)",
         "transformacion": "Log(y)",
-        "aicc": 1042.2716350933,
+        "aicc": 1045.3553875196,
         "calendario": {
           "dias_semana": null,
           "feriados": null,
@@ -481,7 +481,7 @@
         "programa": "X-13ARIMA-SEATS 1.1, compilación 57 (Oficina del Censo de EE.UU.)",
         "modelo": "(0 1 1)(0 1 1)",
         "transformacion": "Log(y)",
-        "aicc": 1277.65031678942,
+        "aicc": 1280.7340691212,
         "calendario": {
           "dias_semana": null,
           "feriados": null,
@@ -523,7 +523,7 @@
         "programa": "X-13ARIMA-SEATS 1.1, compilación 57 (Oficina del Censo de EE.UU.)",
         "modelo": "(1 0 0)(0 1 1)",
         "transformacion": "Log(y)",
-        "aicc": 1059.21580926696,
+        "aicc": 1062.3297943003,
         "calendario": {
           "dias_semana": null,
           "feriados": null,
@@ -562,7 +562,7 @@
         "programa": "X-13ARIMA-SEATS 1.1, compilación 57 (Oficina del Censo de EE.UU.)",
         "modelo": "(0 1 1)(0 1 1)",
         "transformacion": "Log(y)",
-        "aicc": 1089.47586395776,
+        "aicc": 1092.55961587054,
         "calendario": {
           "dias_semana": null,
           "feriados": null,
@@ -597,7 +597,7 @@
         "programa": "X-13ARIMA-SEATS 1.1, compilación 57 (Oficina del Censo de EE.UU.)",
         "modelo": "(0 1 1)(0 1 1)",
         "transformacion": "Log(y)",
-        "aicc": 1144.31698905554,
+        "aicc": 1147.40074119462,
         "calendario": {
           "dias_semana": null,
           "feriados": null,
@@ -636,7 +636,7 @@
         "programa": "X-13ARIMA-SEATS 1.1, compilación 57 (Oficina del Censo de EE.UU.)",
         "modelo": "(0 1 1)(0 1 1)",
         "transformacion": "Log(y)",
-        "aicc": 1095.89206291856,
+        "aicc": 1098.97581512161,
         "calendario": {
           "dias_semana": null,
           "feriados": null,
@@ -671,7 +671,7 @@
         "programa": "X-13ARIMA-SEATS 1.1, compilación 57 (Oficina del Censo de EE.UU.)",
         "modelo": "(0 1 1)(0 1 1)",
         "transformacion": "Log(y)",
-        "aicc": 1112.0814270034,
+        "aicc": 1115.16517917321,
         "calendario": {
           "dias_semana": null,
           "feriados": null,
@@ -708,7 +708,7 @@
         "programa": "X-13ARIMA-SEATS 1.1, compilación 57 (Oficina del Censo de EE.UU.)",
         "modelo": "(0 1 0)(0 1 1)",
         "transformacion": "Log(y)",
-        "aicc": 1065.28750108341,
+        "aicc": 1068.3712529831,
         "calendario": {
           "dias_semana": null,
           "feriados": null,
@@ -743,7 +743,7 @@
         "programa": "X-13ARIMA-SEATS 1.1, compilación 57 (Oficina del Censo de EE.UU.)",
         "modelo": "(0 1 0)(0 1 1)",
         "transformacion": "Log(y)",
-        "aicc": 1026.14844915137,
+        "aicc": 1029.23220126572,
         "calendario": {
           "dias_semana": null,
           "feriados": null,
@@ -786,7 +786,7 @@
         "programa": "X-13ARIMA-SEATS 1.1, compilación 57 (Oficina del Censo de EE.UU.)",
         "modelo": "(0 1 1)(0 1 1)",
         "transformacion": "Log(y)",
-        "aicc": 1314.33514492408,
+        "aicc": 1317.41889713718,
         "calendario": {
           "dias_semana": null,
           "feriados": null,
@@ -827,7 +827,7 @@
         "programa": "X-13ARIMA-SEATS 1.1, compilación 57 (Oficina del Censo de EE.UU.)",
         "modelo": "(0 1 0)(0 1 1)",
         "transformacion": "Log(y)",
-        "aicc": 1132.1762281551,
+        "aicc": 1135.25998064672,
         "calendario": {
           "dias_semana": null,
           "feriados": null,
@@ -867,7 +867,7 @@
         "programa": "X-13ARIMA-SEATS 1.1, compilación 57 (Oficina del Censo de EE.UU.)",
         "modelo": "(0 1 1)(0 1 1)",
         "transformacion": "Log(y)",
-        "aicc": 1056.35303666802,
+        "aicc": 1059.43678856425,
         "calendario": {
           "dias_semana": null,
           "feriados": null,
@@ -902,7 +902,7 @@
         "programa": "X-13ARIMA-SEATS 1.1, compilación 57 (Oficina del Censo de EE.UU.)",
         "modelo": "(0 1 1)(0 1 1)",
         "transformacion": "Log(y)",
-        "aicc": 1134.05659477758,
+        "aicc": 1137.14034694289,
         "calendario": {
           "dias_semana": null,
           "feriados": null,
@@ -937,7 +937,7 @@
         "programa": "X-13ARIMA-SEATS 1.1, compilación 57 (Oficina del Censo de EE.UU.)",
         "modelo": "(0 1 1)(0 1 1)",
         "transformacion": "Log(y)",
-        "aicc": 1105.91919639062,
+        "aicc": 1109.00294846171,
         "calendario": {
           "dias_semana": null,
           "feriados": null,
@@ -975,7 +975,7 @@
         "programa": "X-13ARIMA-SEATS 1.1, compilación 57 (Oficina del Censo de EE.UU.)",
         "modelo": "(1 0 0)(0 1 1)",
         "transformacion": "Log(y)",
-        "aicc": 1403.86215361407,
+        "aicc": 1406.97613860567,
         "calendario": {
           "dias_semana": null,
           "feriados": null,
@@ -1023,7 +1023,7 @@
         "programa": "X-13ARIMA-SEATS 1.1, compilación 57 (Oficina del Censo de EE.UU.)",
         "modelo": "(0 1 1)(0 1 1)",
         "transformacion": "Log(y)",
-        "aicc": 1072.80267691637,
+        "aicc": 1075.8864295133,
         "calendario": {
           "dias_semana": null,
           "feriados": null,
@@ -1061,7 +1061,7 @@
         "programa": "X-13ARIMA-SEATS 1.1, compilación 57 (Oficina del Censo de EE.UU.)",
         "modelo": "(0 1 1)(0 1 1)",
         "transformacion": "Log(y)",
-        "aicc": 1064.0952014068,
+        "aicc": 1067.17895349479,
         "calendario": {
           "dias_semana": null,
           "feriados": null,
@@ -1096,7 +1096,7 @@
         "programa": "X-13ARIMA-SEATS 1.1, compilación 57 (Oficina del Censo de EE.UU.)",
         "modelo": "(0 1 1)(0 1 1)",
         "transformacion": "Log(y)",
-        "aicc": 1071.95017776911,
+        "aicc": 1075.03393011903,
         "calendario": {
           "dias_semana": null,
           "feriados": null,
@@ -1133,7 +1133,7 @@
         "programa": "X-13ARIMA-SEATS 1.1, compilación 57 (Oficina del Censo de EE.UU.)",
         "modelo": "(0 1 1)(0 1 1)",
         "transformacion": "Log(y)",
-        "aicc": 1302.85943217333,
+        "aicc": 1305.94318439953,
         "calendario": {
           "dias_semana": null,
           "feriados": null,

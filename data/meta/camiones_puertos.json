@@ -5,7 +5,7 @@
   "pagina": "https://www.magyp.gob.ar/sitio/areas/ss_mercados_agropecuarios/logistica/_archivos/000023_Posici%C3%B3n%20de%20Camiones%20y%20Vagones/000020_Entrada%20diaria%20de%20camiones%20y%20vagones%20a%20puertos,%20f%C3%A1bricas%20y%20molinos%20(por%20zona%20portuaria%20y%20por%20producto).php",
   "frecuencia": "D",
   "unidad": "Camiones por día",
-  "sha256": "8a8d2436dc3d7779304f08d3b21bdbd83f59e5d1abc867f411c53ebb84a14e05",
+  "sha256": "6114ca8f1a216c57f390ecd591bdfa0408a0b873dc71304d3f49d6e0bef2d3f1",
   "columnas": {
     "total": {
       "nombre": "Camiones descargados por día, total",
@@ -70,8 +70,8 @@
   },
   "dias_sin_dato_en_lo_bajado": [],
   "totales_corregidos_en_lo_bajado": [],
-  "descargado": "2026-12-14T21:08:10Z",
-  "ultimo_periodo": "2026-12-14",
-  "observaciones": 1079,
+  "descargado": "2026-12-16T00:31:57Z",
+  "ultimo_periodo": "2026-12-15",
+  "observaciones": 1080,
   "original_guardado": null
 }

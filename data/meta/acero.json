@@ -1,11 +1,11 @@
 {
   "id": "acero",
   "nombre": "Producción siderúrgica: acero crudo, hierro primario y laminados (Cámara Argentina del Acero)",
-  "url": "https://www.acero.org.ar/wp-content/uploads/2026/11/Produccion-Siderurgica-Argentina-1960-2026-.pdf",
+  "url": "https://www.acero.org.ar/wp-content/uploads/2026/12/Produccion-Siderurgica-Argentina-1960-2026-.pdf",
   "pagina": "https://www.acero.org.ar/estadisticas-locales/",
   "frecuencia": "M",
   "unidad": "Miles de toneladas",
-  "sha256": "1e78db99c94cbf088c0e6d48c4fe29dd5a42cc9fb275c6a3c7007f130989461a",
+  "sha256": "ee80c2ed71a842637396847a09c0fe13ba661d88ca020bceb59786af94841cca",
   "columnas": {
     "arrabio": {
       "nombre": "Producción de hierro primario: arrabio",
@@ -53,8 +53,8 @@
       "unidad": "%"
     }
   },
-  "descargado": "2026-11-19T07:59:13Z",
-  "ultimo_periodo": "2026-10",
-  "observaciones": 130,
-  "original_guardado": "data/raw/acero/2026-11-19_1e78db99.pdf"
+  "descargado": "2026-12-16T00:31:57Z",
+  "ultimo_periodo": "2026-11",
+  "observaciones": 131,
+  "original_guardado": "data/raw/acero/2026-12-16_ee80c2ed.pdf"
 }

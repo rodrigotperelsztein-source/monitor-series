@@ -5,13 +5,13 @@
   "pagina": "https://www.argentina.gob.ar/trabajo/seguridadsocial/ripte",
   "frecuencia": "M",
   "unidad": "Pesos constantes",
-  "sha256": "36404b47bcff05316ef82d89211dfd65d7411c44cb82264224d68f0e7c4b71eb",
+  "sha256": "10a1cadc0ca59ea3f72c23b707e0940f2233a1f1474e388e8ff5fc3800a85983",
   "derivada_de": [
     "ripte",
     "ipc"
   ],
   "archivos_de_origen": [
-    "https://www.argentina.gob.ar/sites/default/files/ripte_septiembre_2026-mdch.pdf",
+    "https://www.argentina.gob.ar/sites/default/files/ripte_octubre_2026-mdch.pdf",
     "https://api.indec.gob.ar/v1/ipc_nacional"
   ],
   "columnas": {
@@ -36,10 +36,10 @@
       "unidad": "%"
     }
   },
-  "descargado": "2026-12-15T20:27:22Z",
-  "calculado": "2026-12-15T20:27:22Z",
-  "ultimo_periodo": "2026-09",
-  "observaciones": 118,
+  "descargado": "2026-12-16T00:31:57Z",
+  "calculado": "2026-12-16T00:31:57Z",
+  "ultimo_periodo": "2026-10",
+  "observaciones": 119,
   "deflactor": "IPC nacional, nivel general (ipc.nacional_nivel_general_indice), base dic-2016=100",
   "precios_del_ultimo_mes": "2026-11"
 }

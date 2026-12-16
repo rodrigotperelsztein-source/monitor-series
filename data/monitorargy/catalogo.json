@@ -29,7 +29,7 @@
 "unidad": "miles",
 "frecuencia": "M",
 "fuente": "Cámara Argentina del Acero",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -40,7 +40,7 @@
 "unidad": "miles",
 "frecuencia": "M",
 "fuente": "Cámara Argentina del Acero · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -51,7 +51,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Cámara Argentina del Acero · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -62,7 +62,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Cámara Argentina del Acero",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -73,7 +73,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-09",
+"ultimo_periodo": "2026-12-11",
 "frescura": "vigente"
 },
 {
@@ -117,7 +117,7 @@
 "unidad": "musd",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -326,7 +326,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA — Informe monetario diario",
-"ultimo_periodo": "2026-12-11",
+"ultimo_periodo": "2026-12-14",
 "frescura": "vigente"
 },
 {
@@ -348,7 +348,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA — Informe monetario diario",
-"ultimo_periodo": "2026-12-11",
+"ultimo_periodo": "2026-12-14",
 "frescura": "vigente"
 },
 {
@@ -359,7 +359,7 @@
 "unidad": "musd",
 "frecuencia": "D",
 "fuente": "BCRA — Informe monetario diario",
-"ultimo_periodo": "2026-12-11",
+"ultimo_periodo": "2026-12-14",
 "frescura": "vigente"
 },
 {
@@ -403,7 +403,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA — Informe monetario diario",
-"ultimo_periodo": "2026-12-11",
+"ultimo_periodo": "2026-12-14",
 "frescura": "vigente"
 },
 {
@@ -414,7 +414,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA — Informe monetario diario",
-"ultimo_periodo": "2026-12-11",
+"ultimo_periodo": "2026-12-14",
 "frescura": "vigente"
 },
 {
@@ -425,7 +425,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-11",
+"ultimo_periodo": "2026-12-14",
 "frescura": "vigente"
 },
 {
@@ -436,7 +436,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-09",
+"ultimo_periodo": "2026-12-11",
 "frescura": "vigente"
 },
 {
@@ -447,7 +447,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-09",
+"ultimo_periodo": "2026-12-11",
 "frescura": "vigente"
 },
 {
@@ -469,7 +469,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-09",
+"ultimo_periodo": "2026-12-11",
 "frescura": "vigente"
 },
 {
@@ -491,7 +491,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -502,7 +502,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -513,7 +513,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -524,7 +524,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -535,7 +535,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -546,7 +546,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -557,7 +557,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -568,7 +568,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -579,7 +579,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -590,7 +590,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -601,7 +601,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -612,7 +612,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -623,7 +623,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -755,7 +755,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos · BCRA",
-"ultimo_periodo": "2026-12-11",
+"ultimo_periodo": "2026-12-15",
 "frescura": "vigente"
 },
 {
@@ -777,7 +777,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos · BCRA",
-"ultimo_periodo": "2026-12-11",
+"ultimo_periodo": "2026-12-15",
 "frescura": "vigente"
 },
 {
@@ -788,7 +788,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-14",
+"ultimo_periodo": "2026-12-15",
 "frescura": "vigente"
 },
 {
@@ -799,7 +799,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos · BCRA",
-"ultimo_periodo": "2026-12-11",
+"ultimo_periodo": "2026-12-15",
 "frescura": "vigente"
 },
 {
@@ -909,7 +909,7 @@
 "unidad": "ars",
 "frecuencia": "M",
 "fuente": "INDEC — Canastas básicas",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -920,7 +920,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC — Canastas básicas",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -931,7 +931,7 @@
 "unidad": "ars",
 "frecuencia": "M",
 "fuente": "INDEC — Canastas básicas · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -942,7 +942,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC — Canastas básicas · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -953,7 +953,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC — Canastas básicas · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -986,7 +986,7 @@
 "unidad": "ars",
 "frecuencia": "M",
 "fuente": "INDEC — Canastas básicas",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -997,7 +997,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC — Canastas básicas",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -1008,7 +1008,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC — Canastas básicas",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -1019,7 +1019,7 @@
 "unidad": "ars",
 "frecuencia": "M",
 "fuente": "INDEC — Canastas básicas · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -1030,7 +1030,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC — Canastas básicas · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -1041,7 +1041,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC — Canastas básicas · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -1294,7 +1294,7 @@
 "unidad": "musd",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -1525,7 +1525,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -1536,7 +1536,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -1547,7 +1547,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -1569,7 +1569,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-09",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -1591,7 +1591,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -1602,7 +1602,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -1701,7 +1701,7 @@
 "unidad": "musd",
 "frecuencia": "M",
 "fuente": "Secretaría de Finanzas",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -1723,7 +1723,7 @@
 "unidad": "mars",
 "frecuencia": "M",
 "fuente": "Secretaría de Finanzas, BCRA e INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -1734,7 +1734,7 @@
 "unidad": "musd",
 "frecuencia": "M",
 "fuente": "Secretaría de Finanzas",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -1745,7 +1745,7 @@
 "unidad": "tasa",
 "frecuencia": "M",
 "fuente": "Secretaría de Finanzas, BCRA e INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -1756,7 +1756,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Secretaría de Finanzas, BCRA e INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -1767,7 +1767,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Secretaría de Finanzas, BCRA e INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -1778,7 +1778,7 @@
 "unidad": "musd",
 "frecuencia": "M",
 "fuente": "Secretaría de Finanzas y BCRA",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -1789,7 +1789,7 @@
 "unidad": "mars",
 "frecuencia": "M",
 "fuente": "Secretaría de Finanzas, BCRA e INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -1800,7 +1800,7 @@
 "unidad": "tasa",
 "frecuencia": "M",
 "fuente": "Secretaría de Finanzas, BCRA e INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -1822,7 +1822,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Secretaría de Finanzas, BCRA e INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -1833,7 +1833,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Secretaría de Finanzas, BCRA e INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -2339,7 +2339,7 @@
 "unidad": "miles",
 "frecuencia": "M",
 "fuente": "Secretaría de Trabajo — SIPA",
-"ultimo_periodo": "2026-08-01",
+"ultimo_periodo": "2026-09-01",
 "frescura": "vigente"
 },
 {
@@ -2350,7 +2350,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Secretaría de Trabajo — SIPA",
-"ultimo_periodo": "2026-08-01",
+"ultimo_periodo": "2026-09-01",
 "frescura": "vigente"
 },
 {
@@ -2361,7 +2361,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Secretaría de Trabajo — SIPA",
-"ultimo_periodo": "2026-08-01",
+"ultimo_periodo": "2026-09-01",
 "frescura": "vigente"
 },
 {
@@ -2383,7 +2383,7 @@
 "unidad": "miles",
 "frecuencia": "Q",
 "fuente": "Secretaría de Trabajo — SIPA",
-"ultimo_periodo": "2026-04-01",
+"ultimo_periodo": "2026-07-01",
 "frescura": "vigente"
 },
 {
@@ -2405,7 +2405,7 @@
 "unidad": "miles",
 "frecuencia": "M",
 "fuente": "Secretaría de Trabajo — SIPA",
-"ultimo_periodo": "2026-08-01",
+"ultimo_periodo": "2026-09-01",
 "frescura": "vigente"
 },
 {
@@ -2416,7 +2416,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Secretaría de Trabajo — SIPA",
-"ultimo_periodo": "2026-08-01",
+"ultimo_periodo": "2026-09-01",
 "frescura": "vigente"
 },
 {
@@ -2427,7 +2427,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Secretaría de Trabajo — SIPA",
-"ultimo_periodo": "2026-08-01",
+"ultimo_periodo": "2026-09-01",
 "frescura": "vigente"
 },
 {
@@ -2449,7 +2449,7 @@
 "unidad": "miles",
 "frecuencia": "Q",
 "fuente": "Secretaría de Trabajo — SIPA",
-"ultimo_periodo": "2026-04-01",
+"ultimo_periodo": "2026-07-01",
 "frescura": "vigente"
 },
 {
@@ -2460,7 +2460,7 @@
 "unidad": "miles",
 "frecuencia": "M",
 "fuente": "Secretaría de Trabajo — SIPA",
-"ultimo_periodo": "2026-08-01",
+"ultimo_periodo": "2026-09-01",
 "frescura": "vigente"
 },
 {
@@ -2471,7 +2471,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Secretaría de Trabajo — SIPA",
-"ultimo_periodo": "2026-08-01",
+"ultimo_periodo": "2026-09-01",
 "frescura": "vigente"
 },
 {
@@ -2482,7 +2482,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Secretaría de Trabajo — SIPA",
-"ultimo_periodo": "2026-08-01",
+"ultimo_periodo": "2026-09-01",
 "frescura": "vigente"
 },
 {
@@ -2504,7 +2504,7 @@
 "unidad": "miles",
 "frecuencia": "Q",
 "fuente": "Secretaría de Trabajo — SIPA",
-"ultimo_periodo": "2026-04-01",
+"ultimo_periodo": "2026-07-01",
 "frescura": "vigente"
 },
 {
@@ -2559,7 +2559,7 @@
 "unidad": "miles",
 "frecuencia": "M",
 "fuente": "Secretaría de Trabajo — SIPA",
-"ultimo_periodo": "2026-08-01",
+"ultimo_periodo": "2026-09-01",
 "frescura": "vigente"
 },
 {
@@ -2570,7 +2570,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Secretaría de Trabajo — SIPA",
-"ultimo_periodo": "2026-08-01",
+"ultimo_periodo": "2026-09-01",
 "frescura": "vigente"
 },
 {
@@ -2581,7 +2581,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Secretaría de Trabajo — SIPA",
-"ultimo_periodo": "2026-08-01",
+"ultimo_periodo": "2026-09-01",
 "frescura": "vigente"
 },
 {
@@ -2603,7 +2603,7 @@
 "unidad": "miles",
 "frecuencia": "M",
 "fuente": "Secretaría de Trabajo — SIPA",
-"ultimo_periodo": "2026-08-01",
+"ultimo_periodo": "2026-09-01",
 "frescura": "vigente"
 },
 {
@@ -2614,7 +2614,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Secretaría de Trabajo — SIPA",
-"ultimo_periodo": "2026-08-01",
+"ultimo_periodo": "2026-09-01",
 "frescura": "vigente"
 },
 {
@@ -2625,7 +2625,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Secretaría de Trabajo — SIPA",
-"ultimo_periodo": "2026-08-01",
+"ultimo_periodo": "2026-09-01",
 "frescura": "vigente"
 },
 {
@@ -2647,7 +2647,7 @@
 "unidad": "miles",
 "frecuencia": "Q",
 "fuente": "Secretaría de Trabajo — SIPA",
-"ultimo_periodo": "2026-04-01",
+"ultimo_periodo": "2026-07-01",
 "frescura": "vigente"
 },
 {
@@ -2658,7 +2658,7 @@
 "unidad": "miles",
 "frecuencia": "Q",
 "fuente": "Secretaría de Trabajo — SIPA",
-"ultimo_periodo": "2026-04-01",
+"ultimo_periodo": "2026-07-01",
 "frescura": "vigente"
 },
 {
@@ -2702,7 +2702,7 @@
 "unidad": "miles",
 "frecuencia": "M",
 "fuente": "Secretaría de Trabajo — SIPA",
-"ultimo_periodo": "2026-08-01",
+"ultimo_periodo": "2026-09-01",
 "frescura": "vigente"
 },
 {
@@ -2713,7 +2713,7 @@
 "unidad": "miles",
 "frecuencia": "M",
 "fuente": "Secretaría de Trabajo — SIPA",
-"ultimo_periodo": "2026-08-01",
+"ultimo_periodo": "2026-09-01",
 "frescura": "vigente"
 },
 {
@@ -2724,7 +2724,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Secretaría de Trabajo — SIPA",
-"ultimo_periodo": "2026-08-01",
+"ultimo_periodo": "2026-09-01",
 "frescura": "vigente"
 },
 {
@@ -2735,7 +2735,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Secretaría de Trabajo — SIPA",
-"ultimo_periodo": "2026-08-01",
+"ultimo_periodo": "2026-09-01",
 "frescura": "vigente"
 },
 {
@@ -2757,7 +2757,7 @@
 "unidad": "miles",
 "frecuencia": "Q",
 "fuente": "Secretaría de Trabajo — SIPA",
-"ultimo_periodo": "2026-04-01",
+"ultimo_periodo": "2026-07-01",
 "frescura": "vigente"
 },
 {
@@ -2768,7 +2768,7 @@
 "unidad": "miles",
 "frecuencia": "M",
 "fuente": "Secretaría de Trabajo — SIPA",
-"ultimo_periodo": "2026-08-01",
+"ultimo_periodo": "2026-09-01",
 "frescura": "vigente"
 },
 {
@@ -2779,7 +2779,7 @@
 "unidad": "miles",
 "frecuencia": "M",
 "fuente": "Secretaría de Trabajo — SIPA",
-"ultimo_periodo": "2026-08-01",
+"ultimo_periodo": "2026-09-01",
 "frescura": "vigente"
 },
 {
@@ -2790,7 +2790,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Secretaría de Trabajo — SIPA",
-"ultimo_periodo": "2026-08-01",
+"ultimo_periodo": "2026-09-01",
 "frescura": "vigente"
 },
 {
@@ -2801,7 +2801,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Secretaría de Trabajo — SIPA",
-"ultimo_periodo": "2026-08-01",
+"ultimo_periodo": "2026-09-01",
 "frescura": "vigente"
 },
 {
@@ -2812,7 +2812,7 @@
 "unidad": "miles",
 "frecuencia": "Q",
 "fuente": "Secretaría de Trabajo — SIPA",
-"ultimo_periodo": "2026-04-01",
+"ultimo_periodo": "2026-07-01",
 "frescura": "vigente"
 },
 {
@@ -4231,7 +4231,7 @@
 "unidad": "indice",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4242,7 +4242,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4253,7 +4253,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4264,7 +4264,7 @@
 "unidad": "indice",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4275,7 +4275,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4286,7 +4286,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4297,7 +4297,7 @@
 "unidad": "indice",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4308,7 +4308,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4319,7 +4319,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4330,7 +4330,7 @@
 "unidad": "indice",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4341,7 +4341,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4352,7 +4352,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4363,7 +4363,7 @@
 "unidad": "indice",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4374,7 +4374,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4385,7 +4385,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4396,7 +4396,7 @@
 "unidad": "indice",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4407,7 +4407,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4418,7 +4418,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4429,7 +4429,7 @@
 "unidad": "indice",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4440,7 +4440,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4451,7 +4451,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4462,7 +4462,7 @@
 "unidad": "indice",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4473,7 +4473,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4484,7 +4484,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4495,7 +4495,7 @@
 "unidad": "indice",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4506,7 +4506,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4517,7 +4517,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4528,7 +4528,7 @@
 "unidad": "indice",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4539,7 +4539,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4550,7 +4550,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4561,7 +4561,7 @@
 "unidad": "indice",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4572,7 +4572,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4583,7 +4583,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4594,7 +4594,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4605,7 +4605,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4616,7 +4616,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4627,7 +4627,7 @@
 "unidad": "indice",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4638,7 +4638,7 @@
 "unidad": "indice",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4649,7 +4649,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4660,7 +4660,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4671,7 +4671,7 @@
 "unidad": "indice",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4682,7 +4682,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4693,7 +4693,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4704,7 +4704,7 @@
 "unidad": "indice",
 "frecuencia": "M",
 "fuente": "INDEC — archivo publicado",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4715,7 +4715,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC — archivo publicado",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4726,7 +4726,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4737,7 +4737,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4748,7 +4748,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4759,7 +4759,7 @@
 "unidad": "indice",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4770,7 +4770,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4781,7 +4781,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4792,7 +4792,7 @@
 "unidad": "indice",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4803,7 +4803,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4814,7 +4814,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4825,7 +4825,7 @@
 "unidad": "indice",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4836,7 +4836,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4847,7 +4847,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4858,7 +4858,7 @@
 "unidad": "indice",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4869,7 +4869,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4880,7 +4880,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4891,7 +4891,7 @@
 "unidad": "indice",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4902,7 +4902,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4913,7 +4913,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4924,7 +4924,7 @@
 "unidad": "indice",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4935,7 +4935,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4946,7 +4946,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4957,7 +4957,7 @@
 "unidad": "indice",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4968,7 +4968,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4979,7 +4979,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -4990,7 +4990,7 @@
 "unidad": "indice",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -5001,7 +5001,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -5012,7 +5012,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -5023,7 +5023,7 @@
 "unidad": "indice",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -5034,7 +5034,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -5045,7 +5045,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -5056,7 +5056,7 @@
 "unidad": "indice",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -5067,7 +5067,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -5078,7 +5078,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INDEC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -6354,7 +6354,7 @@
 "unidad": "indice",
 "frecuencia": "D",
 "fuente": "BCRA — Índice de tipo de cambio real multilateral",
-"ultimo_periodo": "2026-12-11",
+"ultimo_periodo": "2026-12-15",
 "frescura": "vigente"
 },
 {
@@ -6365,7 +6365,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "BCRA — Índice de tipo de cambio real multilateral",
-"ultimo_periodo": "2026-12-11",
+"ultimo_periodo": "2026-12-15",
 "frescura": "vigente"
 },
 {
@@ -6376,7 +6376,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "BCRA — Índice de tipo de cambio real multilateral",
-"ultimo_periodo": "2026-12-11",
+"ultimo_periodo": "2026-12-15",
 "frescura": "vigente"
 },
 {
@@ -6387,7 +6387,7 @@
 "unidad": "indice",
 "frecuencia": "D",
 "fuente": "BCRA — Índice de tipo de cambio real multilateral",
-"ultimo_periodo": "2026-12-11",
+"ultimo_periodo": "2026-12-15",
 "frescura": "vigente"
 },
 {
@@ -6398,7 +6398,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "BCRA — Índice de tipo de cambio real multilateral",
-"ultimo_periodo": "2026-12-11",
+"ultimo_periodo": "2026-12-15",
 "frescura": "vigente"
 },
 {
@@ -6497,7 +6497,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -6541,7 +6541,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-09",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -6585,7 +6585,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -6607,7 +6607,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -7267,7 +7267,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-11",
+"ultimo_periodo": "2026-12-14",
 "frescura": "vigente"
 },
 {
@@ -7278,7 +7278,7 @@
 "unidad": "musd",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-09",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -7289,7 +7289,7 @@
 "unidad": "musd",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-09",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -7817,7 +7817,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -7916,7 +7916,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-09",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -7949,7 +7949,7 @@
 "unidad": "mars",
 "frecuencia": "M",
 "fuente": "BCRA · deflactado por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -7960,7 +7960,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "BCRA · deflactado por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -7971,7 +7971,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-09",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -7993,7 +7993,7 @@
 "unidad": "mars",
 "frecuencia": "M",
 "fuente": "BCRA · deflactado por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -8004,7 +8004,7 @@
 "unidad": "mars",
 "frecuencia": "M",
 "fuente": "BCRA · deflactado por IPC · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -8015,7 +8015,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "BCRA · deflactado por IPC · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -8026,7 +8026,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "BCRA · deflactado por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -8048,7 +8048,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-09",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -8081,7 +8081,7 @@
 "unidad": "mars",
 "frecuencia": "M",
 "fuente": "BCRA · deflactado por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -8092,7 +8092,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "BCRA · deflactado por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -8103,7 +8103,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-09",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -8136,7 +8136,7 @@
 "unidad": "mars",
 "frecuencia": "M",
 "fuente": "BCRA · deflactado por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -8147,7 +8147,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "BCRA · deflactado por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -8158,7 +8158,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "BCRA · deflactado por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -8169,7 +8169,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-09",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -8202,7 +8202,7 @@
 "unidad": "mars",
 "frecuencia": "M",
 "fuente": "BCRA · deflactado por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -8213,7 +8213,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "BCRA · deflactado por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -8224,7 +8224,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-09",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -8257,7 +8257,7 @@
 "unidad": "mars",
 "frecuencia": "M",
 "fuente": "BCRA · deflactado por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -8268,7 +8268,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "BCRA · deflactado por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -8279,7 +8279,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-09",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -8301,7 +8301,7 @@
 "unidad": "mars",
 "frecuencia": "M",
 "fuente": "BCRA · deflactado por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -8312,7 +8312,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "BCRA · deflactado por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -8334,7 +8334,7 @@
 "unidad": "musd",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-09",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -8378,7 +8378,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-09",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -8411,7 +8411,7 @@
 "unidad": "mars",
 "frecuencia": "M",
 "fuente": "BCRA · deflactado por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -8422,7 +8422,7 @@
 "unidad": "mars",
 "frecuencia": "M",
 "fuente": "BCRA · deflactado por IPC · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -8433,7 +8433,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "BCRA · deflactado por IPC · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -8444,7 +8444,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "BCRA · deflactado por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -8532,7 +8532,7 @@
 "unidad": "millones_litros",
 "frecuencia": "M",
 "fuente": "Secretaría de Agricultura — Dirección Nacional de Lechería",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -8543,7 +8543,7 @@
 "unidad": "millones_litros",
 "frecuencia": "M",
 "fuente": "Secretaría de Agricultura — Dirección Nacional de Lechería · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -8554,7 +8554,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Secretaría de Agricultura — Dirección Nacional de Lechería · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -8565,7 +8565,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Secretaría de Agricultura — Dirección Nacional de Lechería",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9445,7 +9445,7 @@
 "unidad": "mmars",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9456,7 +9456,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9467,7 +9467,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9489,7 +9489,7 @@
 "unidad": "mmars",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9500,7 +9500,7 @@
 "unidad": "mmars",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9511,7 +9511,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9522,7 +9522,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9533,7 +9533,7 @@
 "unidad": "mmars",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9544,7 +9544,7 @@
 "unidad": "mmars",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9555,7 +9555,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9566,7 +9566,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9588,7 +9588,7 @@
 "unidad": "mmars",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9599,7 +9599,7 @@
 "unidad": "mmars",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9610,7 +9610,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9621,7 +9621,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9643,7 +9643,7 @@
 "unidad": "mmars",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9654,7 +9654,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9665,7 +9665,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9687,7 +9687,7 @@
 "unidad": "mmars",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9698,7 +9698,7 @@
 "unidad": "mmars",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9709,7 +9709,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9720,7 +9720,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9742,7 +9742,7 @@
 "unidad": "mmars",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9753,7 +9753,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9764,7 +9764,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9786,7 +9786,7 @@
 "unidad": "mmars",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9797,7 +9797,7 @@
 "unidad": "mmars",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9808,7 +9808,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9819,7 +9819,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9852,7 +9852,7 @@
 "unidad": "mmars",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9863,7 +9863,7 @@
 "unidad": "mmars",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9874,7 +9874,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9885,7 +9885,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9907,7 +9907,7 @@
 "unidad": "mmars",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9918,7 +9918,7 @@
 "unidad": "mmars",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9929,7 +9929,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9940,7 +9940,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9951,7 +9951,7 @@
 "unidad": "mmars",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9962,7 +9962,7 @@
 "unidad": "mmars",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9973,7 +9973,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9984,7 +9984,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -9995,7 +9995,7 @@
 "unidad": "mmars",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -10017,7 +10017,7 @@
 "unidad": "mmars",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -10028,7 +10028,7 @@
 "unidad": "mmars",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -10039,7 +10039,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -10050,7 +10050,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -10072,7 +10072,7 @@
 "unidad": "mars",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -10083,7 +10083,7 @@
 "unidad": "mars",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -10094,7 +10094,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -10105,7 +10105,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Ministerio de Economía / ARCA · deflactada por IPC",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -10193,7 +10193,7 @@
 "unidad": "musd",
 "frecuencia": "D",
 "fuente": "BCRA — Principales Variables",
-"ultimo_periodo": "2026-12-09",
+"ultimo_periodo": "2026-12-11",
 "frescura": "vigente"
 },
 {
@@ -10204,7 +10204,7 @@
 "unidad": "musd",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -10215,7 +10215,7 @@
 "unidad": "musd",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -10226,7 +10226,7 @@
 "unidad": "musd",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -10237,7 +10237,7 @@
 "unidad": "musd",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -10248,7 +10248,7 @@
 "unidad": "musd",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -10259,7 +10259,7 @@
 "unidad": "musd",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-04",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -10380,7 +10380,7 @@
 "unidad": "pb",
 "frecuencia": "D",
 "fuente": "JP Morgan (EMBI) vía ArgentinaDatos",
-"ultimo_periodo": "2026-12-11",
+"ultimo_periodo": "2026-12-14",
 "frescura": "vigente"
 },
 {
@@ -10391,7 +10391,7 @@
 "unidad": "ars",
 "frecuencia": "M",
 "fuente": "Secretaría de Seguridad Social (RIPTE)",
-"ultimo_periodo": "2026-09-01",
+"ultimo_periodo": "2026-10-01",
 "frescura": "vigente"
 },
 {
@@ -10402,7 +10402,7 @@
 "unidad": "ars",
 "frecuencia": "M",
 "fuente": "Secretaría de Seguridad Social (RIPTE) · deflactado por IPC",
-"ultimo_periodo": "2026-09-01",
+"ultimo_periodo": "2026-10-01",
 "frescura": "vigente"
 },
 {
@@ -10413,7 +10413,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Secretaría de Seguridad Social (RIPTE) · deflactado por IPC",
-"ultimo_periodo": "2026-09-01",
+"ultimo_periodo": "2026-10-01",
 "frescura": "vigente"
 },
 {
@@ -10424,7 +10424,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Secretaría de Seguridad Social (RIPTE) · deflactado por IPC",
-"ultimo_periodo": "2026-09-01",
+"ultimo_periodo": "2026-10-01",
 "frescura": "vigente"
 },
 {
@@ -10765,7 +10765,7 @@
 "unidad": "tasa",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-10",
+"ultimo_periodo": "2026-12-14",
 "frescura": "vigente"
 },
 {
@@ -10776,7 +10776,7 @@
 "unidad": "tasa",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-10",
+"ultimo_periodo": "2026-12-14",
 "frescura": "vigente"
 },
 {
@@ -10787,7 +10787,7 @@
 "unidad": "tasa",
 "frecuencia": "D",
 "fuente": "BCRA, INDEC y REM · cálculo propio",
-"ultimo_periodo": "2026-12-10",
+"ultimo_periodo": "2026-12-14",
 "frescura": "vigente"
 },
 {
@@ -10798,7 +10798,7 @@
 "unidad": "tasa",
 "frecuencia": "D",
 "fuente": "BCRA, INDEC y REM · cálculo propio",
-"ultimo_periodo": "2026-12-10",
+"ultimo_periodo": "2026-12-14",
 "frescura": "vigente"
 },
 {
@@ -10864,7 +10864,7 @@
 "unidad": "tasa",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-10",
+"ultimo_periodo": "2026-12-14",
 "frescura": "vigente"
 },
 {
@@ -10875,7 +10875,7 @@
 "unidad": "tasa",
 "frecuencia": "D",
 "fuente": "BCRA, INDEC y REM · cálculo propio",
-"ultimo_periodo": "2026-12-10",
+"ultimo_periodo": "2026-12-14",
 "frescura": "vigente"
 },
 {
@@ -10886,7 +10886,7 @@
 "unidad": "tasa",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-10",
+"ultimo_periodo": "2026-12-14",
 "frescura": "vigente"
 },
 {
@@ -10897,7 +10897,7 @@
 "unidad": "tasa",
 "frecuencia": "D",
 "fuente": "BCRA, INDEC y REM · cálculo propio",
-"ultimo_periodo": "2026-12-10",
+"ultimo_periodo": "2026-12-14",
 "frescura": "vigente"
 },
 {
@@ -10908,7 +10908,7 @@
 "unidad": "tasa",
 "frecuencia": "D",
 "fuente": "BCRA, INDEC y REM · cálculo propio",
-"ultimo_periodo": "2026-12-10",
+"ultimo_periodo": "2026-12-14",
 "frescura": "vigente"
 },
 {
@@ -10941,7 +10941,7 @@
 "unidad": "tasa",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-11",
+"ultimo_periodo": "2026-12-14",
 "frescura": "vigente"
 },
 {
@@ -10952,7 +10952,7 @@
 "unidad": "tasa",
 "frecuencia": "D",
 "fuente": "BCRA, INDEC y REM · cálculo propio",
-"ultimo_periodo": "2026-12-11",
+"ultimo_periodo": "2026-12-14",
 "frescura": "vigente"
 },
 {
@@ -10963,7 +10963,7 @@
 "unidad": "tasa",
 "frecuencia": "D",
 "fuente": "BCRA, INDEC y REM · cálculo propio",
-"ultimo_periodo": "2026-12-11",
+"ultimo_periodo": "2026-12-14",
 "frescura": "vigente"
 },
 {
@@ -10985,7 +10985,7 @@
 "unidad": "ars",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-14",
+"ultimo_periodo": "2026-12-15",
 "frescura": "vigente"
 },
 {
@@ -10996,7 +10996,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-14",
+"ultimo_periodo": "2026-12-15",
 "frescura": "vigente"
 },
 {
@@ -11007,7 +11007,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-14",
+"ultimo_periodo": "2026-12-15",
 "frescura": "vigente"
 },
 {
@@ -11018,7 +11018,7 @@
 "unidad": "ars",
 "frecuencia": "D",
 "fuente": "BNA vía ArgentinaDatos",
-"ultimo_periodo": "2026-12-14",
+"ultimo_periodo": "2026-12-15",
 "frescura": "vigente"
 },
 {
@@ -11029,7 +11029,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "BNA vía ArgentinaDatos",
-"ultimo_periodo": "2026-12-14",
+"ultimo_periodo": "2026-12-15",
 "frescura": "vigente"
 },
 {
@@ -11040,7 +11040,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "BNA vía ArgentinaDatos",
-"ultimo_periodo": "2026-12-14",
+"ultimo_periodo": "2026-12-15",
 "frescura": "vigente"
 },
 {
@@ -11051,7 +11051,7 @@
 "unidad": "ars",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-14",
+"ultimo_periodo": "2026-12-15",
 "frescura": "vigente"
 },
 {
@@ -11062,7 +11062,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-14",
+"ultimo_periodo": "2026-12-15",
 "frescura": "vigente"
 },
 {
@@ -11073,7 +11073,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-14",
+"ultimo_periodo": "2026-12-15",
 "frescura": "vigente"
 },
 {
@@ -11084,7 +11084,7 @@
 "unidad": "ars",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-14",
+"ultimo_periodo": "2026-12-15",
 "frescura": "vigente"
 },
 {
@@ -11117,7 +11117,7 @@
 "unidad": "ars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-11",
+"ultimo_periodo": "2026-12-15",
 "frescura": "vigente"
 },
 {
@@ -11139,7 +11139,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-11",
+"ultimo_periodo": "2026-12-15",
 "frescura": "vigente"
 },
 {
@@ -11161,7 +11161,7 @@
 "unidad": "ars",
 "frecuencia": "D",
 "fuente": "BCRA — Informe monetario diario",
-"ultimo_periodo": "2026-12-09",
+"ultimo_periodo": "2026-12-10",
 "frescura": "vigente"
 },
 {
@@ -11172,7 +11172,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-11",
+"ultimo_periodo": "2026-12-15",
 "frescura": "vigente"
 },
 {
@@ -11205,7 +11205,7 @@
 "unidad": "ars",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-14",
+"ultimo_periodo": "2026-12-15",
 "frescura": "vigente"
 },
 {
@@ -11216,7 +11216,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-14",
+"ultimo_periodo": "2026-12-15",
 "frescura": "vigente"
 },
 {
@@ -11227,7 +11227,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-14",
+"ultimo_periodo": "2026-12-15",
 "frescura": "vigente"
 },
 {
@@ -11238,7 +11238,7 @@
 "unidad": "ars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-11",
+"ultimo_periodo": "2026-12-15",
 "frescura": "vigente"
 },
 {
@@ -11249,7 +11249,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-11",
+"ultimo_periodo": "2026-12-15",
 "frescura": "vigente"
 },
 {
@@ -11260,7 +11260,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-11",
+"ultimo_periodo": "2026-12-15",
 "frescura": "vigente"
 },
 {
@@ -11304,7 +11304,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-10",
+"ultimo_periodo": "2026-12-11",
 "frescura": "vigente"
 },
 {

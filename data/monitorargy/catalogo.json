@@ -1481,7 +1481,7 @@
 "unidad": "gwh",
 "frecuencia": "M",
 "fuente": "CAMMESA",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -1492,7 +1492,7 @@
 "unidad": "gwh",
 "frecuencia": "M",
 "fuente": "CAMMESA · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -1503,7 +1503,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "CAMMESA · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -1514,7 +1514,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "CAMMESA",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {

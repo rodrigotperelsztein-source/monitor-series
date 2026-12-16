@@ -45,7 +45,6 @@
   archivo distinto pero mismos datos
 [patentamientos]
   archivo distinto pero mismos datos
-  (tardó 94 s)
 [ipc]
   sin cambios en el archivo
 [ipc_aperturas]
@@ -92,8 +91,8 @@
 [itcrm_mensual]
   sin cambios en el archivo
 [bcra]
-  actualizada: último período 2026-12 → 2026-12-16; valores revisados: 0
-  (tardó 61 s)
+  archivo distinto pero mismos datos
+  (tardó 45 s)
 [imig]
   sin cambios en el archivo
 [recaudacion]
@@ -124,16 +123,15 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [gas_internacional]
   sin cambios en el archivo
 [acciones_energia]
-  actualizada: último período 2026-12 → 2026-12-15; valores revisados: 0
+  archivo distinto pero mismos datos
 [cammesa_balance]
-  sin cambios en el archivo
+  ERROR: No encontré una única fila 'renovable' en la hoja BALANCE (encontré 2).
 [cammesa_diaria]
   sin cambios en el archivo
 [cammesa_gu_actividad]
   sin cambios en el archivo
-  (tardó 56 s)
 [sube]
-  actualizada: último período 2026-12 → 2026-12-14; valores revisados: 0
+  sin cambios en el archivo
 [turismo]
   archivo distinto pero mismos datos
 [accesos_internet]
@@ -147,9 +145,9 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [faena]
   sin cambios en el archivo
 [clima_amba]
-  actualizada: último período 2026-12 → 2026-12-09; valores revisados: 5
+  archivo distinto pero mismos datos
 [clima_amba_pronostico]
-  actualizada: último período 2026-12 → 2026-12-31; valores revisados: 357
+  actualizada: último período 2026-12 → 2026-12-31; valores revisados: 162
 [emae_letras_desest]
   sin cambios en las series de base
 [ipi_minero_desest]
@@ -169,7 +167,7 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [remuneraciones_provincias_real_desest]
   sin cambios en las series de base
 [bcra_mensual]
-  recalculada: último período 2026-11 → 2026-11
+  sin cambios en las series de base
 [bcra_real]
   sin cambios en las series de base
 [recaudacion_real]
@@ -181,17 +179,17 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [refinados_mensual]
   sin cambios en las series de base
 [acciones_energia_mensual]
-  recalculada: último período 2026-11 → 2026-11
+  sin cambios en las series de base
 [cammesa_gu_actividad_mensual]
   sin cambios en las series de base
 [sube_mensual]
-  recalculada: último período 2026-11 → 2026-11
+  sin cambios en las series de base
 [sube_desest]
   sin cambios en las series de base
 [camiones_puertos_mensual]
   sin cambios en las series de base
 [clima_amba_mensual]
-  recalculada: último período 2026-11 → 2026-11
+  sin cambios en las series de base
 AVISO: INDEC tenía previsto publicar canasta_crianza el 15/12 y el dato todavía no entró.
 [control de atrasos]
   aviso: remuneraciones_provincias no tiene datos nuevos hace 51 días (lo habitual es que no pasen más de 50). Conviene revisar la fuente.

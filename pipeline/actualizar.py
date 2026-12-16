@@ -36,7 +36,7 @@ from pipeline.fuentes import (accesos_internet, acciones_energia, acciones_energ
     cammesa_gu_actividad, cammesa_gu_actividad_mensual, canasta_crianza, canastas, capacidad_instalada, cemento,
     clima_amba, clima_amba_mensual, clima_amba_pronostico, comercio_exterior, comex_gas, comex_indices, construya,
     cuentas_nacionales, deuda, electrodomesticos, emae, emae_letras, emae_letras_desest, empleo_ramas, empleo_sipa,
-    estimaciones_agricolas, etn, faena, gas_entregado, gas_internacional, gini, henry_hub, icc, imig, ipc, ipc_aperturas, ipi, ipi_minero,
+    estimaciones_agricolas, estimaciones_provinciales, etn, faena, gas_entregado, gas_internacional, gini, henry_hub, icc, imig, ipc, ipc_aperturas, ipi, ipi_minero,
     ipi_minero_desest, ipi_pesquero, isac, ise, issp,
     itcrm, itcrm_mensual, leche, mayoristas, mercado_trabajo, patentamientos, patentamientos_desest, petroleo,
     petroleo_mensual, pobreza, precios_mayoristas, produccion_gas, provincias, recaudacion, recaudacion_real, refinados,
@@ -70,7 +70,8 @@ REGISTRO = [
         henry_hub, gas_internacional, acciones_energia, acciones_energia_mensual]),
     ("Electricidad", [cammesa_balance, cammesa_diaria, cammesa_gu_actividad, cammesa_gu_actividad_mensual]),
     ("Transporte y turismo", [sube, sube_mensual, sube_desest, turismo, accesos_internet]),
-    ("Agro y puertos", [estimaciones_agricolas, camiones_puertos, camiones_puertos_mensual, leche, faena]),
+    ("Agro y puertos", [estimaciones_agricolas, estimaciones_provinciales, camiones_puertos,
+        camiones_puertos_mensual, leche, faena]),
     ("Clima", [clima_amba, clima_amba_mensual, clima_amba_pronostico]),
 ]
 FUENTES = {f.ID: f for _, fuentes in REGISTRO for f in fuentes}

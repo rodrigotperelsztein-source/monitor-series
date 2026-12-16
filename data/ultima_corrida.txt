@@ -1,2 +1,8 @@
-[estimaciones_provinciales]
-  actualizada: último período — → 2024-07; valores revisados: 0
+[petroleo]
+  actualizada: último período 2026-12 → 2026-12-15; valores revisados: 0
+[refinados]
+  actualizada: último período 2026-12 → 2026-12-15; valores revisados: 0
+[petroleo_mensual]
+  recalculada: último período 2026-11 → 2026-11
+[refinados_mensual]
+  recalculada: último período 2026-11 → 2026-11

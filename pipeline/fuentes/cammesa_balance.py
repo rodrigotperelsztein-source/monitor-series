@@ -11,6 +11,7 @@ como "demanda eléctrica").
 """
 
 import io
+import re
 import unicodedata
 
 import pandas as pd
@@ -29,7 +30,10 @@ UNIDAD = "GWh"
 PRIMER_PERIODO = "2023-01-01"
 CALENDARIO = ""
 
-FILAS = {  # id: (rótulo en la columna TIPO, nombre)
+# id: (comienzo del rótulo en la columna TIPO, sin tildes y en minúsculas, nombre). En diciembre de 2026 CAMMESA pasó a
+# rotular la hidráulica "Renovable - Hidráulica" y la renovable "Renovable - Ley 27 191" (antes "Hidráulica" y
+# "Renovable (Ley 27 191)"), así que esas dos filas se buscan por una expresión que sirve para los dos formatos.
+FILAS = {
     "demanda_distribuidores": ("distribuidor", "Demanda de distribuidoras"),
     "demanda_grandes_usuarios": ("gran usuario", "Demanda de grandes usuarios"),
     "demanda_exportacion": ("exportacion", "Exportación"),
@@ -39,8 +43,8 @@ FILAS = {  # id: (rótulo en la columna TIPO, nombre)
     "demanda_total": ("total demanda", "Demanda total (incluye exportación, bombeo y pérdidas)"),
     "generacion_termica": ("termica", "Generación térmica"),
     "generacion_nuclear": ("nuclear", "Generación nuclear"),
-    "generacion_renovable": ("renovable", "Generación renovable (Ley 27.191)"),
-    "generacion_hidraulica": ("hidraulica", "Generación hidráulica"),
+    "generacion_renovable": (r"renovable\W*ley", "Generación renovable (Ley 27.191)"),
+    "generacion_hidraulica": (r"(renovable\W*)?hidraulica", "Generación hidráulica"),
     "importacion": ("importacion", "Importación"),
     "generacion_total": ("total generacion", "Oferta total (generación + importación)"),
 }
@@ -64,7 +68,7 @@ def leer(contenido: bytes, columnas=COLUMNAS) -> pd.DataFrame:
     tipos = hoja.iloc[:, 1].map(_norm)
     out = pd.DataFrame({"fecha": fechas[validas].values})
     for cid, (rotulo, _) in FILAS.items():
-        filas = [i for i, t in tipos.items() if t.startswith(rotulo) and i > fila_fechas]
+        filas = [i for i, t in tipos.items() if re.match(rotulo, t) and i > fila_fechas]
         if len(filas) != 1:
             raise ValueError(f"No encontré una única fila '{rotulo}' en la hoja BALANCE (encontré {len(filas)}).")
         out[cid] = pd.to_numeric(hoja.iloc[filas[0], 2:][validas], errors="coerce").values

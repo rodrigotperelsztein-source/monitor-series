@@ -14,8 +14,8 @@ import pandas as pd
 
 from pipeline import actualizar as a
 from pipeline import indec_api
-from pipeline.fuentes import (_api_indec, _fechas, acero, camiones_puertos, comercio_exterior, comex_gas, deuda,
-    gas_internacional, produccion_gas, rem, ventas_combustibles)
+from pipeline.fuentes import (_api_indec, _fechas, acero, cammesa_balance, camiones_puertos, comercio_exterior,
+    comex_gas, deuda, gas_internacional, produccion_gas, rem, ventas_combustibles)
 from pipeline.fuentes import _trimestral
 
 
@@ -222,6 +222,30 @@ def _zip(archivos: dict[str, str]) -> bytes:
         for nombre, texto in archivos.items():
             z.writestr(nombre, texto.encode("latin1"))
     return buf.getvalue()
+
+
+class CammesaBalance(unittest.TestCase):
+    """Hoja BALANCE con los rótulos de antes y con los de diciembre de 2026 ("Renovable - Hidráulica")."""
+
+    def _planilla(self, renovable: str, hidraulica: str) -> bytes:
+        filas = [["BALANCE TOTAL PASO MENSUAL", None, None, None], [None] * 4,
+                 ["BALANCE", "TIPO", pd.Timestamp("2026-10-01"), pd.Timestamp("2026-11-01")]]
+        demanda = [("Distribuidor", 80), ("Gran Usuario", 20), ("Exportacion", 1), ("Bombeo", 1), ("Consumos Internos", 1),
+                   ("Perdidas", 7), ("TOTAL DEMANDA", 110)]
+        oferta = [("Térmica", 40), ("Nuclear", 10), (renovable, 20), (hidraulica, 30), ("Importacion", 10),
+                  ("TOTAL GENERACION", 110)]
+        filas += [[None, r, v, v] for r, v in demanda + oferta]
+        buf = io.BytesIO()
+        pd.DataFrame(filas).to_excel(buf, sheet_name="BALANCE", header=False, index=False)
+        return buf.getvalue()
+
+    def test_rotulos(self):
+        for renovable, hidraulica in (("Renovable (Ley 27 191)", "Hidráulica"),
+                                      ("Renovable - Ley 27 191", "Renovable - Hidráulica")):
+            with self.subTest(hidraulica=hidraulica):
+                d = cammesa_balance.leer(self._planilla(renovable, hidraulica))
+                self.assertEqual(list(d["generacion_renovable"]), [20, 20])
+                self.assertEqual(list(d["generacion_hidraulica"]), [30, 30])
 
 
 class ComercioExterior(unittest.TestCase):

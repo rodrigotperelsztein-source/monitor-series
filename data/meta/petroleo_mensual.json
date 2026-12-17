@@ -5,7 +5,7 @@
   "pagina": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
   "frecuencia": "M",
   "unidad": "Dólares por barril",
-  "sha256": "5e16c855426d420ae46c3dcc58e42f2fb1a689acc9615c9c49b5f350f54f6d45",
+  "sha256": "72d31b2a85990e7fdadad1f172ff799aa4dbcc78508423c1d1b2bb09edd34bac",
   "derivada_de": [
     "petroleo"
   ],
@@ -49,8 +49,8 @@
       "unidad": "Dólares por barril"
     }
   },
-  "descargado": "2026-12-16T19:06:35Z",
-  "calculado": "2026-12-16T19:06:35Z",
+  "descargado": "2026-12-17T15:21:03Z",
+  "calculado": "2026-12-17T15:21:03Z",
   "ultimo_periodo": "2026-11",
   "observaciones": 491
 }

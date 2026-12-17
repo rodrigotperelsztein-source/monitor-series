@@ -24,8 +24,10 @@ PATRONES = {"salarios": r"provinciales_serie_remuneraciones_mensual_2dig[^\"']*\
             "empleo": r"provinciales_serie_empleo_trimestral_2dig[^\"']*\.xlsx"}
 RESPALDO = {"salarios": "https://www.argentina.gob.ar/sites/default/files/provinciales_serie_remuneraciones_mensual_2dig_9.xlsx",
             "empleo": "https://www.argentina.gob.ar/sites/default/files/provinciales_serie_empleo_trimestral_2dig_7.xlsx"}
-# Nombres de hoja que difieren entre los dos archivos -> nombre común
-HOJAS = {"GBA": "PARTIDOS DE GBA", "RESTO PCIA. BS. AS.": "RESTO DE BUENOS AIRES"}
+# Nombres de hoja que difieren entre los dos archivos -> nombre común. En diciembre de 2026 el archivo de empleo pasó a
+# llamar "Capital Federal" a la hoja que antes era "CABA", y sumó una hoja suelta "Hoja1" con una tabla vieja.
+HOJAS = {"GBA": "PARTIDOS DE GBA", "RESTO PCIA. BS. AS.": "RESTO DE BUENOS AIRES", "CAPITAL FEDERAL": "CABA"}
+SUELTAS = re.compile(r"HOJA ?\d*")  # hojas sin nombre de provincia que se ignoran
 
 # Ramas que se publican: id -> (código en la planilla, nombre)
 RAMAS = {
@@ -103,11 +105,11 @@ def leer_archivos(contenido: bytes) -> tuple[dict, dict]:
         emp = pd.read_excel(io.BytesIO(z.read("empleo.xlsx")), sheet_name=None, header=None)
     S, E = {}, {}
     for h, df in sal.items():
-        if df.shape[1] >= 50 and norm(h) != "TOTAL" and (t := _tabla(df, False)) is not None:
+        if df.shape[1] >= 50 and norm(h) != "TOTAL" and not SUELTAS.fullmatch(norm(h)) and (t := _tabla(df, False)) is not None:
             S[HOJAS.get(norm(h), norm(h))] = t
     for h, df in emp.items():
-        if df.shape[1] >= 50 and (t := _tabla(df, True)) is not None:
-            E[norm(h)] = t
+        if df.shape[1] >= 50 and not SUELTAS.fullmatch(norm(h)) and (t := _tabla(df, True)) is not None:
+            E[HOJAS.get(norm(h), norm(h))] = t
     if len(S) < 24 or set(S) != set(E):
         raise ValueError(f"Las provincias de los dos archivos no coinciden: {sorted(set(S) ^ set(E))}")
     return S, E

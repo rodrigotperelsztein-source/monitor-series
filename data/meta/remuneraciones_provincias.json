@@ -1,11 +1,11 @@
 {
   "id": "remuneraciones_provincias",
   "nombre": "Remuneración promedio de los asalariados registrados del sector privado, por provincia (OEDE, SIPA)",
-  "url": "https://www.argentina.gob.ar/sites/default/files/provinciales_serie_remuneraciones_mensual_2dig_9.xlsx",
+  "url": "https://www.argentina.gob.ar/sites/default/files/provinciales_serie_remuneraciones_mensual_2dig_10.xlsx",
   "pagina": "https://www.argentina.gob.ar/trabajo/estadisticas/oede-estadisticas-provinciales",
   "frecuencia": "M",
   "unidad": "Pesos corrientes",
-  "sha256": "e54d56bf902aafae4cee3c77f89885e1802e3c7b3cd108c42b567716124d4510",
+  "sha256": "e451fac547975eb0986b3f5127fa6930431eaac3cf946ad6c1d34310a338e364",
   "columnas": {
     "total": {
       "nombre": "Remuneración promedio, asalariados registrados del sector privado: Total país",
@@ -138,8 +138,8 @@
       "unidad": "Pesos corrientes"
     }
   },
-  "descargado": "2026-10-26T18:24:15Z",
-  "ultimo_periodo": "2026-06",
-  "observaciones": 378,
+  "descargado": "2026-12-17T06:40:41Z",
+  "ultimo_periodo": "2026-09",
+  "observaciones": 381,
   "original_guardado": null
 }

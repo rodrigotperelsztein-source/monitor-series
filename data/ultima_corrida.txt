@@ -56,7 +56,7 @@
 [canastas]
   sin cambios en el archivo
 [canasta_crianza]
-  actualizada: último período 2026-10 → 2026-11; valores revisados: 0
+  sin cambios en el archivo
 [salarios]
   sin cambios en el archivo
 [ripte]
@@ -86,12 +86,12 @@
 [balance_cambiario]
   sin cambios en el archivo
 [itcrm]
-  actualizada: último período 2026-12 → 2026-12-17; valores revisados: 0
+  sin cambios en el archivo
 [itcrm_mensual]
-  archivo distinto pero mismos datos
+  sin cambios en el archivo
 [bcra]
-  actualizada: último período 2026-12 → 2026-12-18; valores revisados: 130
-  (tardó 66 s)
+  archivo distinto pero mismos datos
+  (tardó 47 s)
 [imig]
   sin cambios en el archivo
 [recaudacion]
@@ -128,13 +128,13 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
   ERROR de descarga: No pude descargar https://api.nasdaq.com/api/quote/YPF/historical?assetclass=stocks&fromdate=2016-01-01&todate=2026-12-18&limit=9999: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)
   (tardó 225 s)
 [cammesa_balance]
-  actualizada: último período 2026-10 → 2026-11; valores revisados: 30
+  sin cambios en el archivo
 [cammesa_diaria]
   sin cambios en el archivo
 [cammesa_gu_actividad]
   sin cambios en el archivo
 [sube]
-  sin cambios en el archivo
+  actualizada: último período 2026-12 → 2026-12-16; valores revisados: 0
 [turismo]
   archivo distinto pero mismos datos
 [accesos_internet]
@@ -144,15 +144,19 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [estimaciones_provinciales]
   sin cambios en el archivo
 [camiones_puertos]
-  sin cambios en el archivo
+  aviso: la página se titula 2026-10 pero sus filas son de 2026-12; se usa 2026-12.
+  aviso: 4 días sin dato en la fuente: ['2024-08-31', '2025-02-28', '2025-12-31', '2026-11-29']
+  aviso: en 1 días la suma por zonas no da el total: ['2026-10-27']
+  aviso: en 1 días la suma por productos no da el total: ['2024-09-26']
+  actualizada: último período 2026-12 → 2026-12-17; valores revisados: 0
 [leche]
   sin cambios en el archivo
 [faena]
   sin cambios en el archivo
 [clima_amba]
-  actualizada: último período 2026-12 → 2026-12-11; valores revisados: 0
+  archivo distinto pero mismos datos
 [clima_amba_pronostico]
-  actualizada: último período 2027-01 → 2027-01-02; valores revisados: 365
+  actualizada: último período 2027-01 → 2027-01-02; valores revisados: 300
 [emae_letras_desest]
   sin cambios en las series de base
 [ipi_minero_desest]
@@ -172,9 +176,9 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [remuneraciones_provincias_real_desest]
   sin cambios en las series de base
 [bcra_mensual]
-  recalculada: último período 2026-11 → 2026-11
+  sin cambios en las series de base
 [bcra_real]
-  recalculada: último período 2026-11 → 2026-11
+  sin cambios en las series de base
 [recaudacion_real]
   sin cambios en las series de base
 [ventas_combustibles_desest]
@@ -188,13 +192,13 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [cammesa_gu_actividad_mensual]
   sin cambios en las series de base
 [sube_mensual]
-  sin cambios en las series de base
+  recalculada: último período 2026-11 → 2026-11
 [sube_desest]
   sin cambios en las series de base
 [camiones_puertos_mensual]
-  sin cambios en las series de base
-[clima_amba_mensual]
   recalculada: último período 2026-11 → 2026-11
+[clima_amba_mensual]
+  sin cambios en las series de base
 [catálogo de Monitor Argy]
   1053 series
 [series de Monitor Argy (copia)]

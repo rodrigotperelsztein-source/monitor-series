@@ -1,11 +1,11 @@
 {
   "id": "salarios_ramas",
   "nombre": "Remuneración promedio de los asalariados registrados del sector privado, por rama de actividad (OEDE, SIPA)",
-  "url": "https://www.argentina.gob.ar/sites/default/files/provinciales_serie_remuneraciones_mensual_2dig_9.xlsx https://www.argentina.gob.ar/sites/default/files/provinciales_serie_empleo_trimestral_2dig_7.xlsx",
+  "url": "https://www.argentina.gob.ar/sites/default/files/provinciales_serie_remuneraciones_mensual_2dig_10.xlsx https://www.argentina.gob.ar/sites/default/files/provinciales_serie_empleo_trimestral_2dig_8.xlsx",
   "pagina": "https://www.argentina.gob.ar/trabajo/estadisticas/oede-estadisticas-provinciales",
   "frecuencia": "M",
   "unidad": "Pesos corrientes por mes",
-  "sha256": "d11e576bc7a63e56c271967d228828d5e8879d094107a591c9955452193b7551",
+  "sha256": "eaec2890851b00fe1f800641d444e3c850fad1bd49249801756bc7e030bf39a8",
   "columnas": {
     "total": {
       "nombre": "Remuneración promedio, asalariados registrados privados: total del país (promedio de las ramas)",
@@ -143,8 +143,8 @@
       "unidad": "Pesos corrientes por mes"
     }
   },
-  "descargado": "2026-10-30T18:03:55Z",
-  "ultimo_periodo": "2026-06",
-  "observaciones": 366,
+  "descargado": "2026-12-18T11:14:01Z",
+  "ultimo_periodo": "2026-09",
+  "observaciones": 369,
   "original_guardado": null
 }

@@ -28,7 +28,12 @@
 [adefa]
   sin cambios en el archivo
 [acero]
-  sin cambios en el archivo
+  aviso: la página salió sin el enlace al PDF; se usa el de la última vez (https://www.acero.org.ar/wp-content/uploads/2026/12/Produccion-Siderurgica-Argentina-1960-2026-.pdf).
+  intento 1 falló: Respuesta demasiado chica (12159 bytes)
+  intento 2 falló: Respuesta demasiado chica (12097 bytes)
+  intento 3 falló: Respuesta demasiado chica (12143 bytes)
+  ERROR de descarga: No pude descargar https://www.acero.org.ar/wp-content/uploads/2026/12/Produccion-Siderurgica-Argentina-1960-2026-.pdf: Respuesta demasiado chica (12143 bytes)
+  (tardó 79 s)
 [cemento]
   sin cambios en el archivo
 [construya]
@@ -62,13 +67,13 @@
 [ripte]
   sin cambios en el archivo
 [salarios_ramas]
-  ERROR: Las provincias de los dos archivos no coinciden: ['CABA', 'CAPITAL FEDERAL', 'HOJA1']
+  actualizada: último período 2026-06 → 2026-09; valores revisados: 3061
 [remuneraciones_provincias]
   sin cambios en el archivo
 [empleo_sipa]
   sin cambios en el archivo
 [empleo_ramas]
-  ERROR: Las provincias de los dos archivos no coinciden: ['CABA', 'CAPITAL FEDERAL', 'HOJA1']
+  actualizada: último período 2026-01 → 2026-04; valores revisados: 2897
 [mercado_trabajo]
   sin cambios en el archivo
 [pobreza]
@@ -91,7 +96,7 @@
   sin cambios en el archivo
 [bcra]
   archivo distinto pero mismos datos
-  (tardó 47 s)
+  (tardó 57 s)
 [imig]
   sin cambios en el archivo
 [recaudacion]
@@ -134,7 +139,7 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [cammesa_gu_actividad]
   sin cambios en el archivo
 [sube]
-  actualizada: último período 2026-12 → 2026-12-16; valores revisados: 0
+  sin cambios en el archivo
 [turismo]
   archivo distinto pero mismos datos
 [accesos_internet]
@@ -144,11 +149,7 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [estimaciones_provinciales]
   sin cambios en el archivo
 [camiones_puertos]
-  aviso: la página se titula 2026-10 pero sus filas son de 2026-12; se usa 2026-12.
-  aviso: 4 días sin dato en la fuente: ['2024-08-31', '2025-02-28', '2025-12-31', '2026-11-29']
-  aviso: en 1 días la suma por zonas no da el total: ['2026-10-27']
-  aviso: en 1 días la suma por productos no da el total: ['2024-09-26']
-  actualizada: último período 2026-12 → 2026-12-17; valores revisados: 0
+  sin cambios en el archivo
 [leche]
   sin cambios en el archivo
 [faena]
@@ -156,7 +157,7 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [clima_amba]
   archivo distinto pero mismos datos
 [clima_amba_pronostico]
-  actualizada: último período 2027-01 → 2027-01-02; valores revisados: 300
+  actualizada: último período 2027-01 → 2027-01-02; valores revisados: 108
 [emae_letras_desest]
   sin cambios en las series de base
 [ipi_minero_desest]
@@ -168,7 +169,7 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [ripte_real]
   sin cambios en las series de base
 [salarios_ramas_real]
-  sin cambios en las series de base
+  recalculada: último período 2026-06 → 2026-09
 [remuneraciones_provincias_real]
   sin cambios en las series de base
 [remuneraciones_provincias_desest]
@@ -192,11 +193,11 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [cammesa_gu_actividad_mensual]
   sin cambios en las series de base
 [sube_mensual]
-  recalculada: último período 2026-11 → 2026-11
+  sin cambios en las series de base
 [sube_desest]
   sin cambios en las series de base
 [camiones_puertos_mensual]
-  recalculada: último período 2026-11 → 2026-11
+  sin cambios en las series de base
 [clima_amba_mensual]
   sin cambios en las series de base
 [catálogo de Monitor Argy]

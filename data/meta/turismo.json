@@ -5,7 +5,7 @@
   "pagina": "https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-13-55",
   "frecuencia": "M",
   "unidad": "Miles de personas",
-  "sha256": "49192f44fe43a7a7f37613b11d2d848fe87e65f3b36afffff2e3ce99f3893735",
+  "sha256": "e7b0e7cb9564567e99592ed87881f95313fd003d28bce698b49647cdbf27fc75",
   "columnas": {
     "emisivo_total": {
       "nombre": "Turistas residentes que viajaron al exterior",

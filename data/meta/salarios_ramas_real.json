@@ -5,13 +5,13 @@
   "pagina": "https://www.argentina.gob.ar/trabajo/estadisticas/oede-estadisticas-provinciales",
   "frecuencia": "M",
   "unidad": "Pesos del último IPC publicado",
-  "sha256": "ad2ac328cf82ea46a0039595caa86bab2ebcd2cb78e62bfb2b3bde2c01aa4745",
+  "sha256": "6ca6c898f686d3173b1c583e58b569ba87361e75f0a6d959d09fb4172abfefca",
   "derivada_de": [
     "salarios_ramas",
     "ipc"
   ],
   "archivos_de_origen": [
-    "https://www.argentina.gob.ar/sites/default/files/provinciales_serie_remuneraciones_mensual_2dig_9.xlsx https://www.argentina.gob.ar/sites/default/files/provinciales_serie_empleo_trimestral_2dig_7.xlsx",
+    "https://www.argentina.gob.ar/sites/default/files/provinciales_serie_remuneraciones_mensual_2dig_10.xlsx https://www.argentina.gob.ar/sites/default/files/provinciales_serie_empleo_trimestral_2dig_8.xlsx",
     "https://api.indec.gob.ar/v1/ipc_nacional"
   ],
   "columnas": {
@@ -286,10 +286,10 @@
       "unidad": "%"
     }
   },
-  "descargado": "2026-12-15T20:27:22Z",
-  "calculado": "2026-12-15T20:27:22Z",
-  "ultimo_periodo": "2026-06",
-  "observaciones": 115,
+  "descargado": "2026-12-18T11:14:01Z",
+  "calculado": "2026-12-18T11:14:01Z",
+  "ultimo_periodo": "2026-09",
+  "observaciones": 118,
   "deflactor": "IPC nacional (ipc.nacional_nivel_general_indice)",
   "precios_del_ultimo_mes": "2026-11"
 }

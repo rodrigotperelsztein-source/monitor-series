@@ -30,7 +30,7 @@ import requests
 
 from pipeline import calendario, monitorargy
 from pipeline.fuentes import (accesos_internet, acciones_energia, acciones_energia_mensual, acero, adefa, adimra,
-    balance_cambiario, balanza_pagos, bcra,
+    avance_agricola, balance_cambiario, balanza_pagos, bcra,
     bcra_mensual, bcra_real, biocombustibles, came, camiones_puertos, camiones_puertos_mensual, cammesa_balance,
     cammesa_diaria,
     cammesa_gu_actividad, cammesa_gu_actividad_mensual, canasta_crianza, canastas, capacidad_instalada, cemento,
@@ -70,7 +70,7 @@ REGISTRO = [
         henry_hub, gas_internacional, acciones_energia, acciones_energia_mensual]),
     ("Electricidad", [cammesa_balance, cammesa_diaria, cammesa_gu_actividad, cammesa_gu_actividad_mensual]),
     ("Transporte y turismo", [sube, sube_mensual, sube_desest, turismo, accesos_internet]),
-    ("Agro y puertos", [estimaciones_agricolas, estimaciones_provinciales, camiones_puertos,
+    ("Agro y puertos", [estimaciones_agricolas, estimaciones_provinciales, avance_agricola, camiones_puertos,
         camiones_puertos_mensual, leche, faena]),
     ("Clima", [clima_amba, clima_amba_mensual, clima_amba_pronostico]),
 ]

@@ -1,8 +1,5 @@
-[petroleo]
-  archivo distinto pero mismos datos
-[refinados]
-  archivo distinto pero mismos datos
-[petroleo_mensual]
-  sin cambios en las series de base
-[refinados_mensual]
-  sin cambios en las series de base
+Publicaciones previstas hoy y todavía no descargadas: comercio_exterior, comex_indices
+[comercio_exterior]
+  aviso: API del INDEC sin comercio_exterior_exportacion_bienes, comercio_exterior_importacion_bienes (la API no respondió); queda lo guardado.
+[comex_indices]
+  actualizada: último período 2026-10 → 2026-11; valores revisados: 0

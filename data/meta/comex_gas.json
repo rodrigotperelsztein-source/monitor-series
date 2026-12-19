@@ -5,7 +5,7 @@
   "pagina": "https://comex.indec.gob.ar/#/database",
   "frecuencia": "M",
   "unidad": "Millones de dólares",
-  "sha256": "24382d05702f58f137bcfe5379eca8aae6c9d03cfde5b3b9fcc05562b2d76bcf",
+  "sha256": "6a0ca5f0bbb384b91a3ceeea7e0f8b3373ef70c96551266b3e729c5bfebd917f",
   "columnas": {
     "gnl_imp_usd": {
       "nombre": "Importaciones de gas natural licuado (NCM 2711.11), valor CIF",
@@ -60,8 +60,8 @@
   },
   "meses_con_valores_secretos_en_lo_bajado": [],
   "meses_con_paises_confidenciales_en_lo_bajado": [],
-  "descargado": "2026-12-11T18:44:14Z",
-  "ultimo_periodo": "2026-10",
-  "observaciones": 298,
+  "descargado": "2026-12-19T05:47:37Z",
+  "ultimo_periodo": "2026-11",
+  "observaciones": 299,
   "original_guardado": null
 }

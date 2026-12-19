@@ -5,7 +5,7 @@
   "pagina": "https://www.argentina.gob.ar/trabajo/estadisticas/oede-estadisticas-provinciales",
   "frecuencia": "Q",
   "unidad": "Puestos de trabajo",
-  "sha256": "230c6458a04a6550283657253b43e21f536cc20293fb533bdb355861fc776800",
+  "sha256": "a925b86169d41a3ff70960e6f1d7db7bb9ede4ab98c6bce8642447879090913d",
   "columnas": {
     "total": {
       "nombre": "Puestos asalariados registrados privados: total del país (suma de las ramas)",

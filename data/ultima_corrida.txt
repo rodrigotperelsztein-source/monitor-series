@@ -29,11 +29,11 @@
   sin cambios en el archivo
 [acero]
   aviso: la página salió sin el enlace al PDF; se usa el de la última vez (https://www.acero.org.ar/wp-content/uploads/2026/12/Produccion-Siderurgica-Argentina-1960-2026-.pdf).
-  intento 1 falló: Respuesta demasiado chica (12101 bytes)
-  intento 2 falló: Respuesta demasiado chica (12053 bytes)
-  intento 3 falló: Respuesta demasiado chica (12088 bytes)
-  ERROR de descarga: No pude descargar https://www.acero.org.ar/wp-content/uploads/2026/12/Produccion-Siderurgica-Argentina-1960-2026-.pdf: Respuesta demasiado chica (12088 bytes)
-  (tardó 78 s)
+  intento 1 falló: Respuesta demasiado chica (12123 bytes)
+  intento 2 falló: Respuesta demasiado chica (12143 bytes)
+  intento 3 falló: Respuesta demasiado chica (12144 bytes)
+  ERROR de descarga: No pude descargar https://www.acero.org.ar/wp-content/uploads/2026/12/Produccion-Siderurgica-Argentina-1960-2026-.pdf: Respuesta demasiado chica (12144 bytes)
+  (tardó 82 s)
 [cemento]
   sin cambios en el archivo
 [construya]
@@ -75,29 +75,29 @@
 [empleo_ramas]
   archivo distinto pero mismos datos
 [mercado_trabajo]
-  actualizada: último período 2026-04 → 2026-07; valores revisados: 0
+  sin cambios en el archivo
 [pobreza]
   sin cambios en el archivo
 [gini]
   sin cambios en el archivo
 [comercio_exterior]
   aviso: el total exportado del CSV difiere del de la API hasta 56.6 millones de USD
-  actualizada: último período 2026-10 → 2026-11; valores revisados: 7
+  archivo distinto pero mismos datos
 [comex_indices]
   sin cambios en el archivo
 [comex_gas]
-  actualizada: último período 2026-10 → 2026-11; valores revisados: 0
+  sin cambios en el archivo
 [balanza_pagos]
   sin cambios en el archivo
 [balance_cambiario]
   sin cambios en el archivo
 [itcrm]
-  actualizada: último período 2026-12 → 2026-12-18; valores revisados: 0
+  sin cambios en el archivo
 [itcrm_mensual]
-  archivo distinto pero mismos datos
+  sin cambios en el archivo
 [bcra]
-  actualizada: último período 2026-12 → 2026-12-19; valores revisados: 134
-  (tardó 50 s)
+  archivo distinto pero mismos datos
+  (tardó 44 s)
 [imig]
   sin cambios en el archivo
 [recaudacion]
@@ -116,7 +116,7 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [produccion_gas]
   sin cambios en el archivo
 [gas_entregado]
-  actualizada: último período 2026-09 → 2026-10; valores revisados: 40
+  sin cambios en el archivo
 [biocombustibles]
   sin cambios en el archivo
 [petroleo]
@@ -152,7 +152,7 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [cammesa_gu_actividad]
   sin cambios en el archivo
 [sube]
-  sin cambios en el archivo
+  actualizada: último período 2026-12 → 2026-12-17; valores revisados: 0
 [turismo]
   archivo distinto pero mismos datos
 [accesos_internet]
@@ -160,21 +160,21 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [estimaciones_agricolas]
   ERROR: El informe mensual no trae soja (https://www.magyp.gob.ar/sitio/areas/estimaciones/_archivos/estimaciones/260000_2026/261200_Diciembre/261217%20Informe%20Mensual%20al%2017_12_2026.pdf).
 [estimaciones_provinciales]
-  sin cambios en el archivo
+  intento 1 falló: 403 Client Error: Forbidden for url: https://datos.magyp.gob.ar/dataset/estimaciones-agricolas
+  intento 2 falló: 403 Client Error: Forbidden for url: https://datos.magyp.gob.ar/dataset/estimaciones-agricolas
+  intento 3 falló: 403 Client Error: Forbidden for url: https://datos.magyp.gob.ar/dataset/estimaciones-agricolas
+  ERROR de descarga: No pude descargar https://datos.magyp.gob.ar/dataset/estimaciones-agricolas: 403 Client Error: Forbidden for url: https://datos.magyp.gob.ar/dataset/estimaciones-agricolas
+  (tardó 48 s)
 [camiones_puertos]
-  aviso: la página se titula 2026-10 pero sus filas son de 2026-12; se usa 2026-12.
-  aviso: 4 días sin dato en la fuente: ['2024-08-31', '2025-02-28', '2025-12-31', '2026-11-29']
-  aviso: en 1 días la suma por zonas no da el total: ['2026-10-27']
-  aviso: en 1 días la suma por productos no da el total: ['2024-09-26']
-  actualizada: último período 2026-12 → 2026-12-18; valores revisados: 0
+  sin cambios en el archivo
 [leche]
   sin cambios en el archivo
 [faena]
   sin cambios en el archivo
 [clima_amba]
-  actualizada: último período 2026-12 → 2026-12-12; valores revisados: 0
+  archivo distinto pero mismos datos
 [clima_amba_pronostico]
-  actualizada: último período 2027-01 → 2027-01-03; valores revisados: 361
+  actualizada: último período 2027-01 → 2027-01-03; valores revisados: 293
 [emae_letras_desest]
   sin cambios en las series de base
 [ipi_minero_desest]
@@ -194,9 +194,9 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [remuneraciones_provincias_real_desest]
   sin cambios en las series de base
 [bcra_mensual]
-  recalculada: último período 2026-11 → 2026-11
+  sin cambios en las series de base
 [bcra_real]
-  recalculada: último período 2026-11 → 2026-11
+  sin cambios en las series de base
 [recaudacion_real]
   sin cambios en las series de base
 [ventas_combustibles_desest]
@@ -210,13 +210,13 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [cammesa_gu_actividad_mensual]
   sin cambios en las series de base
 [sube_mensual]
-  sin cambios en las series de base
+  recalculada: último período 2026-11 → 2026-11
 [sube_desest]
   sin cambios en las series de base
 [camiones_puertos_mensual]
-  recalculada: último período 2026-11 → 2026-11
+  sin cambios en las series de base
 [clima_amba_mensual]
-  recalculada: último período 2026-11 → 2026-11
+  sin cambios en las series de base
 [catálogo de Monitor Argy]
   1053 series
 [series de Monitor Argy (copia)]

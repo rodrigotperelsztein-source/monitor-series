@@ -1,8 +1,6 @@
 [calendario INDEC]
   aviso: 3 fecha(s) del calendario traen mal el día de la semana: 2027-01-18 JU, 2027-04-30 JU, 2027-04-30 JU
   2.º sem. 2026: 174 publicaciones; 1.º sem. 2027: 176 publicaciones
-[ventas_combustibles]
-  no se revisa hoy (solo los días 20 a fin de mes)
 [emae]
   sin cambios en el archivo
 [emae_letras]
@@ -28,12 +26,7 @@
 [adefa]
   sin cambios en el archivo
 [acero]
-  aviso: la página salió sin el enlace al PDF; se usa el de la última vez (https://www.acero.org.ar/wp-content/uploads/2026/12/Produccion-Siderurgica-Argentina-1960-2026-.pdf).
-  intento 1 falló: Respuesta demasiado chica (12123 bytes)
-  intento 2 falló: Respuesta demasiado chica (12143 bytes)
-  intento 3 falló: Respuesta demasiado chica (12144 bytes)
-  ERROR de descarga: No pude descargar https://www.acero.org.ar/wp-content/uploads/2026/12/Produccion-Siderurgica-Argentina-1960-2026-.pdf: Respuesta demasiado chica (12144 bytes)
-  (tardó 82 s)
+  sin cambios en el archivo
 [cemento]
   sin cambios en el archivo
 [construya]
@@ -96,8 +89,8 @@
 [itcrm_mensual]
   sin cambios en el archivo
 [bcra]
-  archivo distinto pero mismos datos
-  (tardó 44 s)
+  actualizada: último período 2026-12 → 2026-12-20; valores revisados: 0
+  (tardó 66 s)
 [imig]
   sin cambios en el archivo
 [recaudacion]
@@ -113,6 +106,14 @@
 [etn]
 Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión guardada.
   archivo distinto pero mismos datos
+[ventas_combustibles]
+  intento 1 falló: HTTPSConnectionPool(host='www.energia.gob.ar', port=443): Max retries exceeded with url: /contenidos/archivos/Reorganizacion/informacion_del_mercado/mercado_hidrocarburos/tablas_dinamicas/dowstream/individuales/TD_ventas_mercado.zip (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.energia.gob.ar', port=443) at 0x7fc94aaa7f50>, 'Connection to www.energia.gob.ar timed out. (connect timeout=60)'))
+  sin suerte con TD_ventas_mercado.zip: No pude descargar https://www.energia.gob.ar/contenidos/archivos/Reorganizacion/informacion_del_mercado/mercado_hidrocarburos/tablas_dinamicas/dowstream/individuales/TD_ventas_mercado.zip: HTTPSConnectionPool(host='www.energia.gob.ar', port=443): Max retries exceeded with url: /contenidos/archivos/Reorganizacion/informacion_del_mercado/mercado_hidrocarburos/tablas_dinamicas/dowstream/individuales/TD_ventas_mercado.zip (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.energia.gob.ar', port=443) at 0x7fc94aaa7f50>, 'Connection to www.energia.gob.ar timed out. (connect timeout=60)'))
+  sin suerte con td_ventas_mercado_4.zip: https://www.argentina.gob.ar/sites/default/files/td_ventas_mercado_4.zip: no existe (404)
+  sin suerte con td_ventas_mercado_3.zip: https://www.argentina.gob.ar/sites/default/files/td_ventas_mercado_3.zip: no existe (404)
+  sin suerte con td_ventas_mercado_2.zip: https://www.argentina.gob.ar/sites/default/files/td_ventas_mercado_2.zip: no existe (404)
+  archivo distinto pero mismos datos
+  (tardó 89 s)
 [produccion_gas]
   sin cambios en el archivo
 [gas_entregado]
@@ -143,7 +144,7 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
   intento 1 falló: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)
   intento 2 falló: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)
   intento 3 falló: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)
-  ERROR de descarga: No pude descargar https://api.nasdaq.com/api/quote/YPF/historical?assetclass=stocks&fromdate=2016-01-01&todate=2026-12-19&limit=9999: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)
+  ERROR de descarga: No pude descargar https://api.nasdaq.com/api/quote/YPF/historical?assetclass=stocks&fromdate=2016-01-01&todate=2026-12-20&limit=9999: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)
   (tardó 225 s)
 [cammesa_balance]
   sin cambios en el archivo
@@ -152,7 +153,7 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [cammesa_gu_actividad]
   sin cambios en el archivo
 [sube]
-  actualizada: último período 2026-12 → 2026-12-17; valores revisados: 0
+  sin cambios en el archivo
 [turismo]
   archivo distinto pero mismos datos
 [accesos_internet]
@@ -160,11 +161,7 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [estimaciones_agricolas]
   ERROR: El informe mensual no trae soja (https://www.magyp.gob.ar/sitio/areas/estimaciones/_archivos/estimaciones/260000_2026/261200_Diciembre/261217%20Informe%20Mensual%20al%2017_12_2026.pdf).
 [estimaciones_provinciales]
-  intento 1 falló: 403 Client Error: Forbidden for url: https://datos.magyp.gob.ar/dataset/estimaciones-agricolas
-  intento 2 falló: 403 Client Error: Forbidden for url: https://datos.magyp.gob.ar/dataset/estimaciones-agricolas
-  intento 3 falló: 403 Client Error: Forbidden for url: https://datos.magyp.gob.ar/dataset/estimaciones-agricolas
-  ERROR de descarga: No pude descargar https://datos.magyp.gob.ar/dataset/estimaciones-agricolas: 403 Client Error: Forbidden for url: https://datos.magyp.gob.ar/dataset/estimaciones-agricolas
-  (tardó 48 s)
+  sin cambios en el archivo
 [camiones_puertos]
   sin cambios en el archivo
 [leche]
@@ -172,9 +169,9 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [faena]
   sin cambios en el archivo
 [clima_amba]
-  archivo distinto pero mismos datos
+  actualizada: último período 2026-12 → 2026-12-13; valores revisados: 0
 [clima_amba_pronostico]
-  actualizada: último período 2027-01 → 2027-01-03; valores revisados: 293
+  actualizada: último período 2027-01 → 2027-01-04; valores revisados: 363
 [emae_letras_desest]
   sin cambios en las series de base
 [ipi_minero_desest]
@@ -194,7 +191,7 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [remuneraciones_provincias_real_desest]
   sin cambios en las series de base
 [bcra_mensual]
-  sin cambios en las series de base
+  recalculada: último período 2026-11 → 2026-11
 [bcra_real]
   sin cambios en las series de base
 [recaudacion_real]
@@ -210,13 +207,13 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [cammesa_gu_actividad_mensual]
   sin cambios en las series de base
 [sube_mensual]
-  recalculada: último período 2026-11 → 2026-11
+  sin cambios en las series de base
 [sube_desest]
   sin cambios en las series de base
 [camiones_puertos_mensual]
   sin cambios en las series de base
 [clima_amba_mensual]
-  sin cambios en las series de base
+  recalculada: último período 2026-11 → 2026-11
 [catálogo de Monitor Argy]
   1053 series
 [series de Monitor Argy (copia)]

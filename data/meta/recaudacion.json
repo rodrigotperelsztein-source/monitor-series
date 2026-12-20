@@ -5,7 +5,7 @@
   "pagina": "https://www.arca.gob.ar/institucional/estudios/recaudacion/series.asp",
   "frecuencia": "M",
   "unidad": "Millones de $",
-  "sha256": "8ea98653d687fde8b8772a1a458dc298e56b5b79ed04c72e4768c82b91c0d5fa",
+  "sha256": "a4407d6c7b8188558db22de72bf95150cf05c59a13da5f0a335dd1200accc013",
   "columnas": {
     "total": {
       "nombre": "Recaudación tributaria total",

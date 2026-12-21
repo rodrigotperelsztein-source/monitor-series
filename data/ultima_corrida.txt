@@ -1,25 +1,10 @@
-[emae]
-Aviso: original tiene 3 meses revisados respecto de la versión guardada.
-Aviso: desest tiene 123 meses revisados respecto de la versión guardada.
-Aviso: tendencia tiene 45 meses revisados respecto de la versión guardada.
-  actualizada: último período 2026-09 → 2026-10; valores revisados: 1126
-[emae_letras]
-Aviso: a_agro tiene 7 meses revisados respecto de la versión guardada.
-Aviso: b_pesca tiene 6 meses revisados respecto de la versión guardada.
-Aviso: c_mineria tiene 6 meses revisados respecto de la versión guardada.
-Aviso: d_industria tiene 5 meses revisados respecto de la versión guardada.
-Aviso: e_electricidad_gas_agua tiene 3 meses revisados respecto de la versión guardada.
-Aviso: f_construccion tiene 5 meses revisados respecto de la versión guardada.
-Aviso: g_comercio tiene 7 meses revisados respecto de la versión guardada.
-Aviso: h_hoteles_restaurantes tiene 6 meses revisados respecto de la versión guardada.
-Aviso: i_transporte_comunicaciones tiene 6 meses revisados respecto de la versión guardada.
-Aviso: j_intermediacion_financiera tiene 6 meses revisados respecto de la versión guardada.
-Aviso: k_inmobiliarias_empresariales tiene 5 meses revisados respecto de la versión guardada.
-Aviso: l_administracion_publica tiene 1 meses revisados respecto de la versión guardada.
-Aviso: m_ensenanza tiene 4 meses revisados respecto de la versión guardada.
-Aviso: n_salud tiene 4 meses revisados respecto de la versión guardada.
-Aviso: o_otros_servicios tiene 6 meses revisados respecto de la versión guardada.
-Aviso: impuestos_netos tiene 6 meses revisados respecto de la versión guardada.
-  actualizada: último período 2026-09 → 2026-10; valores revisados: 138
-[emae_letras_desest]
-  recalculada: último período 2026-09 → 2026-10
+Publicaciones previstas hoy y todavía no descargadas: ise, biocombustibles
+[ise]
+Aviso: ise tiene 3 meses revisados respecto de la versión guardada.
+Aviso: ise_desest tiene 16 meses revisados respecto de la versión guardada.
+Aviso: ise_tendencia tiene 43 meses revisados respecto de la versión guardada.
+Aviso: generacion_electrica tiene 1 meses revisados respecto de la versión guardada.
+Aviso: gas_centrales tiene 4 meses revisados respecto de la versión guardada.
+  actualizada: último período 2026-06 → 2026-09; valores revisados: 440
+[biocombustibles]
+  actualizada: último período 2026-06 → 2026-09; valores revisados: 0

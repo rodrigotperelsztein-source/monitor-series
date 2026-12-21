@@ -5,11 +5,11 @@
   "pagina": "https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-9-48",
   "frecuencia": "M",
   "unidad": "Índice base 2004=100",
-  "sha256": "4b94919509bb9951ecd4deaad16112174f09b2c4da5417e062b4e0fba0b90744",
-  "descargado": "2026-11-24T20:08:31Z",
-  "ultimo_periodo": "2026-09",
-  "observaciones": 273,
-  "original_guardado": "data/raw/emae_letras/2026-11-24_4b949195.xls",
+  "sha256": "9879539df249da994840ec1c1934ab1956e34de6f87e52ffb3cebc213a982f6c",
+  "descargado": "2026-12-21T19:20:57Z",
+  "ultimo_periodo": "2026-10",
+  "observaciones": 274,
+  "original_guardado": "data/raw/emae_letras/2026-12-21_9879539d.xls",
   "columnas": {
     "a_agro": {
       "nombre": "A - Agricultura, ganadería, caza y silvicultura",

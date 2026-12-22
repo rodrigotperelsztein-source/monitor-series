@@ -20114,6 +20114,7 @@ fecha,id_serie,valor
 2025-10-01,balanza_pagos.activos_reserva,-968.386332
 2026-01-01,balanza_pagos.activos_reserva,10.584206
 2026-04-01,balanza_pagos.activos_reserva,3703.211298
+2026-07-01,balanza_pagos.activos_reserva,727.154379
 2006-01-01,balanza_pagos.bienes,2906.300000
 2006-04-01,balanza_pagos.bienes,4123.500000
 2006-07-01,balanza_pagos.bienes,3255.500000
@@ -20195,7 +20196,8 @@ fecha,id_serie,valor
 2025-07-01,balanza_pagos.bienes,4348.448159
 2025-10-01,balanza_pagos.bienes,6282.697165
 2026-01-01,balanza_pagos.bienes,6339.466664
-2026-04-01,balanza_pagos.bienes,9293.030534
+2026-04-01,balanza_pagos.bienes,9334.382739
+2026-07-01,balanza_pagos.bienes,8455.361438
 2006-01-01,balanza_pagos.bienes_exportaciones,9945.600000
 2006-04-01,balanza_pagos.bienes_exportaciones,11980.300000
 2006-07-01,balanza_pagos.bienes_exportaciones,12126.800000
@@ -20277,7 +20279,8 @@ fecha,id_serie,valor
 2025-07-01,balanza_pagos.bienes_exportaciones,23797.620543
 2025-10-01,balanza_pagos.bienes_exportaciones,23594.787062
 2026-01-01,balanza_pagos.bienes_exportaciones,21916.055982
-2026-04-01,balanza_pagos.bienes_exportaciones,27557.199178
+2026-04-01,balanza_pagos.bienes_exportaciones,27614.075479
+2026-07-01,balanza_pagos.bienes_exportaciones,27772.887125
 2006-01-01,balanza_pagos.bienes_importaciones,7039.300000
 2006-04-01,balanza_pagos.bienes_importaciones,7856.800000
 2006-07-01,balanza_pagos.bienes_importaciones,8871.300000
@@ -20359,7 +20362,8 @@ fecha,id_serie,valor
 2025-07-01,balanza_pagos.bienes_importaciones,19449.172384
 2025-10-01,balanza_pagos.bienes_importaciones,17312.089897
 2026-01-01,balanza_pagos.bienes_importaciones,15576.589318
-2026-04-01,balanza_pagos.bienes_importaciones,18264.168644
+2026-04-01,balanza_pagos.bienes_importaciones,18279.692740
+2026-07-01,balanza_pagos.bienes_importaciones,19317.525687
 2006-01-01,balanza_pagos.bienes_y_servicios,2691.075942
 2006-04-01,balanza_pagos.bienes_y_servicios,3803.208033
 2006-07-01,balanza_pagos.bienes_y_servicios,2986.875990
@@ -20441,7 +20445,8 @@ fecha,id_serie,valor
 2025-07-01,balanza_pagos.bienes_y_servicios,1669.586526
 2025-10-01,balanza_pagos.bienes_y_servicios,4352.938897
 2026-01-01,balanza_pagos.bienes_y_servicios,2300.495156
-2026-04-01,balanza_pagos.bienes_y_servicios,7190.726127
+2026-04-01,balanza_pagos.bienes_y_servicios,7149.782875
+2026-07-01,balanza_pagos.bienes_y_servicios,5476.588004
 2006-01-01,balanza_pagos.cuenta_capital,10.400000
 2006-04-01,balanza_pagos.cuenta_capital,39.900000
 2006-07-01,balanza_pagos.cuenta_capital,45.430412
@@ -20523,7 +20528,8 @@ fecha,id_serie,valor
 2025-07-01,balanza_pagos.cuenta_capital,136.834506
 2025-10-01,balanza_pagos.cuenta_capital,86.209634
 2026-01-01,balanza_pagos.cuenta_capital,64.286011
-2026-04-01,balanza_pagos.cuenta_capital,35.858709
+2026-04-01,balanza_pagos.cuenta_capital,38.717763
+2026-07-01,balanza_pagos.cuenta_capital,62.395693
 2006-01-01,balanza_pagos.cuenta_corriente,703.266874
 2006-04-01,balanza_pagos.cuenta_corriente,1916.594451
 2006-07-01,balanza_pagos.cuenta_corriente,1516.866479
@@ -20605,7 +20611,8 @@ fecha,id_serie,valor
 2025-07-01,balanza_pagos.cuenta_corriente,-2100.481506
 2025-10-01,balanza_pagos.cuenta_corriente,1922.111585
 2026-01-01,balanza_pagos.cuenta_corriente,-2411.086954
-2026-04-01,balanza_pagos.cuenta_corriente,2213.980945
+2026-04-01,balanza_pagos.cuenta_corriente,2230.335504
+2026-07-01,balanza_pagos.cuenta_corriente,790.321634
 2006-01-01,balanza_pagos.cuenta_financiera,781.036609
 2006-04-01,balanza_pagos.cuenta_financiera,1980.882778
 2006-07-01,balanza_pagos.cuenta_financiera,1232.386082
@@ -20687,7 +20694,8 @@ fecha,id_serie,valor
 2025-07-01,balanza_pagos.cuenta_financiera,-3658.138422
 2025-10-01,balanza_pagos.cuenta_financiera,2192.576683
 2026-01-01,balanza_pagos.cuenta_financiera,-2399.494736
-2026-04-01,balanza_pagos.cuenta_financiera,2541.789652
+2026-04-01,balanza_pagos.cuenta_financiera,1527.418703
+2026-07-01,balanza_pagos.cuenta_financiera,595.680926
 2006-01-01,balanza_pagos.derivados,-15.956819
 2006-04-01,balanza_pagos.derivados,-32.365185
 2006-07-01,balanza_pagos.derivados,-37.995426
@@ -20770,6 +20778,7 @@ fecha,id_serie,valor
 2025-10-01,balanza_pagos.derivados,38.816732
 2026-01-01,balanza_pagos.derivados,-10.350472
 2026-04-01,balanza_pagos.derivados,-9.858028
+2026-07-01,balanza_pagos.derivados,-48.998519
 2006-01-01,balanza_pagos.errores_omisiones,67.369736
 2006-04-01,balanza_pagos.errores_omisiones,24.388326
 2006-07-01,balanza_pagos.errores_omisiones,-329.910809
@@ -20851,7 +20860,8 @@ fecha,id_serie,valor
 2025-07-01,balanza_pagos.errores_omisiones,-1694.491421
 2025-10-01,balanza_pagos.errores_omisiones,184.255464
 2026-01-01,balanza_pagos.errores_omisiones,-52.693793
-2026-04-01,balanza_pagos.errores_omisiones,291.949999
+2026-04-01,balanza_pagos.errores_omisiones,-741.634564
+2026-07-01,balanza_pagos.errores_omisiones,-257.036401
 2006-01-01,balanza_pagos.ingreso_primario,-2177.748859
 2006-04-01,balanza_pagos.ingreso_primario,-2159.040067
 2006-07-01,balanza_pagos.ingreso_primario,-1690.743552
@@ -20933,7 +20943,8 @@ fecha,id_serie,valor
 2025-07-01,balanza_pagos.ingreso_primario,-4276.300741
 2025-10-01,balanza_pagos.ingreso_primario,-3219.153513
 2026-01-01,balanza_pagos.ingreso_primario,-5366.287770
-2026-04-01,balanza_pagos.ingreso_primario,-6032.199557
+2026-04-01,balanza_pagos.ingreso_primario,-6009.581707
+2026-07-01,balanza_pagos.ingreso_primario,-5414.237639
 2006-01-01,balanza_pagos.ingreso_secundario,189.939791
 2006-04-01,balanza_pagos.ingreso_secundario,272.426486
 2006-07-01,balanza_pagos.ingreso_secundario,220.734042
@@ -21015,7 +21026,8 @@ fecha,id_serie,valor
 2025-07-01,balanza_pagos.ingreso_secundario,506.232709
 2025-10-01,balanza_pagos.ingreso_secundario,788.326201
 2026-01-01,balanza_pagos.ingreso_secundario,654.705661
-2026-04-01,balanza_pagos.ingreso_secundario,1055.454375
+2026-04-01,balanza_pagos.ingreso_secundario,1090.134337
+2026-07-01,balanza_pagos.ingreso_secundario,727.971269
 2006-01-01,balanza_pagos.inversion_cartera,-2253.096218
 2006-04-01,balanza_pagos.inversion_cartera,-1970.564783
 2006-07-01,balanza_pagos.inversion_cartera,-802.528172
@@ -21097,7 +21109,8 @@ fecha,id_serie,valor
 2025-07-01,balanza_pagos.inversion_cartera,3470.811317
 2025-10-01,balanza_pagos.inversion_cartera,-4467.932406
 2026-01-01,balanza_pagos.inversion_cartera,1930.537159
-2026-04-01,balanza_pagos.inversion_cartera,-4810.846502
+2026-04-01,balanza_pagos.inversion_cartera,-4987.082663
+2026-07-01,balanza_pagos.inversion_cartera,2331.780240
 2006-01-01,balanza_pagos.inversion_directa,-1375.752216
 2006-04-01,balanza_pagos.inversion_directa,-672.391114
 2006-07-01,balanza_pagos.inversion_directa,-1116.866821
@@ -21179,7 +21192,8 @@ fecha,id_serie,valor
 2025-07-01,balanza_pagos.inversion_directa,-4302.341899
 2025-10-01,balanza_pagos.inversion_directa,4980.731913
 2026-01-01,balanza_pagos.inversion_directa,-2333.488904
-2026-04-01,balanza_pagos.inversion_directa,2484.227352
+2026-04-01,balanza_pagos.inversion_directa,2273.640048
+2026-07-01,balanza_pagos.inversion_directa,-1296.337283
 2006-01-01,balanza_pagos.inversion_directa_pasivos,1752.959775
 2006-04-01,balanza_pagos.inversion_directa_pasivos,1763.336796
 2006-07-01,balanza_pagos.inversion_directa_pasivos,1541.818687
@@ -21261,7 +21275,8 @@ fecha,id_serie,valor
 2025-07-01,balanza_pagos.inversion_directa_pasivos,4924.596811
 2025-10-01,balanza_pagos.inversion_directa_pasivos,-4104.293276
 2026-01-01,balanza_pagos.inversion_directa_pasivos,2834.121000
-2026-04-01,balanza_pagos.inversion_directa_pasivos,-1819.744737
+2026-04-01,balanza_pagos.inversion_directa_pasivos,-1584.147031
+2026-07-01,balanza_pagos.inversion_directa_pasivos,2201.321419
 2006-01-01,balanza_pagos.otra_inversion,11059.781861
 2006-04-01,balanza_pagos.otra_inversion,813.193860
 2006-07-01,balanza_pagos.otra_inversion,659.816501
@@ -21343,7 +21358,8 @@ fecha,id_serie,valor
 2025-07-01,balanza_pagos.otra_inversion,-2351.002860
 2025-10-01,balanza_pagos.otra_inversion,2609.346776
 2026-01-01,balanza_pagos.otra_inversion,-1996.776726
-2026-04-01,balanza_pagos.otra_inversion,1175.055532
+2026-04-01,balanza_pagos.otra_inversion,547.508049
+2026-07-01,balanza_pagos.otra_inversion,-1117.917891
 2006-01-01,balanza_pagos.prestamo_neto,713.666874
 2006-04-01,balanza_pagos.prestamo_neto,1956.494451
 2006-07-01,balanza_pagos.prestamo_neto,1562.296891
@@ -21425,7 +21441,8 @@ fecha,id_serie,valor
 2025-07-01,balanza_pagos.prestamo_neto,-1963.647000
 2025-10-01,balanza_pagos.prestamo_neto,2008.321219
 2026-01-01,balanza_pagos.prestamo_neto,-2346.800943
-2026-04-01,balanza_pagos.prestamo_neto,2249.839654
+2026-04-01,balanza_pagos.prestamo_neto,2269.053267
+2026-07-01,balanza_pagos.prestamo_neto,852.717327
 2006-01-01,balanza_pagos.renta_inversion,-2164.264123
 2006-04-01,balanza_pagos.renta_inversion,-2140.666314
 2006-07-01,balanza_pagos.renta_inversion,-1675.134067
@@ -21507,7 +21524,8 @@ fecha,id_serie,valor
 2025-07-01,balanza_pagos.renta_inversion,-4252.472305
 2025-10-01,balanza_pagos.renta_inversion,-3191.604892
 2026-01-01,balanza_pagos.renta_inversion,-5341.067267
-2026-04-01,balanza_pagos.renta_inversion,-6006.775352
+2026-04-01,balanza_pagos.renta_inversion,-5984.244395
+2026-07-01,balanza_pagos.renta_inversion,-5389.943661
 2006-01-01,balanza_pagos.renta_inversion_cartera,-715.427700
 2006-04-01,balanza_pagos.renta_inversion_cartera,-803.742973
 2006-07-01,balanza_pagos.renta_inversion_cartera,-700.768731
@@ -21589,7 +21607,8 @@ fecha,id_serie,valor
 2025-07-01,balanza_pagos.renta_inversion_cartera,-680.044447
 2025-10-01,balanza_pagos.renta_inversion_cartera,-661.845776
 2026-01-01,balanza_pagos.renta_inversion_cartera,-803.927116
-2026-04-01,balanza_pagos.renta_inversion_cartera,-999.684252
+2026-04-01,balanza_pagos.renta_inversion_cartera,-1006.160202
+2026-07-01,balanza_pagos.renta_inversion_cartera,-876.807848
 2006-01-01,balanza_pagos.renta_inversion_directa,-1542.472233
 2006-04-01,balanza_pagos.renta_inversion_directa,-1514.784978
 2006-07-01,balanza_pagos.renta_inversion_directa,-1220.375077
@@ -21671,7 +21690,8 @@ fecha,id_serie,valor
 2025-07-01,balanza_pagos.renta_inversion_directa,-2506.010791
 2025-10-01,balanza_pagos.renta_inversion_directa,-1435.004997
 2026-01-01,balanza_pagos.renta_inversion_directa,-3464.929917
-2026-04-01,balanza_pagos.renta_inversion_directa,-3980.967737
+2026-04-01,balanza_pagos.renta_inversion_directa,-3945.994921
+2026-07-01,balanza_pagos.renta_inversion_directa,-3521.325081
 2006-01-01,balanza_pagos.renta_otra_inversion,-85.475302
 2006-04-01,balanza_pagos.renta_otra_inversion,-51.674519
 2006-07-01,balanza_pagos.renta_otra_inversion,-27.196085
@@ -21753,7 +21773,8 @@ fecha,id_serie,valor
 2025-07-01,balanza_pagos.renta_otra_inversion,-1179.576360
 2025-10-01,balanza_pagos.renta_otra_inversion,-1190.807666
 2026-01-01,balanza_pagos.renta_otra_inversion,-1205.238214
-2026-04-01,balanza_pagos.renta_otra_inversion,-1172.125779
+2026-04-01,balanza_pagos.renta_otra_inversion,-1178.091688
+2026-07-01,balanza_pagos.renta_otra_inversion,-1176.509692
 2006-01-01,balanza_pagos.servicios,-215.224058
 2006-04-01,balanza_pagos.servicios,-320.291967
 2006-07-01,balanza_pagos.servicios,-268.624010
@@ -21835,7 +21856,8 @@ fecha,id_serie,valor
 2025-07-01,balanza_pagos.servicios,-2678.861634
 2025-10-01,balanza_pagos.servicios,-1929.758268
 2026-01-01,balanza_pagos.servicios,-4038.971509
-2026-04-01,balanza_pagos.servicios,-2102.304408
+2026-04-01,balanza_pagos.servicios,-2184.599864
+2026-07-01,balanza_pagos.servicios,-2978.773434
 2006-01-01,balanza_pagos.servicios_exportaciones,1945.137540
 2006-04-01,balanza_pagos.servicios_exportaciones,1712.918814
 2006-07-01,balanza_pagos.servicios_exportaciones,1898.854369
@@ -21917,7 +21939,8 @@ fecha,id_serie,valor
 2025-07-01,balanza_pagos.servicios_exportaciones,4496.735642
 2025-10-01,balanza_pagos.servicios_exportaciones,4901.253924
 2026-01-01,balanza_pagos.servicios_exportaciones,5294.721566
-2026-04-01,balanza_pagos.servicios_exportaciones,4942.442184
+2026-04-01,balanza_pagos.servicios_exportaciones,4913.652278
+2026-07-01,balanza_pagos.servicios_exportaciones,4895.079181
 2006-01-01,balanza_pagos.servicios_importaciones,2160.361598
 2006-04-01,balanza_pagos.servicios_importaciones,2033.210781
 2006-07-01,balanza_pagos.servicios_importaciones,2167.478379
@@ -21999,7 +22022,8 @@ fecha,id_serie,valor
 2025-07-01,balanza_pagos.servicios_importaciones,7175.597276
 2025-10-01,balanza_pagos.servicios_importaciones,6831.012191
 2026-01-01,balanza_pagos.servicios_importaciones,9333.693075
-2026-04-01,balanza_pagos.servicios_importaciones,7044.746592
+2026-04-01,balanza_pagos.servicios_importaciones,7098.252143
+2026-07-01,balanza_pagos.servicios_importaciones,7873.852615
 2025-04-14,bcra.banda_inferior,1000.000000
 2025-04-15,bcra.banda_inferior,999.670000
 2025-04-16,bcra.banda_inferior,999.330000

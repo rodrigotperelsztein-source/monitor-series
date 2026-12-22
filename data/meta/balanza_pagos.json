@@ -1,11 +1,11 @@
 {
   "id": "balanza_pagos",
   "nombre": "Balanza de pagos: cuenta corriente, de capital y financiera (INDEC, trimestral)",
-  "url": "https://www.indec.gob.ar/ftp/cuadros/economia/cin_II_2026.xls",
+  "url": "https://www.indec.gob.ar/ftp/cuadros/economia/cin_III_2026.xls",
   "pagina": "https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-35-45",
   "frecuencia": "Q",
   "unidad": "Millones de USD",
-  "sha256": "43e9607dbec00cd780ccc664902c113921121271219d20a3d34218e6f620aa78",
+  "sha256": "6dd59638e52c0f7c4e9c29eaf21ddea5d15ba4b9c2826565acffc23f85c50b23",
   "columnas": {
     "cuenta_corriente": {
       "nombre": "Cuenta corriente",
@@ -128,8 +128,8 @@
       "unidad": "Millones de USD"
     }
   },
-  "descargado": "2026-11-05T18:58:10Z",
-  "ultimo_periodo": "2026-04",
-  "observaciones": 82,
-  "original_guardado": "data/raw/balanza_pagos/2026-11-05_43e9607d.xls"
+  "descargado": "2026-12-22T23:54:20Z",
+  "ultimo_periodo": "2026-07",
+  "observaciones": 83,
+  "original_guardado": "data/raw/balanza_pagos/2026-12-22_6dd59638.xls"
 }

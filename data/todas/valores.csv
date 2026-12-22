@@ -401295,6 +401295,7 @@ fecha,id_serie,valor
 2026-08-01,etn.confianza_industria,-20.202575
 2026-09-01,etn.confianza_industria,-18.920912
 2026-10-01,etn.confianza_industria,-20.047028
+2026-11-01,etn.confianza_industria,-20.690356
 2020-01-01,etn.confianza_supermercados,3.921569
 2020-02-01,etn.confianza_supermercados,5.426357
 2020-03-01,etn.confianza_supermercados,-2.325581
@@ -401377,6 +401378,7 @@ fecha,id_serie,valor
 2026-08-01,etn.confianza_supermercados,-0.000000
 2026-09-01,etn.confianza_supermercados,-4.263566
 2026-10-01,etn.confianza_supermercados,0.396825
+2026-11-01,etn.confianza_supermercados,-4.761905
 2018-01-01,faena.ovinos,191728.000000
 2018-02-01,faena.ovinos,135418.000000
 2018-03-01,faena.ovinos,103169.000000

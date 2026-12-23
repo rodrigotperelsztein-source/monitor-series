@@ -1,16 +1,5 @@
-[petroleo]
-  intento 1 falló: 403 Client Error: Forbidden for url: https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls
-  intento 2 falló: 403 Client Error: Forbidden for url: https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls
-  intento 3 falló: 403 Client Error: Forbidden for url: https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls
-  ERROR de descarga: No pude descargar https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls: 403 Client Error: Forbidden for url: https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls
-  (tardó 45 s)
-[refinados]
-  intento 1 falló: 403 Client Error: Forbidden for url: https://www.eia.gov/dnav/pet/hist_xls/EER_EPMRU_PF4_Y35NY_DPGd.xls
-  intento 2 falló: 403 Client Error: Forbidden for url: https://www.eia.gov/dnav/pet/hist_xls/EER_EPMRU_PF4_Y35NY_DPGd.xls
-  intento 3 falló: 403 Client Error: Forbidden for url: https://www.eia.gov/dnav/pet/hist_xls/EER_EPMRU_PF4_Y35NY_DPGd.xls
-  ERROR de descarga: No pude descargar https://www.eia.gov/dnav/pet/hist_xls/EER_EPMRU_PF4_Y35NY_DPGd.xls: 403 Client Error: Forbidden for url: https://www.eia.gov/dnav/pet/hist_xls/EER_EPMRU_PF4_Y35NY_DPGd.xls
-  (tardó 45 s)
-[petroleo_mensual]
-  sin cambios en las series de base
-[refinados_mensual]
-  sin cambios en las series de base
+Publicaciones previstas hoy y todavía no descargadas: gini, turismo
+[gini]
+  actualizada: último período 2026-04 → 2026-07; valores revisados: 0
+[turismo]
+  actualizada: último período 2026-10 → 2026-11; valores revisados: 0

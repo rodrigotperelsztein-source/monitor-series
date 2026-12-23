@@ -5,7 +5,7 @@
   "pagina": "https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-13-55",
   "frecuencia": "M",
   "unidad": "Miles de personas",
-  "sha256": "df57cb3f0d1fd78701901da64d2c4b0976f55105598594e9a59442da3c26fd4a",
+  "sha256": "b18fd3ae7a99257a1e745de959ae19d55520bbed07098cce24864710038668b0",
   "columnas": {
     "emisivo_total": {
       "nombre": "Turistas residentes que viajaron al exterior",
@@ -48,8 +48,8 @@
       "unidad": "Miles de personas"
     }
   },
-  "descargado": "2026-11-27T21:04:12Z",
-  "ultimo_periodo": "2026-10",
-  "observaciones": 58,
-  "original_guardado": "data/raw/turismo/2026-11-27_be1da4da.zip"
+  "descargado": "2026-12-23T23:42:06Z",
+  "ultimo_periodo": "2026-11",
+  "observaciones": 59,
+  "original_guardado": "data/raw/turismo/2026-12-23_b18fd3ae.zip"
 }

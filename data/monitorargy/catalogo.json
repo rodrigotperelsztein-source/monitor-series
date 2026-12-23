@@ -1217,7 +1217,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos · BCRA",
-"ultimo_periodo": "2026-12-21",
+"ultimo_periodo": "2026-12-22",
 "frescura": "vigente"
 },
 {
@@ -1239,7 +1239,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos · BCRA",
-"ultimo_periodo": "2026-12-21",
+"ultimo_periodo": "2026-12-22",
 "frescura": "vigente"
 },
 {
@@ -1250,7 +1250,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-21",
+"ultimo_periodo": "2026-12-22",
 "frescura": "vigente"
 },
 {
@@ -1261,7 +1261,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos · BCRA",
-"ultimo_periodo": "2026-12-21",
+"ultimo_periodo": "2026-12-22",
 "frescura": "vigente"
 },
 {
@@ -11700,7 +11700,7 @@
 "unidad": "pb",
 "frecuencia": "D",
 "fuente": "JP Morgan (EMBI) vía ArgentinaDatos",
-"ultimo_periodo": "2026-12-21",
+"ultimo_periodo": "2026-12-22",
 "frescura": "vigente"
 },
 {
@@ -12305,7 +12305,7 @@
 "unidad": "ars",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-21",
+"ultimo_periodo": "2026-12-22",
 "frescura": "vigente"
 },
 {
@@ -12316,7 +12316,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-21",
+"ultimo_periodo": "2026-12-22",
 "frescura": "vigente"
 },
 {
@@ -12327,7 +12327,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-21",
+"ultimo_periodo": "2026-12-22",
 "frescura": "vigente"
 },
 {
@@ -12338,7 +12338,7 @@
 "unidad": "ars",
 "frecuencia": "D",
 "fuente": "BNA vía ArgentinaDatos",
-"ultimo_periodo": "2026-12-21",
+"ultimo_periodo": "2026-12-22",
 "frescura": "vigente"
 },
 {
@@ -12349,7 +12349,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "BNA vía ArgentinaDatos",
-"ultimo_periodo": "2026-12-21",
+"ultimo_periodo": "2026-12-22",
 "frescura": "vigente"
 },
 {
@@ -12360,7 +12360,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "BNA vía ArgentinaDatos",
-"ultimo_periodo": "2026-12-21",
+"ultimo_periodo": "2026-12-22",
 "frescura": "vigente"
 },
 {
@@ -12371,7 +12371,7 @@
 "unidad": "ars",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-21",
+"ultimo_periodo": "2026-12-22",
 "frescura": "vigente"
 },
 {
@@ -12382,7 +12382,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-21",
+"ultimo_periodo": "2026-12-22",
 "frescura": "vigente"
 },
 {
@@ -12393,7 +12393,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-21",
+"ultimo_periodo": "2026-12-22",
 "frescura": "vigente"
 },
 {
@@ -12404,7 +12404,7 @@
 "unidad": "ars",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-21",
+"ultimo_periodo": "2026-12-22",
 "frescura": "vigente"
 },
 {
@@ -12525,7 +12525,7 @@
 "unidad": "ars",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-21",
+"ultimo_periodo": "2026-12-22",
 "frescura": "vigente"
 },
 {
@@ -12536,7 +12536,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-21",
+"ultimo_periodo": "2026-12-22",
 "frescura": "vigente"
 },
 {
@@ -12547,7 +12547,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-21",
+"ultimo_periodo": "2026-12-22",
 "frescura": "vigente"
 },
 {

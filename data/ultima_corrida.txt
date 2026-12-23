@@ -26,12 +26,7 @@
 [adefa]
   sin cambios en el archivo
 [acero]
-  aviso: la página salió sin el enlace al PDF; se usa el de la última vez (https://www.acero.org.ar/wp-content/uploads/2026/12/Produccion-Siderurgica-Argentina-1960-2026-.pdf).
-  intento 1 falló: Respuesta demasiado chica (12134 bytes)
-  intento 2 falló: Respuesta demasiado chica (12179 bytes)
-  intento 3 falló: Respuesta demasiado chica (12137 bytes)
-  ERROR de descarga: No pude descargar https://www.acero.org.ar/wp-content/uploads/2026/12/Produccion-Siderurgica-Argentina-1960-2026-.pdf: Respuesta demasiado chica (12137 bytes)
-  (tardó 79 s)
+  sin cambios en el archivo
 [cemento]
   sin cambios en el archivo
 [construya]
@@ -102,10 +97,10 @@
   ERROR de descarga: No pude descargar https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/itcrm-serie.xlsx: HTTPSConnectionPool(host='www.bcra.gob.ar', port=443): Read timed out. (read timeout=60)
   (tardó 225 s)
 [bcra]
-  actualizada: último período 2026-12 → 2026-12-23; valores revisados: 127
-  (tardó 71 s)
+  archivo distinto pero mismos datos
+  (tardó 46 s)
 [imig]
-  actualizada: último período 2026-10 → 2026-11; valores revisados: 0
+  sin cambios en el archivo
 [recaudacion]
   archivo distinto pero mismos datos
 [deuda]
@@ -128,13 +123,13 @@
 Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión guardada.
   archivo distinto pero mismos datos
 [ventas_combustibles]
-  intento 1 falló: HTTPSConnectionPool(host='www.energia.gob.ar', port=443): Max retries exceeded with url: /contenidos/archivos/Reorganizacion/informacion_del_mercado/mercado_hidrocarburos/tablas_dinamicas/dowstream/individuales/TD_ventas_mercado.zip (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.energia.gob.ar', port=443) at 0x7fc06c512a20>, 'Connection to www.energia.gob.ar timed out. (connect timeout=60)'))
-  sin suerte con TD_ventas_mercado.zip: No pude descargar https://www.energia.gob.ar/contenidos/archivos/Reorganizacion/informacion_del_mercado/mercado_hidrocarburos/tablas_dinamicas/dowstream/individuales/TD_ventas_mercado.zip: HTTPSConnectionPool(host='www.energia.gob.ar', port=443): Max retries exceeded with url: /contenidos/archivos/Reorganizacion/informacion_del_mercado/mercado_hidrocarburos/tablas_dinamicas/dowstream/individuales/TD_ventas_mercado.zip (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.energia.gob.ar', port=443) at 0x7fc06c512a20>, 'Connection to www.energia.gob.ar timed out. (connect timeout=60)'))
+  intento 1 falló: HTTPSConnectionPool(host='www.energia.gob.ar', port=443): Max retries exceeded with url: /contenidos/archivos/Reorganizacion/informacion_del_mercado/mercado_hidrocarburos/tablas_dinamicas/dowstream/individuales/TD_ventas_mercado.zip (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.energia.gob.ar', port=443) at 0x7f1241d8acc0>, 'Connection to www.energia.gob.ar timed out. (connect timeout=60)'))
+  sin suerte con TD_ventas_mercado.zip: No pude descargar https://www.energia.gob.ar/contenidos/archivos/Reorganizacion/informacion_del_mercado/mercado_hidrocarburos/tablas_dinamicas/dowstream/individuales/TD_ventas_mercado.zip: HTTPSConnectionPool(host='www.energia.gob.ar', port=443): Max retries exceeded with url: /contenidos/archivos/Reorganizacion/informacion_del_mercado/mercado_hidrocarburos/tablas_dinamicas/dowstream/individuales/TD_ventas_mercado.zip (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.energia.gob.ar', port=443) at 0x7f1241d8acc0>, 'Connection to www.energia.gob.ar timed out. (connect timeout=60)'))
   sin suerte con td_ventas_mercado_4.zip: https://www.argentina.gob.ar/sites/default/files/td_ventas_mercado_4.zip: no existe (404)
   sin suerte con td_ventas_mercado_3.zip: https://www.argentina.gob.ar/sites/default/files/td_ventas_mercado_3.zip: no existe (404)
   sin suerte con td_ventas_mercado_2.zip: https://www.argentina.gob.ar/sites/default/files/td_ventas_mercado_2.zip: no existe (404)
   archivo distinto pero mismos datos
-  (tardó 80 s)
+  (tardó 86 s)
 [produccion_gas]
   sin cambios en el archivo
 [gas_entregado]
@@ -166,7 +161,7 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
   intento 2 falló: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)
   intento 3 falló: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)
   ERROR de descarga: No pude descargar https://api.nasdaq.com/api/quote/YPF/historical?assetclass=stocks&fromdate=2016-01-01&todate=2026-12-23&limit=9999: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)
-  (tardó 225 s)
+  (tardó 226 s)
 [cammesa_balance]
   sin cambios en el archivo
 [cammesa_diaria]
@@ -174,7 +169,7 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [cammesa_gu_actividad]
   sin cambios en el archivo
 [sube]
-  sin cambios en el archivo
+  actualizada: último período 2026-12 → 2026-12-21; valores revisados: 0
 [turismo]
   archivo distinto pero mismos datos
 [accesos_internet]
@@ -184,19 +179,15 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [estimaciones_provinciales]
   sin cambios en el archivo
 [camiones_puertos]
-  aviso: la página se titula 2026-10 pero sus filas son de 2026-12; se usa 2026-12.
-  aviso: 4 días sin dato en la fuente: ['2024-08-31', '2025-02-28', '2025-12-31', '2026-11-29']
-  aviso: en 1 días la suma por zonas no da el total: ['2026-10-27']
-  aviso: en 1 días la suma por productos no da el total: ['2024-09-26']
-  actualizada: último período 2026-12 → 2026-12-22; valores revisados: 0
+  sin cambios en el archivo
 [leche]
   sin cambios en el archivo
 [faena]
   sin cambios en el archivo
 [clima_amba]
-  actualizada: último período 2026-12 → 2026-12-16; valores revisados: 0
+  archivo distinto pero mismos datos
 [clima_amba_pronostico]
-  actualizada: último período 2027-01 → 2027-01-07; valores revisados: 345
+  actualizada: último período 2027-01 → 2027-01-07; valores revisados: 372
 [emae_letras_desest]
   sin cambios en las series de base
 [ipi_minero_desest]
@@ -216,9 +207,9 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [remuneraciones_provincias_real_desest]
   sin cambios en las series de base
 [bcra_mensual]
-  recalculada: último período 2026-11 → 2026-11
+  sin cambios en las series de base
 [bcra_real]
-  recalculada: último período 2026-11 → 2026-11
+  sin cambios en las series de base
 [recaudacion_real]
   sin cambios en las series de base
 [ventas_combustibles_desest]
@@ -232,13 +223,13 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [cammesa_gu_actividad_mensual]
   sin cambios en las series de base
 [sube_mensual]
-  sin cambios en las series de base
+  recalculada: último período 2026-11 → 2026-11
 [sube_desest]
   sin cambios en las series de base
 [camiones_puertos_mensual]
-  recalculada: último período 2026-11 → 2026-11
+  sin cambios en las series de base
 [clima_amba_mensual]
-  recalculada: último período 2026-11 → 2026-11
+  sin cambios en las series de base
 [control de atrasos]
   aviso: cammesa_diaria no tiene datos nuevos hace 12 días (lo habitual es que no pasen más de 10). Conviene revisar la fuente.
   aviso: cammesa_gu_actividad no tiene datos nuevos hace 12 días (lo habitual es que no pasen más de 10). Conviene revisar la fuente.

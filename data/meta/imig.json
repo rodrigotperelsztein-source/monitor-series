@@ -5,7 +5,7 @@
   "pagina": "https://www.argentina.gob.ar/economia/sechacienda/infoestadistica",
   "frecuencia": "M",
   "unidad": "Millones de $",
-  "sha256": "0af87290b21601fcd11fc586d5ce0463cc5ab4d64e8746e0a38d1357d2237c88",
+  "sha256": "2beae8ac7f9d56740f8ca19cb81bbae8b5a2d52fff9ed282106e185661782842",
   "columnas": {
     "ingresos_totales": {
       "nombre": "Ingresos totales",
@@ -118,8 +118,8 @@
       "unidad": "Millones de $"
     }
   },
-  "descargado": "2026-11-20T07:48:18Z",
-  "ultimo_periodo": "2026-10",
-  "observaciones": 130,
-  "original_guardado": "data/raw/imig/2026-11-20_0af87290.csv"
+  "descargado": "2026-12-23T06:36:59Z",
+  "ultimo_periodo": "2026-11",
+  "observaciones": 131,
+  "original_guardado": "data/raw/imig/2026-12-23_2beae8ac.csv"
 }

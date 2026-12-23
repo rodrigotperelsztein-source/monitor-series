@@ -73,7 +73,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-17",
+"ultimo_periodo": "2026-12-18",
 "frescura": "vigente"
 },
 {
@@ -117,8 +117,470 @@
 "unidad": "musd",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
+},
+{
+"id": "bcam_bienes",
+"nombre": "Bienes (balance cambiario), saldo",
+"descripcion": "Bienes (balance cambiario), saldo, en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_cuenta_corriente",
+"nombre": "Cuenta corriente cambiaria, saldo",
+"descripcion": "Cuenta corriente cambiaria, saldo, en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_cuenta_financiera",
+"nombre": "Cuenta financiera cambiaria, saldo",
+"descripcion": "Cuenta financiera cambiaria, saldo, en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_fae_financiero",
+"nombre": "Formación de activos externos del sector financiero (PGC)",
+"descripcion": "Formación de activos externos del sector financiero (PGC), en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_fae_privado",
+"nombre": "Formación de activos externos del sector privado no financiero, saldo",
+"descripcion": "Formación de activos externos del sector privado no financiero, saldo, en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_fae_privado_compras",
+"nombre": "Compra de billetes y divisas del sector privado no financiero",
+"descripcion": "Compra de billetes y divisas del sector privado no financiero, en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_fae_privado_ventas",
+"nombre": "Venta de billetes y divisas del sector privado no financiero",
+"descripcion": "Venta de billetes y divisas del sector privado no financiero, en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_fae_publico",
+"nombre": "Formación de activos externos del sector público",
+"descripcion": "Formación de activos externos del sector público, en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_fmi",
+"nombre": "Operaciones con el FMI, saldo",
+"descripcion": "Operaciones con el FMI, saldo, en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_fmi_desembolsos",
+"nombre": "Desembolsos del FMI",
+"descripcion": "Desembolsos del FMI, en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_fmi_pagos",
+"nombre": "Pagos de capital al FMI",
+"descripcion": "Pagos de capital al FMI, en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_ingreso_primario",
+"nombre": "Ingreso primario (balance cambiario), saldo",
+"descripcion": "Ingreso primario (balance cambiario), saldo, en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_intereses",
+"nombre": "Intereses (balance cambiario), saldo",
+"descripcion": "Intereses (balance cambiario), saldo, en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_intereses_egresos",
+"nombre": "Intereses, egresos (balance cambiario)",
+"descripcion": "Intereses, egresos (balance cambiario), en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_intereses_fmi",
+"nombre": "Pagos de intereses al FMI",
+"descripcion": "Pagos de intereses al FMI, en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_intereses_gobierno",
+"nombre": "Otros pagos de intereses del Gobierno Nacional",
+"descripcion": "Otros pagos de intereses del Gobierno Nacional, en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_intereses_ingresos",
+"nombre": "Intereses, ingresos (balance cambiario)",
+"descripcion": "Intereses, ingresos (balance cambiario), en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_intereses_organismos",
+"nombre": "Pagos de intereses a otros organismos internacionales",
+"descripcion": "Pagos de intereses a otros organismos internacionales, en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_intereses_otros",
+"nombre": "Otros pagos de intereses (balance cambiario)",
+"descripcion": "Otros pagos de intereses (balance cambiario), en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_inversion_directa",
+"nombre": "Inversión directa de no residentes (balance cambiario), saldo",
+"descripcion": "Inversión directa de no residentes (balance cambiario), saldo, en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_inversion_directa_egresos",
+"nombre": "Inversión directa de no residentes, egresos (balance cambiario)",
+"descripcion": "Inversión directa de no residentes, egresos (balance cambiario), en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_inversion_directa_ingresos",
+"nombre": "Inversión directa de no residentes, ingresos (balance cambiario)",
+"descripcion": "Inversión directa de no residentes, ingresos (balance cambiario), en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_inversion_portafolio",
+"nombre": "Inversión de portafolio de no residentes (balance cambiario), saldo",
+"descripcion": "Inversión de portafolio de no residentes (balance cambiario), saldo, en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_organismos",
+"nombre": "Préstamos de otros organismos internacionales y bilaterales, saldo",
+"descripcion": "Préstamos de otros organismos internacionales y bilaterales, saldo, en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_organismos_egresos",
+"nombre": "Préstamos de otros organismos internacionales y bilaterales, pagos",
+"descripcion": "Préstamos de otros organismos internacionales y bilaterales, pagos, en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_organismos_ingresos",
+"nombre": "Préstamos de otros organismos internacionales y bilaterales, desembolsos",
+"descripcion": "Préstamos de otros organismos internacionales y bilaterales, desembolsos, en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_otros_movimientos",
+"nombre": "Otros movimientos netos (balance cambiario)",
+"descripcion": "Otros movimientos netos (balance cambiario), en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_pagos_impo",
+"nombre": "Pagos por importaciones de bienes (balance cambiario)",
+"descripcion": "Pagos por importaciones de bienes (balance cambiario), en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_prestamos",
+"nombre": "Préstamos financieros y líneas de crédito (balance cambiario), saldo",
+"descripcion": "Préstamos financieros y líneas de crédito (balance cambiario), saldo, en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_prestamos_egresos",
+"nombre": "Préstamos financieros y líneas de crédito, egresos (balance cambiario)",
+"descripcion": "Préstamos financieros y líneas de crédito, egresos (balance cambiario), en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_prestamos_ingresos",
+"nombre": "Préstamos financieros y líneas de crédito, ingresos (balance cambiario)",
+"descripcion": "Préstamos financieros y líneas de crédito, ingresos (balance cambiario), en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_reservas_contable",
+"nombre": "Variación contable de reservas internacionales del BCRA",
+"descripcion": "Variación contable de reservas internacionales del BCRA, en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_reservas_transacciones",
+"nombre": "Variación de reservas internacionales por transacciones",
+"descripcion": "Variación de reservas internacionales por transacciones, en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_reservas_valuacion",
+"nombre": "Ajuste de reservas por tipo de pase y valuación",
+"descripcion": "Ajuste de reservas por tipo de pase y valuación, en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_sector_publico_otras",
+"nombre": "Otras operaciones del sector público nacional, saldo",
+"descripcion": "Otras operaciones del sector público nacional, saldo, en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_servicios",
+"nombre": "Servicios (balance cambiario), saldo",
+"descripcion": "Servicios (balance cambiario), saldo, en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_servicios_egresos",
+"nombre": "Servicios, egresos (balance cambiario)",
+"descripcion": "Servicios, egresos (balance cambiario), en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_tarjetas_exterior",
+"nombre": "Pago en moneda extranjera de saldos de tarjetas usadas en el exterior",
+"descripcion": "Pago en moneda extranjera de saldos de tarjetas usadas en el exterior, en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_titulos_valores",
+"nombre": "Compra-venta de títulos valores (balance cambiario), saldo",
+"descripcion": "Compra-venta de títulos valores (balance cambiario), saldo, en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_utilidades",
+"nombre": "Utilidades, dividendos y otras rentas (balance cambiario), saldo",
+"descripcion": "Utilidades, dividendos y otras rentas (balance cambiario), saldo, en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_utilidades_egresos",
+"nombre": "Utilidades, dividendos y otras rentas, egresos (balance cambiario)",
+"descripcion": "Utilidades, dividendos y otras rentas, egresos (balance cambiario), en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
+},
+{
+"id": "bcam_utilidades_ingresos",
+"nombre": "Utilidades, dividendos y otras rentas, ingresos (balance cambiario)",
+"descripcion": "Utilidades, dividendos y otras rentas, ingresos (balance cambiario), en millones de USD. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-09-01",
+"frescura": "demorado"
 },
 {
 "id": "bcra_bal_activo_total",
@@ -326,7 +788,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA — Informe monetario diario",
-"ultimo_periodo": "2026-12-18",
+"ultimo_periodo": "2026-12-21",
 "frescura": "vigente"
 },
 {
@@ -348,7 +810,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA — Informe monetario diario",
-"ultimo_periodo": "2026-12-18",
+"ultimo_periodo": "2026-12-21",
 "frescura": "vigente"
 },
 {
@@ -359,7 +821,7 @@
 "unidad": "musd",
 "frecuencia": "D",
 "fuente": "BCRA — Informe monetario diario",
-"ultimo_periodo": "2026-12-18",
+"ultimo_periodo": "2026-12-21",
 "frescura": "vigente"
 },
 {
@@ -403,7 +865,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA — Informe monetario diario",
-"ultimo_periodo": "2026-12-18",
+"ultimo_periodo": "2026-12-21",
 "frescura": "vigente"
 },
 {
@@ -414,7 +876,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA — Informe monetario diario",
-"ultimo_periodo": "2026-12-18",
+"ultimo_periodo": "2026-12-21",
 "frescura": "vigente"
 },
 {
@@ -425,7 +887,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-18",
+"ultimo_periodo": "2026-12-21",
 "frescura": "vigente"
 },
 {
@@ -436,7 +898,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-17",
+"ultimo_periodo": "2026-12-18",
 "frescura": "vigente"
 },
 {
@@ -447,7 +909,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-17",
+"ultimo_periodo": "2026-12-18",
 "frescura": "vigente"
 },
 {
@@ -469,7 +931,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-17",
+"ultimo_periodo": "2026-12-18",
 "frescura": "vigente"
 },
 {
@@ -491,7 +953,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -502,7 +964,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -513,7 +975,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -524,7 +986,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -535,7 +997,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -546,7 +1008,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -557,7 +1019,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -568,7 +1030,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -579,7 +1041,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -590,7 +1052,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -601,7 +1063,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -612,7 +1074,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -623,7 +1085,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -634,7 +1096,7 @@
 "unidad": "musd",
 "frecuencia": "Q",
 "fuente": "INDEC — Balanza de pagos",
-"ultimo_periodo": "2026-04-01",
+"ultimo_periodo": "2026-07-01",
 "frescura": "vigente"
 },
 {
@@ -645,7 +1107,7 @@
 "unidad": "musd",
 "frecuencia": "Q",
 "fuente": "INDEC — Balanza de pagos",
-"ultimo_periodo": "2026-04-01",
+"ultimo_periodo": "2026-07-01",
 "frescura": "vigente"
 },
 {
@@ -656,7 +1118,7 @@
 "unidad": "musd",
 "frecuencia": "Q",
 "fuente": "INDEC — Balanza de pagos",
-"ultimo_periodo": "2026-04-01",
+"ultimo_periodo": "2026-07-01",
 "frescura": "vigente"
 },
 {
@@ -667,7 +1129,7 @@
 "unidad": "musd",
 "frecuencia": "Q",
 "fuente": "INDEC — Balanza de pagos",
-"ultimo_periodo": "2026-04-01",
+"ultimo_periodo": "2026-07-01",
 "frescura": "vigente"
 },
 {
@@ -678,7 +1140,7 @@
 "unidad": "musd",
 "frecuencia": "Q",
 "fuente": "INDEC — Balanza de pagos",
-"ultimo_periodo": "2026-04-01",
+"ultimo_periodo": "2026-07-01",
 "frescura": "vigente"
 },
 {
@@ -689,7 +1151,7 @@
 "unidad": "musd",
 "frecuencia": "Q",
 "fuente": "INDEC — Balanza de pagos",
-"ultimo_periodo": "2026-04-01",
+"ultimo_periodo": "2026-07-01",
 "frescura": "vigente"
 },
 {
@@ -700,7 +1162,7 @@
 "unidad": "musd",
 "frecuencia": "Q",
 "fuente": "INDEC — Balanza de pagos",
-"ultimo_periodo": "2026-04-01",
+"ultimo_periodo": "2026-07-01",
 "frescura": "vigente"
 },
 {
@@ -711,7 +1173,7 @@
 "unidad": "musd",
 "frecuencia": "Q",
 "fuente": "INDEC — Balanza de pagos",
-"ultimo_periodo": "2026-04-01",
+"ultimo_periodo": "2026-07-01",
 "frescura": "vigente"
 },
 {
@@ -722,7 +1184,7 @@
 "unidad": "musd",
 "frecuencia": "Q",
 "fuente": "INDEC — Balanza de pagos",
-"ultimo_periodo": "2026-04-01",
+"ultimo_periodo": "2026-07-01",
 "frescura": "vigente"
 },
 {
@@ -733,7 +1195,7 @@
 "unidad": "musd",
 "frecuencia": "Q",
 "fuente": "INDEC — Balanza de pagos",
-"ultimo_periodo": "2026-04-01",
+"ultimo_periodo": "2026-07-01",
 "frescura": "vigente"
 },
 {
@@ -744,7 +1206,7 @@
 "unidad": "musd",
 "frecuencia": "Q",
 "fuente": "INDEC — Balanza de pagos",
-"ultimo_periodo": "2026-04-01",
+"ultimo_periodo": "2026-07-01",
 "frescura": "vigente"
 },
 {
@@ -1107,7 +1569,7 @@
 "unidad": "indice",
 "frecuencia": "M",
 "fuente": "Universidad Torcuato Di Tella — CIF",
-"ultimo_periodo": "2026-11-01",
+"ultimo_periodo": "2026-12-01",
 "frescura": "vigente"
 },
 {
@@ -1118,7 +1580,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Universidad Torcuato Di Tella",
-"ultimo_periodo": "2026-11-01",
+"ultimo_periodo": "2026-12-01",
 "frescura": "vigente"
 },
 {
@@ -1151,7 +1613,7 @@
 "unidad": "tasa",
 "frecuencia": "M",
 "fuente": "INDEC — Encuesta de tendencia de negocios. Industria manufacturera",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -1162,7 +1624,7 @@
 "unidad": "tasa",
 "frecuencia": "M",
 "fuente": "INDEC — Encuesta de tendencia de negocios. Supermercados y autoservicios mayoristas",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -1294,7 +1756,7 @@
 "unidad": "musd",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -1448,7 +1910,7 @@
 "unidad": "musd",
 "frecuencia": "Q",
 "fuente": "INDEC — Balanza de pagos",
-"ultimo_periodo": "2026-04-01",
+"ultimo_periodo": "2026-07-01",
 "frescura": "vigente"
 },
 {
@@ -1459,7 +1921,7 @@
 "unidad": "musd",
 "frecuencia": "Q",
 "fuente": "INDEC — Balanza de pagos",
-"ultimo_periodo": "2026-04-01",
+"ultimo_periodo": "2026-07-01",
 "frescura": "vigente"
 },
 {
@@ -1470,7 +1932,7 @@
 "unidad": "pct",
 "frecuencia": "Q",
 "fuente": "INDEC y BCRA",
-"ultimo_periodo": "2026-04-01",
+"ultimo_periodo": "2026-07-01",
 "frescura": "vigente"
 },
 {
@@ -1525,7 +1987,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -1536,7 +1998,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -1547,7 +2009,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -1569,7 +2031,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -1591,7 +2053,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -1602,7 +2064,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -1877,7 +2339,7 @@
 "unidad": "musd",
 "frecuencia": "Q",
 "fuente": "INDEC — Balanza de pagos",
-"ultimo_periodo": "2026-04-01",
+"ultimo_periodo": "2026-07-01",
 "frescura": "vigente"
 },
 {
@@ -1888,7 +2350,7 @@
 "unidad": "pct",
 "frecuencia": "Q",
 "fuente": "INDEC — Balanza de pagos",
-"ultimo_periodo": "2026-04-01",
+"ultimo_periodo": "2026-07-01",
 "frescura": "vigente"
 },
 {
@@ -1899,7 +2361,7 @@
 "unidad": "tasa",
 "frecuencia": "Q",
 "fuente": "INDEC y BCRA",
-"ultimo_periodo": "2026-04-01",
+"ultimo_periodo": "2026-07-01",
 "frescura": "vigente"
 },
 {
@@ -2856,7 +3318,7 @@
 "unidad": "miles",
 "frecuencia": "M",
 "fuente": "Colegio de Escribanos de la Ciudad de Buenos Aires",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -2867,7 +3329,7 @@
 "unidad": "miles",
 "frecuencia": "M",
 "fuente": "Colegio de Escribanos de la Ciudad de Buenos Aires · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -2878,7 +3340,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Colegio de Escribanos de la Ciudad de Buenos Aires · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -2889,7 +3351,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "Colegio de Escribanos de la Ciudad de Buenos Aires",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -2944,7 +3406,7 @@
 "unidad": "tasa",
 "frecuencia": "M",
 "fuente": "INDEC — Encuesta de tendencia de negocios. Industria manufacturera",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -2955,7 +3417,7 @@
 "unidad": "tasa",
 "frecuencia": "M",
 "fuente": "INDEC — Encuesta de tendencia de negocios. Supermercados y autoservicios mayoristas",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -6354,7 +6816,7 @@
 "unidad": "indice",
 "frecuencia": "D",
 "fuente": "BCRA — Índice de tipo de cambio real multilateral",
-"ultimo_periodo": "2026-12-18",
+"ultimo_periodo": "2026-12-22",
 "frescura": "vigente"
 },
 {
@@ -6365,7 +6827,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "BCRA — Índice de tipo de cambio real multilateral",
-"ultimo_periodo": "2026-12-18",
+"ultimo_periodo": "2026-12-22",
 "frescura": "vigente"
 },
 {
@@ -6376,7 +6838,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "BCRA — Índice de tipo de cambio real multilateral",
-"ultimo_periodo": "2026-12-18",
+"ultimo_periodo": "2026-12-22",
 "frescura": "vigente"
 },
 {
@@ -6387,7 +6849,7 @@
 "unidad": "indice",
 "frecuencia": "D",
 "fuente": "BCRA — Índice de tipo de cambio real multilateral",
-"ultimo_periodo": "2026-12-18",
+"ultimo_periodo": "2026-12-22",
 "frescura": "vigente"
 },
 {
@@ -6398,7 +6860,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "BCRA — Índice de tipo de cambio real multilateral",
-"ultimo_periodo": "2026-12-18",
+"ultimo_periodo": "2026-12-22",
 "frescura": "vigente"
 },
 {
@@ -6497,7 +6959,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -6541,7 +7003,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -6585,7 +7047,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -6607,7 +7069,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -6894,6 +7356,864 @@
 "frecuencia": "M",
 "fuente": "ADIMRA — Estudios Económicos",
 "ultimo_periodo": "2026-11-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_atesoramiento",
+"nombre": "Compra-venta de billetes y divisas sin fines específicos (MLC), saldo",
+"descripcion": "Compra-venta de billetes y divisas sin fines específicos (MLC), saldo, en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_atesoramiento_compras",
+"nombre": "Compra de billetes y divisas sin fines específicos (MLC)",
+"descripcion": "Compra de billetes y divisas sin fines específicos (MLC), en millones de USD (en positivo). Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_atesoramiento_compras_billetes",
+"nombre": "Compra de billetes sin fines específicos (MLC)",
+"descripcion": "Compra de billetes sin fines específicos (MLC), en millones de USD (en positivo). Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_atesoramiento_compras_otras",
+"nombre": "Compra de divisas para otras inversiones en el exterior (MLC)",
+"descripcion": "Compra de divisas para otras inversiones en el exterior (MLC), en millones de USD (en positivo). Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_atesoramiento_ventas",
+"nombre": "Venta de billetes y divisas sin fines específicos (MLC)",
+"descripcion": "Venta de billetes y divisas sin fines específicos (MLC), en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_atesoramiento_ventas_billetes",
+"nombre": "Venta de billetes sin fines específicos (MLC)",
+"descripcion": "Venta de billetes sin fines específicos (MLC), en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_atesoramiento_ventas_divisas",
+"nombre": "Venta de divisas sin fines específicos (MLC)",
+"descripcion": "Venta de divisas sin fines específicos (MLC), en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_bienes",
+"nombre": "Bienes (MLC), saldo",
+"descripcion": "Bienes (MLC), saldo, en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_canje",
+"nombre": "Operaciones de canje por transferencias con el exterior (MLC), saldo",
+"descripcion": "Operaciones de canje por transferencias con el exterior (MLC), saldo, en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_cobros_bienes_otros",
+"nombre": "Otros ingresos por bienes (MLC)",
+"descripcion": "Otros ingresos por bienes (MLC), en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_cobros_expo_anticipados",
+"nombre": "Cobros anticipados de exportaciones (MLC)",
+"descripcion": "Cobros anticipados de exportaciones (MLC), en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_cobros_expo_contado",
+"nombre": "Cobros de exportaciones al contado (MLC)",
+"descripcion": "Cobros de exportaciones al contado (MLC), en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_cobros_expo_financiacion_local",
+"nombre": "Financiaciones locales de exportaciones (MLC)",
+"descripcion": "Financiaciones locales de exportaciones (MLC), en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_cobros_expo_prefinanciacion",
+"nombre": "Prefinanciaciones de exportaciones del exterior (MLC)",
+"descripcion": "Prefinanciaciones de exportaciones del exterior (MLC), en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_cuenta_capital",
+"nombre": "Cuenta capital (MLC), saldo",
+"descripcion": "Cuenta capital (MLC), saldo, en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_cuenta_capital_egresos",
+"nombre": "Cuenta capital, egresos (MLC)",
+"descripcion": "Cuenta capital, egresos (MLC), en millones de USD (en positivo). Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_cuenta_capital_ingresos",
+"nombre": "Cuenta capital, ingresos (MLC)",
+"descripcion": "Cuenta capital, ingresos (MLC), en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_cuenta_corriente",
+"nombre": "Cuenta corriente (MLC), saldo",
+"descripcion": "Cuenta corriente (MLC), saldo, en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_cuenta_financiera",
+"nombre": "Cuenta financiera (MLC), saldo",
+"descripcion": "Cuenta financiera (MLC), saldo, en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_cuenta_financiera_otros",
+"nombre": "Otros movimientos de la cuenta financiera (MLC), saldo",
+"descripcion": "Otros movimientos de la cuenta financiera (MLC), saldo, en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_financiaciones_locales_egresos",
+"nombre": "Financiaciones locales, egresos (MLC)",
+"descripcion": "Financiaciones locales, egresos (MLC), en millones de USD (en positivo). Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_financiaciones_locales_ingresos",
+"nombre": "Financiaciones locales, ingresos (MLC)",
+"descripcion": "Financiaciones locales, ingresos (MLC), en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_ingreso_primario",
+"nombre": "Ingreso primario (MLC), saldo",
+"descripcion": "Ingreso primario (MLC), saldo, en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_ingreso_primario_egresos",
+"nombre": "Ingreso primario, egresos (MLC)",
+"descripcion": "Ingreso primario, egresos (MLC), en millones de USD (en positivo). Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_ingreso_primario_ingresos",
+"nombre": "Ingreso primario, ingresos (MLC)",
+"descripcion": "Ingreso primario, ingresos (MLC), en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_ingreso_secundario",
+"nombre": "Ingreso secundario (MLC), saldo",
+"descripcion": "Ingreso secundario (MLC), saldo, en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_ingreso_secundario_egresos",
+"nombre": "Ingreso secundario, egresos (MLC)",
+"descripcion": "Ingreso secundario, egresos (MLC), en millones de USD (en positivo). Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_ingreso_secundario_ingresos",
+"nombre": "Ingreso secundario, ingresos (MLC)",
+"descripcion": "Ingreso secundario, ingresos (MLC), en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_intereses_egresos",
+"nombre": "Intereses, egresos (MLC)",
+"descripcion": "Intereses, egresos (MLC), en millones de USD (en positivo). Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_intereses_ingresos",
+"nombre": "Intereses, ingresos (MLC)",
+"descripcion": "Intereses, ingresos (MLC), en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_inversion_directa_egresos",
+"nombre": "Inversión directa de no residentes, egresos (MLC)",
+"descripcion": "Inversión directa de no residentes, egresos (MLC), en millones de USD (en positivo). Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_inversion_directa_ingresos",
+"nombre": "Inversión directa de no residentes, ingresos (MLC)",
+"descripcion": "Inversión directa de no residentes, ingresos (MLC), en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_inversion_directa_residentes",
+"nombre": "Compra de divisas para inversión directa de residentes en el exterior (MLC)",
+"descripcion": "Compra de divisas para inversión directa de residentes en el exterior (MLC), en millones de USD (en positivo). Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_inversion_inmuebles_egresos",
+"nombre": "Inversión de no residentes en inmuebles, egresos (MLC)",
+"descripcion": "Inversión de no residentes en inmuebles, egresos (MLC), en millones de USD (en positivo). Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_inversion_inmuebles_ingresos",
+"nombre": "Inversión de no residentes en inmuebles, ingresos (MLC)",
+"descripcion": "Inversión de no residentes en inmuebles, ingresos (MLC), en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_inversion_no_residentes",
+"nombre": "Inversión directa y de portafolio de no residentes (MLC), saldo",
+"descripcion": "Inversión directa y de portafolio de no residentes (MLC), saldo, en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_inversion_no_residentes_egresos",
+"nombre": "Inversión de no residentes, egresos (MLC)",
+"descripcion": "Inversión de no residentes, egresos (MLC), en millones de USD (en positivo). Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_inversion_no_residentes_ingresos",
+"nombre": "Inversión de no residentes, ingresos (MLC)",
+"descripcion": "Inversión de no residentes, ingresos (MLC), en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_inversion_portafolio_egresos",
+"nombre": "Inversión de portafolio de no residentes, egresos (MLC)",
+"descripcion": "Inversión de portafolio de no residentes, egresos (MLC), en millones de USD (en positivo). Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_inversion_portafolio_ingresos",
+"nombre": "Inversión de portafolio de no residentes, ingresos (MLC)",
+"descripcion": "Inversión de portafolio de no residentes, ingresos (MLC), en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_lineas_credito_egresos",
+"nombre": "Líneas de crédito, egresos (MLC)",
+"descripcion": "Líneas de crédito, egresos (MLC), en millones de USD (en positivo). Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_lineas_credito_ingresos",
+"nombre": "Líneas de crédito, ingresos (MLC)",
+"descripcion": "Líneas de crédito, ingresos (MLC), en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_otras_rentas_egresos",
+"nombre": "Otras rentas, egresos (MLC)",
+"descripcion": "Otras rentas, egresos (MLC), en millones de USD (en positivo). Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_otras_rentas_ingresos",
+"nombre": "Otras rentas, ingresos (MLC)",
+"descripcion": "Otras rentas, ingresos (MLC), en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_pagos_impo_anticipados",
+"nombre": "Pagos anticipados de importaciones (MLC)",
+"descripcion": "Pagos anticipados de importaciones (MLC), en millones de USD (en positivo). Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_pagos_impo_diferidos",
+"nombre": "Pagos diferidos de importaciones y otros egresos por bienes (MLC)",
+"descripcion": "Pagos diferidos de importaciones y otros egresos por bienes (MLC), en millones de USD (en positivo). Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_pagos_impo_vista",
+"nombre": "Pagos a la vista de importaciones (MLC)",
+"descripcion": "Pagos a la vista de importaciones (MLC), en millones de USD (en positivo). Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_prestamos",
+"nombre": "Préstamos financieros, títulos de deuda y líneas de crédito (MLC), saldo",
+"descripcion": "Préstamos financieros, títulos de deuda y líneas de crédito (MLC), saldo, en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_prestamos_egresos",
+"nombre": "Préstamos, títulos de deuda y líneas de crédito, egresos (MLC)",
+"descripcion": "Préstamos, títulos de deuda y líneas de crédito, egresos (MLC), en millones de USD (en positivo). Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_prestamos_exterior_egresos",
+"nombre": "Otros préstamos del exterior y títulos de deuda, egresos (MLC)",
+"descripcion": "Otros préstamos del exterior y títulos de deuda, egresos (MLC), en millones de USD (en positivo). Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_prestamos_exterior_ingresos",
+"nombre": "Otros préstamos del exterior y títulos de deuda, ingresos (MLC)",
+"descripcion": "Otros préstamos del exterior y títulos de deuda, ingresos (MLC), en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_prestamos_ingresos",
+"nombre": "Préstamos, títulos de deuda y líneas de crédito, ingresos (MLC)",
+"descripcion": "Préstamos, títulos de deuda y líneas de crédito, ingresos (MLC), en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_prestamos_organismos_egresos",
+"nombre": "Préstamos de organismos internacionales y agencias oficiales, egresos (MLC)",
+"descripcion": "Préstamos de organismos internacionales y agencias oficiales, egresos (MLC), en millones de USD (en positivo). Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_prestamos_organismos_ingresos",
+"nombre": "Préstamos de organismos internacionales y agencias oficiales, ingresos (MLC)",
+"descripcion": "Préstamos de organismos internacionales y agencias oficiales, ingresos (MLC), en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_servicios",
+"nombre": "Servicios (MLC), saldo",
+"descripcion": "Servicios (MLC), saldo, en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_servicios_egresos",
+"nombre": "Servicios, egresos (MLC)",
+"descripcion": "Servicios, egresos (MLC), en millones de USD (en positivo). Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_servicios_egresos_comunicaciones",
+"nombre": "Servicios, egresos por comunicaciones (MLC)",
+"descripcion": "Servicios, egresos por comunicaciones (MLC), en millones de USD (en positivo). Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_servicios_egresos_empresariales",
+"nombre": "Servicios, egresos empresariales, profesionales y técnicos (MLC)",
+"descripcion": "Servicios, egresos empresariales, profesionales y técnicos (MLC), en millones de USD (en positivo). Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_servicios_egresos_fletes",
+"nombre": "Servicios, egresos por fletes (MLC)",
+"descripcion": "Servicios, egresos por fletes (MLC), en millones de USD (en positivo). Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_servicios_egresos_informatica",
+"nombre": "Servicios, egresos por información e informática (MLC)",
+"descripcion": "Servicios, egresos por información e informática (MLC), en millones de USD (en positivo). Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_servicios_egresos_otros",
+"nombre": "Servicios, otros egresos (MLC)",
+"descripcion": "Servicios, otros egresos (MLC), en millones de USD (en positivo). Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_servicios_egresos_pasajes",
+"nombre": "Servicios, egresos por transporte de pasajeros (MLC)",
+"descripcion": "Servicios, egresos por transporte de pasajeros (MLC), en millones de USD (en positivo). Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_servicios_egresos_propiedad_intelectual",
+"nombre": "Servicios, egresos por propiedad intelectual (MLC)",
+"descripcion": "Servicios, egresos por propiedad intelectual (MLC), en millones de USD (en positivo). Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_servicios_egresos_seguros",
+"nombre": "Servicios, egresos por seguros y siniestros (MLC)",
+"descripcion": "Servicios, egresos por seguros y siniestros (MLC), en millones de USD (en positivo). Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_servicios_egresos_viajes",
+"nombre": "Servicios, egresos por viajes y otros pagos con tarjeta (MLC)",
+"descripcion": "Servicios, egresos por viajes y otros pagos con tarjeta (MLC), en millones de USD (en positivo). Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_servicios_ingresos",
+"nombre": "Servicios, ingresos (MLC)",
+"descripcion": "Servicios, ingresos (MLC), en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_servicios_ingresos_comunicaciones",
+"nombre": "Servicios, ingresos por comunicaciones (MLC)",
+"descripcion": "Servicios, ingresos por comunicaciones (MLC), en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_servicios_ingresos_empresariales",
+"nombre": "Servicios, ingresos empresariales, profesionales y técnicos (MLC)",
+"descripcion": "Servicios, ingresos empresariales, profesionales y técnicos (MLC), en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_servicios_ingresos_fletes",
+"nombre": "Servicios, ingresos por fletes (MLC)",
+"descripcion": "Servicios, ingresos por fletes (MLC), en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_servicios_ingresos_informatica",
+"nombre": "Servicios, ingresos por información e informática (MLC)",
+"descripcion": "Servicios, ingresos por información e informática (MLC), en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_servicios_ingresos_otros",
+"nombre": "Servicios, otros ingresos (MLC)",
+"descripcion": "Servicios, otros ingresos (MLC), en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_servicios_ingresos_pasajes",
+"nombre": "Servicios, ingresos por transporte de pasajeros (MLC)",
+"descripcion": "Servicios, ingresos por transporte de pasajeros (MLC), en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_servicios_ingresos_propiedad_intelectual",
+"nombre": "Servicios, ingresos por propiedad intelectual (MLC)",
+"descripcion": "Servicios, ingresos por propiedad intelectual (MLC), en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_servicios_ingresos_seguros",
+"nombre": "Servicios, ingresos por seguros y siniestros (MLC)",
+"descripcion": "Servicios, ingresos por seguros y siniestros (MLC), en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_servicios_ingresos_viajes",
+"nombre": "Servicios, ingresos por viajes y otros pagos con tarjeta (MLC)",
+"descripcion": "Servicios, ingresos por viajes y otros pagos con tarjeta (MLC), en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_titulos_valores",
+"nombre": "Compra-venta de títulos valores (MLC), saldo",
+"descripcion": "Compra-venta de títulos valores (MLC), saldo, en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_utilidades_egresos",
+"nombre": "Utilidades y dividendos, egresos (MLC)",
+"descripcion": "Utilidades y dividendos, egresos (MLC), en millones de USD (en positivo). Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
+"frescura": "vigente"
+},
+{
+"id": "mlc_utilidades_ingresos",
+"nombre": "Utilidades y dividendos, ingresos (MLC)",
+"descripcion": "Utilidades y dividendos, ingresos (MLC), en millones de USD. Mercado de cambios, todos los sectores. Balance cambiario del BCRA",
+"panel": "Cambiario y reservas",
+"unidad": "musd",
+"frecuencia": "M",
+"fuente": "BCRA — Balance cambiario",
+"ultimo_periodo": "2026-10-01",
 "frescura": "vigente"
 },
 {
@@ -7267,7 +8587,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-18",
+"ultimo_periodo": "2026-12-21",
 "frescura": "vigente"
 },
 {
@@ -7278,7 +8598,7 @@
 "unidad": "musd",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -7289,7 +8609,7 @@
 "unidad": "musd",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -7817,7 +9137,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -7916,7 +9236,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -7971,7 +9291,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -8048,7 +9368,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -8103,7 +9423,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -8169,7 +9489,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -8224,7 +9544,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -8279,7 +9599,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -8334,7 +9654,7 @@
 "unidad": "musd",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -8378,7 +9698,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -10193,7 +11513,7 @@
 "unidad": "musd",
 "frecuencia": "D",
 "fuente": "BCRA — Principales Variables",
-"ultimo_periodo": "2026-12-17",
+"ultimo_periodo": "2026-12-18",
 "frescura": "vigente"
 },
 {
@@ -10204,7 +11524,7 @@
 "unidad": "musd",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -10215,7 +11535,7 @@
 "unidad": "musd",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -10226,7 +11546,7 @@
 "unidad": "musd",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -10237,7 +11557,7 @@
 "unidad": "musd",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -10248,7 +11568,7 @@
 "unidad": "musd",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -10259,7 +11579,7 @@
 "unidad": "musd",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -10765,7 +12085,7 @@
 "unidad": "tasa",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-18",
+"ultimo_periodo": "2026-12-21",
 "frescura": "vigente"
 },
 {
@@ -10776,7 +12096,7 @@
 "unidad": "tasa",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-18",
+"ultimo_periodo": "2026-12-21",
 "frescura": "vigente"
 },
 {
@@ -10787,7 +12107,7 @@
 "unidad": "tasa",
 "frecuencia": "D",
 "fuente": "BCRA, INDEC y REM · cálculo propio",
-"ultimo_periodo": "2026-12-18",
+"ultimo_periodo": "2026-12-21",
 "frescura": "vigente"
 },
 {
@@ -10798,7 +12118,7 @@
 "unidad": "tasa",
 "frecuencia": "D",
 "fuente": "BCRA, INDEC y REM · cálculo propio",
-"ultimo_periodo": "2026-12-18",
+"ultimo_periodo": "2026-12-21",
 "frescura": "vigente"
 },
 {
@@ -10864,7 +12184,7 @@
 "unidad": "tasa",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-18",
+"ultimo_periodo": "2026-12-21",
 "frescura": "vigente"
 },
 {
@@ -10875,7 +12195,7 @@
 "unidad": "tasa",
 "frecuencia": "D",
 "fuente": "BCRA, INDEC y REM · cálculo propio",
-"ultimo_periodo": "2026-12-18",
+"ultimo_periodo": "2026-12-21",
 "frescura": "vigente"
 },
 {
@@ -10886,7 +12206,7 @@
 "unidad": "tasa",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-18",
+"ultimo_periodo": "2026-12-21",
 "frescura": "vigente"
 },
 {
@@ -10897,7 +12217,7 @@
 "unidad": "tasa",
 "frecuencia": "D",
 "fuente": "BCRA, INDEC y REM · cálculo propio",
-"ultimo_periodo": "2026-12-18",
+"ultimo_periodo": "2026-12-21",
 "frescura": "vigente"
 },
 {
@@ -10908,7 +12228,7 @@
 "unidad": "tasa",
 "frecuencia": "D",
 "fuente": "BCRA, INDEC y REM · cálculo propio",
-"ultimo_periodo": "2026-12-18",
+"ultimo_periodo": "2026-12-21",
 "frescura": "vigente"
 },
 {
@@ -10941,7 +12261,7 @@
 "unidad": "tasa",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-18",
+"ultimo_periodo": "2026-12-21",
 "frescura": "vigente"
 },
 {
@@ -10952,7 +12272,7 @@
 "unidad": "tasa",
 "frecuencia": "D",
 "fuente": "BCRA, INDEC y REM · cálculo propio",
-"ultimo_periodo": "2026-12-18",
+"ultimo_periodo": "2026-12-21",
 "frescura": "vigente"
 },
 {
@@ -10963,7 +12283,7 @@
 "unidad": "tasa",
 "frecuencia": "D",
 "fuente": "BCRA, INDEC y REM · cálculo propio",
-"ultimo_periodo": "2026-12-18",
+"ultimo_periodo": "2026-12-21",
 "frescura": "vigente"
 },
 {
@@ -11117,7 +12437,7 @@
 "unidad": "ars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-21",
+"ultimo_periodo": "2026-12-22",
 "frescura": "vigente"
 },
 {
@@ -11139,7 +12459,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-21",
+"ultimo_periodo": "2026-12-22",
 "frescura": "vigente"
 },
 {
@@ -11161,7 +12481,7 @@
 "unidad": "ars",
 "frecuencia": "D",
 "fuente": "BCRA — Informe monetario diario",
-"ultimo_periodo": "2026-12-16",
+"ultimo_periodo": "2026-12-17",
 "frescura": "vigente"
 },
 {
@@ -11172,7 +12492,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-21",
+"ultimo_periodo": "2026-12-22",
 "frescura": "vigente"
 },
 {
@@ -11238,7 +12558,7 @@
 "unidad": "ars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-21",
+"ultimo_periodo": "2026-12-22",
 "frescura": "vigente"
 },
 {
@@ -11249,7 +12569,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-21",
+"ultimo_periodo": "2026-12-22",
 "frescura": "vigente"
 },
 {
@@ -11260,7 +12580,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-21",
+"ultimo_periodo": "2026-12-22",
 "frescura": "vigente"
 },
 {
@@ -11304,7 +12624,7 @@
 "unidad": "mars",
 "frecuencia": "D",
 "fuente": "BCRA",
-"ultimo_periodo": "2026-12-17",
+"ultimo_periodo": "2026-12-18",
 "frescura": "vigente"
 },
 {

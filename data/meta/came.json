@@ -5,7 +5,7 @@
   "pagina": "https://www.redcame.org.ar/estadisticas-pyme/78/ndice-de-ventas-minoristas",
   "frecuencia": "M",
   "unidad": "%",
-  "sha256": "d72d0345f9d6c50541081bf4658f2a72d72bb14b7cec758fabc497df397a0fa0",
+  "sha256": "68f194585ead68ba69a5b61973307bbd8596402c263ab8893adb63a3125bd24b",
   "columnas": {
     "minoristas_var_ia": {
       "nombre": "CAME, ventas minoristas pyme a precios constantes, var. % interanual",

@@ -1,2 +1,4 @@
 detectado,periodo,serie,valor_anterior,valor_nuevo
 2026-12-04T01:31:17Z,2026-10,asfalto,,32.68144
+2026-12-24T06:46:57Z,2026-10,despacho,877.436,877.031
+2026-12-24T06:46:57Z,2026-10,despacho_var_ia,-9.338271,-9.380117853345638

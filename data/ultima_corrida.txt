@@ -89,8 +89,8 @@
 [itcrm_mensual]
   sin cambios en el archivo
 [bcra]
-  actualizada: último período 2026-12 → 2026-12-26; valores revisados: 0
-  (tardó 52 s)
+  archivo distinto pero mismos datos
+  (tardó 50 s)
 [imig]
   sin cambios en el archivo
 [recaudacion]
@@ -111,13 +111,13 @@
 Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión guardada.
   archivo distinto pero mismos datos
 [ventas_combustibles]
-  intento 1 falló: HTTPSConnectionPool(host='www.energia.gob.ar', port=443): Max retries exceeded with url: /contenidos/archivos/Reorganizacion/informacion_del_mercado/mercado_hidrocarburos/tablas_dinamicas/dowstream/individuales/TD_ventas_mercado.zip (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.energia.gob.ar', port=443) at 0x7fdb0f81ca10>, 'Connection to www.energia.gob.ar timed out. (connect timeout=60)'))
-  sin suerte con TD_ventas_mercado.zip: No pude descargar https://www.energia.gob.ar/contenidos/archivos/Reorganizacion/informacion_del_mercado/mercado_hidrocarburos/tablas_dinamicas/dowstream/individuales/TD_ventas_mercado.zip: HTTPSConnectionPool(host='www.energia.gob.ar', port=443): Max retries exceeded with url: /contenidos/archivos/Reorganizacion/informacion_del_mercado/mercado_hidrocarburos/tablas_dinamicas/dowstream/individuales/TD_ventas_mercado.zip (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.energia.gob.ar', port=443) at 0x7fdb0f81ca10>, 'Connection to www.energia.gob.ar timed out. (connect timeout=60)'))
+  intento 1 falló: HTTPSConnectionPool(host='www.energia.gob.ar', port=443): Max retries exceeded with url: /contenidos/archivos/Reorganizacion/informacion_del_mercado/mercado_hidrocarburos/tablas_dinamicas/dowstream/individuales/TD_ventas_mercado.zip (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.energia.gob.ar', port=443) at 0x7f30f7865cd0>, 'Connection to www.energia.gob.ar timed out. (connect timeout=60)'))
+  sin suerte con TD_ventas_mercado.zip: No pude descargar https://www.energia.gob.ar/contenidos/archivos/Reorganizacion/informacion_del_mercado/mercado_hidrocarburos/tablas_dinamicas/dowstream/individuales/TD_ventas_mercado.zip: HTTPSConnectionPool(host='www.energia.gob.ar', port=443): Max retries exceeded with url: /contenidos/archivos/Reorganizacion/informacion_del_mercado/mercado_hidrocarburos/tablas_dinamicas/dowstream/individuales/TD_ventas_mercado.zip (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.energia.gob.ar', port=443) at 0x7f30f7865cd0>, 'Connection to www.energia.gob.ar timed out. (connect timeout=60)'))
   sin suerte con td_ventas_mercado_4.zip: https://www.argentina.gob.ar/sites/default/files/td_ventas_mercado_4.zip: no existe (404)
   sin suerte con td_ventas_mercado_3.zip: https://www.argentina.gob.ar/sites/default/files/td_ventas_mercado_3.zip: no existe (404)
   sin suerte con td_ventas_mercado_2.zip: https://www.argentina.gob.ar/sites/default/files/td_ventas_mercado_2.zip: no existe (404)
   archivo distinto pero mismos datos
-  (tardó 85 s)
+  (tardó 91 s)
 [produccion_gas]
   sin cambios en el archivo
 [gas_entregado]
@@ -177,9 +177,9 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [faena]
   sin cambios en el archivo
 [clima_amba]
-  actualizada: último período 2026-12 → 2026-12-19; valores revisados: 0
+  archivo distinto pero mismos datos
 [clima_amba_pronostico]
-  actualizada: último período 2027-01 → 2027-01-10; valores revisados: 344
+  actualizada: último período 2027-01 → 2027-01-10; valores revisados: 335
 [emae_letras_desest]
   sin cambios en las series de base
 [ipi_minero_desest]
@@ -199,7 +199,7 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [remuneraciones_provincias_real_desest]
   sin cambios en las series de base
 [bcra_mensual]
-  recalculada: último período 2026-11 → 2026-11
+  sin cambios en las series de base
 [bcra_real]
   sin cambios en las series de base
 [recaudacion_real]
@@ -221,7 +221,7 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [camiones_puertos_mensual]
   sin cambios en las series de base
 [clima_amba_mensual]
-  recalculada: último período 2026-11 → 2026-11
+  sin cambios en las series de base
 [control de atrasos]
   aviso: cammesa_diaria no tiene datos nuevos hace 15 días (lo habitual es que no pasen más de 10). Conviene revisar la fuente.
   aviso: cammesa_gu_actividad no tiene datos nuevos hace 15 días (lo habitual es que no pasen más de 10). Conviene revisar la fuente.

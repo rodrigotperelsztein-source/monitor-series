@@ -5,7 +5,7 @@
   "pagina": "https://open-meteo.com/en/docs/historical-weather-api",
   "frecuencia": "M",
   "unidad": "°C, mm y días",
-  "sha256": "bc554026de89be6452927e3b79f2de25b65e89ba42abf5cfbb0a82fc03ad76f2",
+  "sha256": "e663b9b2bb2dd5a13b7b5c384fc5f83c243ce6c591c3de660033f02582f23293",
   "derivada_de": [
     "clima_amba"
   ],
@@ -139,8 +139,8 @@
       "unidad": "días"
     }
   },
-  "descargado": "2026-12-25T07:01:40Z",
-  "calculado": "2026-12-25T07:01:40Z",
+  "descargado": "2026-12-26T06:43:40Z",
+  "calculado": "2026-12-26T06:43:40Z",
   "ultimo_periodo": "2026-11",
   "observaciones": 25
 }

@@ -89,8 +89,8 @@
 [itcrm_mensual]
   sin cambios en el archivo
 [bcra]
-  actualizada: último período 2026-12 → 2026-12-27; valores revisados: 0
-  (tardó 66 s)
+  archivo distinto pero mismos datos
+  (tardó 53 s)
 [imig]
   sin cambios en el archivo
 [recaudacion]
@@ -111,13 +111,13 @@
 Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión guardada.
   archivo distinto pero mismos datos
 [ventas_combustibles]
-  intento 1 falló: HTTPSConnectionPool(host='www.energia.gob.ar', port=443): Max retries exceeded with url: /contenidos/archivos/Reorganizacion/informacion_del_mercado/mercado_hidrocarburos/tablas_dinamicas/dowstream/individuales/TD_ventas_mercado.zip (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.energia.gob.ar', port=443) at 0x7f567221a6f0>, 'Connection to www.energia.gob.ar timed out. (connect timeout=60)'))
-  sin suerte con TD_ventas_mercado.zip: No pude descargar https://www.energia.gob.ar/contenidos/archivos/Reorganizacion/informacion_del_mercado/mercado_hidrocarburos/tablas_dinamicas/dowstream/individuales/TD_ventas_mercado.zip: HTTPSConnectionPool(host='www.energia.gob.ar', port=443): Max retries exceeded with url: /contenidos/archivos/Reorganizacion/informacion_del_mercado/mercado_hidrocarburos/tablas_dinamicas/dowstream/individuales/TD_ventas_mercado.zip (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.energia.gob.ar', port=443) at 0x7f567221a6f0>, 'Connection to www.energia.gob.ar timed out. (connect timeout=60)'))
+  intento 1 falló: HTTPSConnectionPool(host='www.energia.gob.ar', port=443): Max retries exceeded with url: /contenidos/archivos/Reorganizacion/informacion_del_mercado/mercado_hidrocarburos/tablas_dinamicas/dowstream/individuales/TD_ventas_mercado.zip (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.energia.gob.ar', port=443) at 0x7f65027cb410>, 'Connection to www.energia.gob.ar timed out. (connect timeout=60)'))
+  sin suerte con TD_ventas_mercado.zip: No pude descargar https://www.energia.gob.ar/contenidos/archivos/Reorganizacion/informacion_del_mercado/mercado_hidrocarburos/tablas_dinamicas/dowstream/individuales/TD_ventas_mercado.zip: HTTPSConnectionPool(host='www.energia.gob.ar', port=443): Max retries exceeded with url: /contenidos/archivos/Reorganizacion/informacion_del_mercado/mercado_hidrocarburos/tablas_dinamicas/dowstream/individuales/TD_ventas_mercado.zip (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.energia.gob.ar', port=443) at 0x7f65027cb410>, 'Connection to www.energia.gob.ar timed out. (connect timeout=60)'))
   sin suerte con td_ventas_mercado_4.zip: https://www.argentina.gob.ar/sites/default/files/td_ventas_mercado_4.zip: no existe (404)
   sin suerte con td_ventas_mercado_3.zip: https://www.argentina.gob.ar/sites/default/files/td_ventas_mercado_3.zip: no existe (404)
   sin suerte con td_ventas_mercado_2.zip: https://www.argentina.gob.ar/sites/default/files/td_ventas_mercado_2.zip: no existe (404)
   archivo distinto pero mismos datos
-  (tardó 117 s)
+  (tardó 92 s)
 [produccion_gas]
   sin cambios en el archivo
 [gas_entregado]
@@ -149,25 +149,25 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
   intento 2 falló: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)
   intento 3 falló: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)
   ERROR de descarga: No pude descargar https://api.nasdaq.com/api/quote/YPF/historical?assetclass=stocks&fromdate=2016-01-01&todate=2026-12-27&limit=9999: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)
-  (tardó 226 s)
+  (tardó 225 s)
 [cammesa_balance]
   intento 1 falló: 503 Server Error: Service Unavailable for url: https://microfe.cammesa.com/static-content/CammesaWeb/download-manager-files/Sintesis%20Mensual/Estadisticas/Balance%20Mensual.xlsx
   intento 2 falló: 503 Server Error: Service Unavailable for url: https://microfe.cammesa.com/static-content/CammesaWeb/download-manager-files/Sintesis%20Mensual/Estadisticas/Balance%20Mensual.xlsx
   intento 3 falló: 503 Server Error: Service Unavailable for url: https://microfe.cammesa.com/static-content/CammesaWeb/download-manager-files/Sintesis%20Mensual/Estadisticas/Balance%20Mensual.xlsx
   ERROR de descarga: No pude descargar https://microfe.cammesa.com/static-content/CammesaWeb/download-manager-files/Sintesis%20Mensual/Estadisticas/Balance%20Mensual.xlsx: 503 Server Error: Service Unavailable for url: https://microfe.cammesa.com/static-content/CammesaWeb/download-manager-files/Sintesis%20Mensual/Estadisticas/Balance%20Mensual.xlsx
-  (tardó 48 s)
+  (tardó 47 s)
 [cammesa_diaria]
   intento 1 falló: 503 Server Error: Service Unavailable for url: https://microfe.cammesa.com/static-content/CammesaWeb/download-manager-files/covid-19/Base%20de%20datos%20GU%20Semanal.zip
   intento 2 falló: 503 Server Error: Service Unavailable for url: https://microfe.cammesa.com/static-content/CammesaWeb/download-manager-files/covid-19/Base%20de%20datos%20GU%20Semanal.zip
   intento 3 falló: 503 Server Error: Service Unavailable for url: https://microfe.cammesa.com/static-content/CammesaWeb/download-manager-files/covid-19/Base%20de%20datos%20GU%20Semanal.zip
   ERROR de descarga: No pude descargar https://cammesaweb.cammesa.com/download/base-de-datos-2/?wpdmdl=39428: 503 Server Error: Service Unavailable for url: https://microfe.cammesa.com/static-content/CammesaWeb/download-manager-files/covid-19/Base%20de%20datos%20GU%20Semanal.zip
-  (tardó 50 s)
+  (tardó 85 s)
 [cammesa_gu_actividad]
   intento 1 falló: 503 Server Error: Service Unavailable for url: https://microfe.cammesa.com/static-content/CammesaWeb/download-manager-files/covid-19/Base%20de%20datos%20GU%20Semanal.zip
   intento 2 falló: 503 Server Error: Service Unavailable for url: https://microfe.cammesa.com/static-content/CammesaWeb/download-manager-files/covid-19/Base%20de%20datos%20GU%20Semanal.zip
   intento 3 falló: 503 Server Error: Service Unavailable for url: https://microfe.cammesa.com/static-content/CammesaWeb/download-manager-files/covid-19/Base%20de%20datos%20GU%20Semanal.zip
   ERROR de descarga: No pude descargar https://cammesaweb.cammesa.com/download/base-de-datos-2/?wpdmdl=39428: 503 Server Error: Service Unavailable for url: https://microfe.cammesa.com/static-content/CammesaWeb/download-manager-files/covid-19/Base%20de%20datos%20GU%20Semanal.zip
-  (tardó 85 s)
+  (tardó 49 s)
 [sube]
   intento 1 falló: HTTPSConnectionPool(host='datos.transporte.gob.ar', port=443): Max retries exceeded with url: /api/3/action/package_show?id=sube-cantidad-de-transacciones-usos-por-fecha (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))
   intento 2 falló: HTTPSConnectionPool(host='datos.transporte.gob.ar', port=443): Max retries exceeded with url: /api/3/action/package_show?id=sube-cantidad-de-transacciones-usos-por-fecha (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))
@@ -191,7 +191,7 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [clima_amba]
   archivo distinto pero mismos datos
 [clima_amba_pronostico]
-  actualizada: último período 2027-01 → 2027-01-11; valores revisados: 333
+  actualizada: último período 2027-01 → 2027-01-11; valores revisados: 353
 [emae_letras_desest]
   sin cambios en las series de base
 [ipi_minero_desest]
@@ -211,7 +211,7 @@ Aviso: confianza_supermercados tiene 2 meses revisados respecto de la versión g
 [remuneraciones_provincias_real_desest]
   sin cambios en las series de base
 [bcra_mensual]
-  recalculada: último período 2026-11 → 2026-11
+  sin cambios en las series de base
 [bcra_real]
   sin cambios en las series de base
 [recaudacion_real]

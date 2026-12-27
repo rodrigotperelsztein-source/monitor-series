@@ -5,7 +5,7 @@
   "pagina": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Principales_variables.asp",
   "frecuencia": "D",
   "unidad": "Según la serie",
-  "sha256": "750ce082290d867a6d6233078eae8480f0bd42f2e41a7d09b07daefde6c5db49",
+  "sha256": "61e34c60d055d48ed5fbc6a010ada3879f923ae1140fb112d5e8ee0da08acc74",
   "columnas": {
     "reservas": {
       "nombre": "Reservas internacionales",

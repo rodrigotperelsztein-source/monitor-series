@@ -5,7 +5,7 @@
   "pagina": "https://www.bcra.gob.ar/indices-de-tipo-de-cambio-multilateral/",
   "frecuencia": "M",
   "unidad": "Índice 17-12-2015=100",
-  "sha256": "cbf12d277a4aa83a00f17d314538a6700312b306670a92143adc62beb7366f68",
+  "sha256": "26f04854469316305d6e19c7477462c372f6f96e8d22f01ac685f9bef344a4c7",
   "columnas": {
     "multilateral": {
       "nombre": "Tipo de cambio real multilateral (ITCRM), promedio mensual",

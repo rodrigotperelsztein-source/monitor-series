@@ -1,16 +1,10 @@
-[petroleo]
-  intento 1 falló: 403 Client Error: Forbidden for url: https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls
-  intento 2 falló: 403 Client Error: Forbidden for url: https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls
-  intento 3 falló: 403 Client Error: Forbidden for url: https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls
-  ERROR de descarga: No pude descargar https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls: 403 Client Error: Forbidden for url: https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls
-  (tardó 45 s)
-[refinados]
-  intento 1 falló: 403 Client Error: Forbidden for url: https://www.eia.gov/dnav/pet/hist_xls/EER_EPMRU_PF4_Y35NY_DPGd.xls
-  intento 2 falló: 403 Client Error: Forbidden for url: https://www.eia.gov/dnav/pet/hist_xls/EER_EPMRU_PF4_Y35NY_DPGd.xls
-  intento 3 falló: 403 Client Error: Forbidden for url: https://www.eia.gov/dnav/pet/hist_xls/EER_EPMRU_PF4_Y35NY_DPGd.xls
-  ERROR de descarga: No pude descargar https://www.eia.gov/dnav/pet/hist_xls/EER_EPMRU_PF4_Y35NY_DPGd.xls: 403 Client Error: Forbidden for url: https://www.eia.gov/dnav/pet/hist_xls/EER_EPMRU_PF4_Y35NY_DPGd.xls
-  (tardó 45 s)
-[petroleo_mensual]
-  sin cambios en las series de base
-[refinados_mensual]
-  sin cambios en las series de base
+Publicaciones previstas hoy y todavía no descargadas: supermercados, mayoristas
+[supermercados]
+Aviso: indice tiene 1 meses revisados respecto de la versión guardada.
+Aviso: indice_desest tiene 57 meses revisados respecto de la versión guardada.
+Aviso: indice_tendencia tiene 19 meses revisados respecto de la versión guardada.
+Aviso: ventas_constantes tiene 1 meses revisados respecto de la versión guardada.
+  actualizada: último período 2026-09 → 2026-10; valores revisados: 473
+[mayoristas]
+Aviso: indice_desest tiene 84 meses revisados respecto de la versión guardada.
+  actualizada: último período 2026-09 → 2026-10; valores revisados: 233

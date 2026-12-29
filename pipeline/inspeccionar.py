@@ -91,7 +91,10 @@ def main() -> int:
             texto = f"URL: {url}\nERROR: {e}"
             # El cuerpo del error dice bastante más que el código: distingue un bloqueo de WAF de una
             # respuesta legítima de la API que pide una clave, y suele nombrar al producto que bloquea.
-            r = getattr(e, "response", None)
+            # Ojo con `or`: una respuesta 403 de requests es falsa como booleano.
+            r = getattr(e, "respuesta", None)
+            if r is None:
+                r = getattr(e, "response", None)
             if r is not None:
                 cabeceras = {k: v for k, v in r.headers.items()
                              if k.lower() in {"server", "via", "cf-ray", "x-cache", "content-type", "x-amz-cf-id"}}

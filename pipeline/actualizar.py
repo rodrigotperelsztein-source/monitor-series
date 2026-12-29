@@ -168,7 +168,11 @@ def descargar(url: str, intentos: int = 3, minimo: int = 1000) -> bytes:
             print(f"  intento {i + 1} falló: {e}")
             if i < intentos - 1:
                 time.sleep(15 * (i + 1))
-    raise DescargaError(f"No pude descargar {url}: {ultimo}")
+    error = DescargaError(f"No pude descargar {url}: {ultimo}")
+    # La respuesta del último intento viaja con el error: su cuerpo es lo que permite distinguir un
+    # bloqueo de WAF de una API que pide una clave (pipeline/inspeccionar.py lo guarda).
+    error.respuesta = getattr(ultimo, "response", None)
+    raise error
 
 
 def leer_json(p: Path) -> dict:

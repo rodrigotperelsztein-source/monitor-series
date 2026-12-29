@@ -89,6 +89,14 @@ def main() -> int:
             texto = describir(url, contenido)
         except Exception as e:  # noqa: BLE001
             texto = f"URL: {url}\nERROR: {e}"
+            # El cuerpo del error dice bastante más que el código: distingue un bloqueo de WAF de una
+            # respuesta legítima de la API que pide una clave, y suele nombrar al producto que bloquea.
+            r = getattr(e, "response", None)
+            if r is not None:
+                cabeceras = {k: v for k, v in r.headers.items()
+                             if k.lower() in {"server", "via", "cf-ray", "x-cache", "content-type", "x-amz-cf-id"}}
+                texto += (f"\nCÓDIGO: {r.status_code}\nCABECERAS: {cabeceras}"
+                          f"\nCUERPO (primeros 800 caracteres):\n{r.text[:800]}")
         (salida / f"{nombre}.txt").write_text(texto, encoding="utf-8")
         print(texto[:3000])
     return 0

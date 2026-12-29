@@ -88,6 +88,19 @@ DATA = RAIZ / "data"
 TZ = ZoneInfo("America/Argentina/Buenos_Aires")
 RAW = "https://raw.githubusercontent.com/rodrigotperelsztein-source/monitor-series/main"
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0 Safari/537.36"
+# Un navegador manda bastante más que el User-Agent, y hay protecciones que rechazan con 403 al pedido que
+# sólo manda ése. Pasó en diciembre de 2026 con utdt.edu, que venía funcionando. Son los encabezados que
+# acompañan a cualquier navegación normal: no identifican nada ni cambian lo que el servidor devuelve.
+ENCABEZADOS = {
+    "User-Agent": UA,
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
+    "Accept-Language": "es-AR,es;q=0.9,en;q=0.8",
+    "Sec-Fetch-Dest": "document",
+    "Sec-Fetch-Mode": "navigate",
+    "Sec-Fetch-Site": "none",
+    "Sec-Fetch-User": "?1",
+    "Upgrade-Insecure-Requests": "1",
+}
 
 
 class DescargaError(RuntimeError):
@@ -122,7 +135,7 @@ def _cadena_completa(url: str) -> str:
     emisores = [u for u in datos.get("caIssuers", ()) if u.startswith(("http://", "https://"))]
     if not emisores:
         raise ValueError(f"{host}: el certificado no dice dónde está su emisor")
-    r = requests.get(emisores[0], headers={"User-Agent": UA}, timeout=30)
+    r = requests.get(emisores[0], headers=ENCABEZADOS, timeout=30)
     r.raise_for_status()
     intermedio = r.content if r.content.startswith(b"-----BEGIN") else ssl.DER_cert_to_PEM_cert(r.content).encode()
     with tempfile.NamedTemporaryFile("wb", suffix=".pem", delete=False) as f:
@@ -137,11 +150,11 @@ def descargar(url: str, intentos: int = 3, minimo: int = 1000) -> bytes:
     for i in range(intentos):
         try:
             try:
-                r = requests.get(url, headers={"User-Agent": UA}, timeout=60)
+                r = requests.get(url, headers=ENCABEZADOS, timeout=60)
             except requests.exceptions.SSLError as e:
                 if "unable to get local issuer certificate" not in str(e):
                     raise
-                r = requests.get(url, headers={"User-Agent": UA}, timeout=60, verify=_cadena_completa(url))
+                r = requests.get(url, headers=ENCABEZADOS, timeout=60, verify=_cadena_completa(url))
             if r.status_code == 404:
                 raise DescargaError(f"{url}: no existe (404)")
             r.raise_for_status()
@@ -615,7 +628,7 @@ def espejo_ma(valores: list) -> list[dict]:
 
 def catalogo_monitor_argy() -> str:
     """Guarda el catálogo de Monitor Argy (data/monitorargy/catalogo.json) para la página de selección."""
-    r = requests.get("https://monitorargy.com/api/v1/series", headers={"User-Agent": UA}, timeout=60)
+    r = requests.get("https://monitorargy.com/api/v1/series", headers=ENCABEZADOS, timeout=60)
     r.raise_for_status()
     datos = r.json()
     paneles = {p["id"]: p["nombre"] for p in datos.get("paneles", [])}

@@ -1,10 +1,6 @@
-[ventas_combustibles]
-  intento 1 falló: HTTPSConnectionPool(host='www.energia.gob.ar', port=443): Max retries exceeded with url: /contenidos/archivos/Reorganizacion/informacion_del_mercado/mercado_hidrocarburos/tablas_dinamicas/dowstream/individuales/TD_ventas_mercado.zip (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.energia.gob.ar', port=443) at 0x7f6b107431a0>, 'Connection to www.energia.gob.ar timed out. (connect timeout=60)'))
-  sin suerte con TD_ventas_mercado.zip: No pude descargar https://www.energia.gob.ar/contenidos/archivos/Reorganizacion/informacion_del_mercado/mercado_hidrocarburos/tablas_dinamicas/dowstream/individuales/TD_ventas_mercado.zip: HTTPSConnectionPool(host='www.energia.gob.ar', port=443): Max retries exceeded with url: /contenidos/archivos/Reorganizacion/informacion_del_mercado/mercado_hidrocarburos/tablas_dinamicas/dowstream/individuales/TD_ventas_mercado.zip (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.energia.gob.ar', port=443) at 0x7f6b107431a0>, 'Connection to www.energia.gob.ar timed out. (connect timeout=60)'))
-  sin suerte con td_ventas_mercado_4.zip: https://www.argentina.gob.ar/sites/default/files/td_ventas_mercado_4.zip: no existe (404)
-  sin suerte con td_ventas_mercado_3.zip: https://www.argentina.gob.ar/sites/default/files/td_ventas_mercado_3.zip: no existe (404)
-  sin suerte con td_ventas_mercado_2.zip: https://www.argentina.gob.ar/sites/default/files/td_ventas_mercado_2.zip: no existe (404)
-  archivo distinto pero mismos datos
-  (tardó 82 s)
-[ventas_combustibles_desest]
-  sin cambios en las series de base
+[utdt]
+  intento 1 falló: 403 Client Error: Forbidden for url: https://www.utdt.edu/ver_contenido.php?id_contenido=13306&id_item_menu=16461
+  intento 2 falló: 403 Client Error: Forbidden for url: https://www.utdt.edu/ver_contenido.php?id_contenido=13306&id_item_menu=16461
+  intento 3 falló: 403 Client Error: Forbidden for url: https://www.utdt.edu/ver_contenido.php?id_contenido=13306&id_item_menu=16461
+  ERROR de descarga: No pude descargar https://www.utdt.edu/ver_contenido.php?id_contenido=13306&id_item_menu=16461: 403 Client Error: Forbidden for url: https://www.utdt.edu/ver_contenido.php?id_contenido=13306&id_item_menu=16461
+  (tardó 45 s)

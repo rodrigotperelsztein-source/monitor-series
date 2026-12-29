@@ -1217,7 +1217,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos · BCRA",
-"ultimo_periodo": "2026-12-24",
+"ultimo_periodo": "2026-12-28",
 "frescura": "vigente"
 },
 {
@@ -1239,7 +1239,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos · BCRA",
-"ultimo_periodo": "2026-12-24",
+"ultimo_periodo": "2026-12-28",
 "frescura": "vigente"
 },
 {
@@ -1250,7 +1250,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-25",
+"ultimo_periodo": "2026-12-28",
 "frescura": "vigente"
 },
 {
@@ -1261,7 +1261,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos · BCRA",
-"ultimo_periodo": "2026-12-24",
+"ultimo_periodo": "2026-12-28",
 "frescura": "vigente"
 },
 {
@@ -12305,7 +12305,7 @@
 "unidad": "ars",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-25",
+"ultimo_periodo": "2026-12-28",
 "frescura": "vigente"
 },
 {
@@ -12316,7 +12316,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-25",
+"ultimo_periodo": "2026-12-28",
 "frescura": "vigente"
 },
 {
@@ -12327,7 +12327,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-25",
+"ultimo_periodo": "2026-12-28",
 "frescura": "vigente"
 },
 {
@@ -12338,7 +12338,7 @@
 "unidad": "ars",
 "frecuencia": "D",
 "fuente": "BNA vía ArgentinaDatos",
-"ultimo_periodo": "2026-12-25",
+"ultimo_periodo": "2026-12-28",
 "frescura": "vigente"
 },
 {
@@ -12349,7 +12349,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "BNA vía ArgentinaDatos",
-"ultimo_periodo": "2026-12-25",
+"ultimo_periodo": "2026-12-28",
 "frescura": "vigente"
 },
 {
@@ -12360,7 +12360,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "BNA vía ArgentinaDatos",
-"ultimo_periodo": "2026-12-25",
+"ultimo_periodo": "2026-12-28",
 "frescura": "vigente"
 },
 {
@@ -12371,7 +12371,7 @@
 "unidad": "ars",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-25",
+"ultimo_periodo": "2026-12-28",
 "frescura": "vigente"
 },
 {
@@ -12382,7 +12382,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-25",
+"ultimo_periodo": "2026-12-28",
 "frescura": "vigente"
 },
 {
@@ -12393,7 +12393,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-25",
+"ultimo_periodo": "2026-12-28",
 "frescura": "vigente"
 },
 {
@@ -12404,7 +12404,7 @@
 "unidad": "ars",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-25",
+"ultimo_periodo": "2026-12-28",
 "frescura": "vigente"
 },
 {
@@ -12426,7 +12426,7 @@
 "unidad": "ars",
 "frecuencia": "M",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-11-01",
+"ultimo_periodo": "2026-12-01",
 "frescura": "vigente"
 },
 {
@@ -12525,7 +12525,7 @@
 "unidad": "ars",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-25",
+"ultimo_periodo": "2026-12-28",
 "frescura": "vigente"
 },
 {
@@ -12536,7 +12536,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-25",
+"ultimo_periodo": "2026-12-28",
 "frescura": "vigente"
 },
 {
@@ -12547,7 +12547,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-25",
+"ultimo_periodo": "2026-12-28",
 "frescura": "vigente"
 },
 {
@@ -12811,7 +12811,7 @@
 "unidad": "toneladas",
 "frecuencia": "M",
 "fuente": "INYM — Estadísticas del sector yerbatero",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -12822,7 +12822,7 @@
 "unidad": "toneladas",
 "frecuencia": "M",
 "fuente": "INYM — Estadísticas del sector yerbatero · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -12833,7 +12833,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INYM — Estadísticas del sector yerbatero · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -12844,7 +12844,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INYM — Estadísticas del sector yerbatero",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -12855,7 +12855,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INYM — Estadísticas del sector yerbatero",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -12866,7 +12866,7 @@
 "unidad": "toneladas",
 "frecuencia": "M",
 "fuente": "INYM — Estadísticas del sector yerbatero",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -12877,7 +12877,7 @@
 "unidad": "toneladas",
 "frecuencia": "M",
 "fuente": "INYM — Estadísticas del sector yerbatero · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -12888,7 +12888,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INYM — Estadísticas del sector yerbatero · desest. propia (X-13)",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 },
 {
@@ -12899,7 +12899,7 @@
 "unidad": "pct",
 "frecuencia": "M",
 "fuente": "INYM — Estadísticas del sector yerbatero",
-"ultimo_periodo": "2026-10-01",
+"ultimo_periodo": "2026-11-01",
 "frescura": "vigente"
 }
 ]

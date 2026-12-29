@@ -5,7 +5,7 @@
   "pagina": "https://www.argentina.gob.ar/economia/energia/hidrocarburos/refinacion-y-comercializacion-de-petroleo-gas-y-derivados-tablas-dinamicas",
   "frecuencia": "M",
   "unidad": "m³",
-  "sha256": "5123f78d570b07eb47de6a717003fcb87aa2b9cd8d9ac14f571746ea783d1d65",
+  "sha256": "d09a23b05c62daa86869144f987610e33f5e60e6bc93fd87365c4efc8edf016e",
   "columnas": {
     "gasoil_g2_ypf": {
       "nombre": "Ventas de gasoil grado 2 (común), YPF",

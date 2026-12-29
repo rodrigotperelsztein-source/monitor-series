@@ -1,11 +1,11 @@
 {
   "id": "utdt",
   "nombre": "Índice Líder, confianza del consumidor y confianza en el gobierno (UTDT)",
-  "url": "https://www.utdt.edu/ver_contenido.php?id_contenido=27166&id_item_menu=44662 (ICC e ICG bajados a mano el 29/12/2026: utdt.edu responde 403 a las descargas automáticas; la planilla del Índice Líder es la de la última bajada automática, del 24/11/2026)",
+  "url": "https://www.utdt.edu/ver_contenido.php?id_contenido=27166&id_item_menu=44662 (ICC e ICG bajados a mano el 29/12/2026: utdt.edu responde 403 a las descargas automáticas; incluida la del Índice Líder)",
   "pagina": "https://www.utdt.edu/ver_contenido.php?id_contenido=27166&id_item_menu=44662",
   "frecuencia": "M",
   "unidad": "Según la serie",
-  "sha256": "70c1044deaf485a8a52bdbf2bbe6e8cbc07c36acc8f8a46b6860e0272103077b",
+  "sha256": "a4bd03ee19f8c14cfe65516c9511d46944d8c2a817c7c8d185267991117de4b8",
   "columnas": {
     "indice_lider": {
       "nombre": "Índice Líder de la actividad (UTDT), desestacionalizado",
@@ -63,8 +63,8 @@
       "unidad": "Índice 0-5"
     }
   },
-  "descargado": "2026-12-29T19:33:22Z",
+  "descargado": "2026-12-29T19:35:55Z",
   "ultimo_periodo": "2026-12",
   "observaciones": 408,
-  "original_guardado": "data/raw/utdt/2026-12-29_70c1044d.zip"
+  "original_guardado": "data/raw/utdt/2026-12-29_a4bd03ee.zip"
 }

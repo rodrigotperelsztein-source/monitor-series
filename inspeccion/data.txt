@@ -1,0 +1,11 @@
+URL: https://api.eia.gov/v2/petroleum/pri/spt/data/
+ERROR: No pude descargar https://api.eia.gov/v2/petroleum/pri/spt/data/: 403 Client Error: Forbidden for url: https://api.eia.gov/v2/petroleum/pri/spt/data/
+CÓDIGO: 403
+CABECERAS: {'Content-Type': 'text/html', 'X-Cache': 'MISS'}
+CUERPO (primeros 800 caracteres):
+<html>
+  <body>
+    <h1>API_KEY_MISSING</h1>
+    <p>No api_key was supplied.  Please register for one at https://www.eia.gov/opendata/register.php</p>
+  </body>
+</html>

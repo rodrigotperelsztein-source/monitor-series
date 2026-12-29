@@ -1,0 +1,15 @@
+URL: https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls
+ERROR: No pude descargar https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls: 403 Client Error: Forbidden for url: https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls
+CÓDIGO: 403
+CABECERAS: {'Server': 'AkamaiGHost', 'Content-Type': 'text/html'}
+CUERPO (primeros 800 caracteres):
+<HTML><HEAD>
+<TITLE>Access Denied</TITLE>
+</HEAD><BODY>
+<H1>Access Denied</H1>
+ 
+You don't have permission to access "http&#58;&#47;&#47;www&#46;eia&#46;gov&#47;dnav&#47;pet&#47;hist&#95;xls&#47;RBRTEd&#46;xls" on this server.<P>
+Reference&#32;&#35;18&#46;906d3e17&#46;1798574096&#46;7120a29a
+<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;906d3e17&#46;1798574096&#46;7120a29a</P>
+</BODY>
+</HTML>

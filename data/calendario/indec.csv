@@ -82,9 +82,10 @@ fecha,titulo,semestre
 2026-09-28,Estadísticas de productos industriales (EPI),2026-S2
 2026-09-28,Indicadores del sector energético. Segundo trimestre de 2026,2026-S2
 2026-09-29,"Balanza de pagos, posición de inversión internacional y deuda externa. Segundo trimestre de 2026",2026-S2
-2026-09-30,Actualizado al 1/10/2026,2026-S2
+2026-09-30,Actualizado al 28/12/2026,2026-S2
 2026-09-30,Dosier estadístico de personas mayores 2026,2026-S2
 2026-09-30,"Dotación de personal de la administración pública nacional, empresas y sociedades. Agosto de 2026",2026-S2
+2026-09-30,IINNDDEECCAArrggeennttiinnaa,2026-S2
 2026-10-01,Evolución de la distribución del ingreso (EPH). Segundo trimestre de 2026,2026-S2
 2026-10-02,Medición de la productividad 2016-2025 y el stock de capital 2004-2025 de la República Argentina,2026-S2
 2026-10-06,Índice de producción industrial pesquero (IPI pesquero). Agosto de 2026,2026-S2
@@ -163,16 +164,21 @@ fecha,titulo,semestre
 2026-12-21,Indicadores del sector energético. Tercer trimestre de 2026,2026-S2
 2026-12-21,Industria farmacéutica en la Argentina. Tercer trimestre de 2026,2026-S2
 2026-12-22,"Balanza de pagos, posición de inversión internacional y deuda externa. Tercer trimestre de 2026",2026-S2
-2026-12-22,Encuesta de tendencia de negocios. Industria manufacturera. Expectativas diciembre 2026-febrero 2027,2026-S2
+2026-12-22,Encuesta de tendencia de negocios. Industria manufacturera. Expectativas dic 2026-feb 2027,2026-S2
 2026-12-22,Encuesta de tendencia de negocios. Supermercados y autoservicios mayoristas. Expectativas diciembre 2026-febrero 2027,2026-S2
 2026-12-23,Estadísticas de turismo internacional. Noviembre de 2026,2026-S2
 2026-12-23,Evolución de la distribución del ingreso (EPH). Tercer trimestre de 2026,2026-S2
 2026-12-28,Encuesta de autoservicios mayoristas. Octubre de 2026,2026-S2
 2026-12-28,Encuesta de supermercados. Octubre de 2026,2026-S2
 2026-12-28,Encuesta nacional de centros de compras. Octubre de 2026,2026-S2
+2026-12-29,Estadísticas de bolsillo. I Sector agropecuario,2026-S2
 2026-12-29,Estadísticas de productos industriales (EPI),2026-S2
 2026-12-30,"Dotación de personal de la administración pública nacional, empresas y sociedades. Noviembre de 2026",2026-S2
-2026-12-30,IINNDDEECCAArrggeennttiinnaa,2026-S2
+2026-12-30,Encuesta de ocupación hotelera (EOH). Septiembre de 2026,2026-S2
+2026-12-30,Estadísticas de bolsillo II. Sector minero,2026-S2
+2026-12-30,Estadísticas de bolsillo. III Sector manufacturero. Elaboración de alimentos y bebidas,2026-S2
+2027-01-05,"Balance of Payments, International Investment Position, and External Debt.",2027-S1
+2027-01-05,Preliminary data for the third quarter of 2026,2027-S1
 2027-01-06,Encuesta Nacional a Grandes Empresas. Año 2025,2027-S1
 2027-01-07,Índice de producción industrial minero (IPI minero). Noviembre de 2026,2027-S1
 2027-01-07,Índice de producción industrial pesquero (IPI pesquero). Noviembre de 2026,2027-S1
@@ -197,6 +203,7 @@ fecha,titulo,semestre
 2027-01-27,Encuesta de tendencia de negocios. Industria manufacturera. Expectativas enero-marzo de 2027,2027-S1
 2027-01-27,Encuesta de tendencia de negocios. Supermercados y autoservicios mayoristas.,2027-S1
 2027-01-27,Expectativas enero-marzo de 2027,2027-S1
+2027-01-28,Encuesta de ocupación hotelera (EOH). Octubre y noviembre de 2026,2027-S1
 2027-01-29,"Dotación de personal de la administración pública nacional, empresas y sociedades. Diciembre de 2026",2027-S1
 2027-02-02,Índices de precios y cantidades del comercio exterior. Cuarto trimestre de 2026,2027-S1
 2027-02-04,Argentine Foreign Trade Statistics. Preliminary data for 2026,2027-S1
@@ -228,6 +235,7 @@ fecha,titulo,semestre
 2027-02-25,Estadísticas de turismo internacional. Enero de 2027,2027-S1
 2027-02-25,Expectativas febrero-abril de 2027,2027-S1
 2027-02-26,"Dotación de personal de la administración pública nacional, empresas y sociedades. Enero de 2027",2027-S1
+2027-02-26,Encuesta de ocupación hotelera (EOH). Diciembre de 2026,2027-S1
 2027-03-03,Complejos exportadores. Año 2026,2027-S1
 2027-03-04,Índice de producción industrial pesquero (IPI pesquero). Enero de 2027,2027-S1
 2027-03-05,Dosier estadístico en conmemoración del 116° Día Internacional de la Mujer,2027-S1
@@ -258,11 +266,14 @@ fecha,titulo,semestre
 2027-03-23,Estimador mensual de actividad económica (EMAE). Enero de 2027,2027-S1
 2027-03-29,Estadísticas de Productos Industriales (EPI),2027-S1
 2027-03-29,Industria farmacéutica en la Argentina. Cuarto trimestre de 2026,2027-S1
+2027-03-30,Encuesta de ocupación hotelera (EOH). Enero de 2027,2027-S1
 2027-03-30,Indicadores del sector energético. Cuarto trimestre de 2026,2027-S1
-2027-03-31,Actualizado al 6/11/2026,2027-S1
+2027-03-31,Actualizado al 28/12/2026,2027-S1
 2027-03-31,"Dotación de personal de la administración pública nacional, empresas y sociedades. Febrero de 2027",2027-S1
 2027-03-31,Incidencia de la pobreza y la indigencia en 31 aglomerados urbanos. Segundo semestre de 2026,2027-S1
 2027-03-31,Informe de la industria de maquinaria agrícola. Cuarto trimestre de 2026,2027-S1
+2027-04-06,"Balance of Payments, International Investment Position, and External Debt.",2027-S1
+2027-04-06,Preliminary data for the fourth quarter of 2026,2027-S1
 2027-04-07,Índice de producción industrial minero (IPI minero). Febrero de 2027,2027-S1
 2027-04-07,Índice de producción industrial pesquero (IPI pesquero). Febrero de 2027,2027-S1
 2027-04-08,Evolución de la distribución del ingreso (EPH). Cuarto trimestre de 2026,2027-S1
@@ -288,6 +299,7 @@ fecha,titulo,semestre
 2027-04-23,Encuesta nacional de centros de compras. Febrero de 2027,2027-S1
 2027-04-26,Estadísticas de turismo internacional. Marzo y primer trimestre de 2027,2027-S1
 2027-04-27,Índices de precios y cantidades del comercio exterior. Primer trimestre de 2027,2027-S1
+2027-04-28,Encuesta de ocupación hotelera (EOH). Febrero de 2027,2027-S1
 2027-04-29,Argentine Foreign Trade Statistics. Preliminary data for the first quarter of 2027,2027-S1
 2027-04-29,Indicadores de condiciones de vida de los hogares (EPH). Segundo semestre de 2026,2027-S1
 2027-04-30,Bases de microdatos de la Encuesta Permanente de Hogares (EPH). Cuarto trimestre de 2026,2027-S1
@@ -314,6 +326,7 @@ fecha,titulo,semestre
 2027-05-21,Encuesta de supermercados. Marzo de 2027,2027-S1
 2027-05-21,Encuesta nacional de centros de compras. Marzo de 2027,2027-S1
 2027-05-27,Estadísticas de turismo internacional. Abril de 2027,2027-S1
+2027-05-28,Encuesta de ocupación hotelera (EOH). Marzo de 2027,2027-S1
 2027-05-31,"Dotación de personal de la administración pública nacional, empresas y sociedades. Abril de 2027",2027-S1
 2027-05-31,Informe de la industria de maquinaria agrícola. Primer trimestre de 2027,2027-S1
 2027-06-03,Accesos a internet. Primer trimestre de 2027,2027-S1
@@ -347,5 +360,6 @@ fecha,titulo,semestre
 2027-06-29,Estimador mensual de actividad económica (EMAE). Abril de 2027,2027-S1
 2027-06-29,Evolución de la distribución del ingreso (EPH). Primer trimestre de 2027,2027-S1
 2027-06-30,"Dotación de personal de la administración pública nacional, empresas y sociedades. Mayo de 2027",2027-S1
+2027-06-30,Encuesta de ocupación hotelera (EOH). Abril de 2027,2027-S1
 2027-06-30,IINNDDEECCAArrggeennttiinnaa,2027-S1
 2027-06-30,Indicadores del sector energético. Primer trimestre de 2027,2027-S1

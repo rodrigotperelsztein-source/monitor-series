@@ -941690,6 +941690,7 @@ fecha,id_serie,valor
 2026-09-01,utdt.confianza_consumidor,41.182919
 2026-10-01,utdt.confianza_consumidor,41.517624
 2026-11-01,utdt.confianza_consumidor,40.988487
+2026-12-01,utdt.confianza_consumidor,42.952805
 1998-07-01,utdt.confianza_consumidor_caba,41.390728
 1998-08-01,utdt.confianza_consumidor_caba,42.904290
 1998-09-01,utdt.confianza_consumidor_caba,37.886313
@@ -942029,6 +942030,7 @@ fecha,id_serie,valor
 2026-09-01,utdt.confianza_consumidor_caba,37.164749
 2026-10-01,utdt.confianza_consumidor_caba,39.680233
 2026-11-01,utdt.confianza_consumidor_caba,43.411869
+2026-12-01,utdt.confianza_consumidor_caba,45.664738
 2001-03-01,utdt.confianza_consumidor_gba,37.750000
 2001-04-01,utdt.confianza_consumidor_gba,37.830000
 2001-05-01,utdt.confianza_consumidor_gba,36.330000
@@ -942336,6 +942338,7 @@ fecha,id_serie,valor
 2026-09-01,utdt.confianza_consumidor_gba,39.548954
 2026-10-01,utdt.confianza_consumidor_gba,39.491615
 2026-11-01,utdt.confianza_consumidor_gba,36.511749
+2026-12-01,utdt.confianza_consumidor_gba,40.045593
 2001-03-01,utdt.confianza_consumidor_interior,39.250000
 2001-04-01,utdt.confianza_consumidor_interior,43.330000
 2001-05-01,utdt.confianza_consumidor_interior,40.540000
@@ -942643,6 +942646,7 @@ fecha,id_serie,valor
 2026-09-01,utdt.confianza_consumidor_interior,46.112175
 2026-10-01,utdt.confianza_consumidor_interior,45.996731
 2026-11-01,utdt.confianza_consumidor_interior,47.518444
+2026-12-01,utdt.confianza_consumidor_interior,46.603081
 2001-03-01,utdt.confianza_durables,30.092662
 2001-04-01,utdt.confianza_durables,23.509116
 2001-05-01,utdt.confianza_durables,24.246000
@@ -942949,6 +942953,7 @@ fecha,id_serie,valor
 2026-09-01,utdt.confianza_durables,32.744698
 2026-10-01,utdt.confianza_durables,35.616634
 2026-11-01,utdt.confianza_durables,34.877107
+2026-12-01,utdt.confianza_durables,36.812750
 2001-11-01,utdt.confianza_gobierno,1.036000
 2001-12-01,utdt.confianza_gobierno,0.757000
 2002-01-01,utdt.confianza_gobierno,1.357000
@@ -943250,6 +943255,7 @@ fecha,id_serie,valor
 2026-09-01,utdt.confianza_gobierno,1.936990
 2026-10-01,utdt.confianza_gobierno,1.954506
 2026-11-01,utdt.confianza_gobierno,2.035244
+2026-12-01,utdt.confianza_gobierno,1.940000
 2001-03-01,utdt.confianza_situacion_macro,44.593947
 2001-04-01,utdt.confianza_situacion_macro,53.911480
 2001-05-01,utdt.confianza_situacion_macro,49.917717
@@ -943556,6 +943562,7 @@ fecha,id_serie,valor
 2026-09-01,utdt.confianza_situacion_macro,47.763013
 2026-10-01,utdt.confianza_situacion_macro,47.010796
 2026-11-01,utdt.confianza_situacion_macro,48.418796
+2026-12-01,utdt.confianza_situacion_macro,49.999988
 2001-03-01,utdt.confianza_situacion_personal,42.295604
 2001-04-01,utdt.confianza_situacion_personal,44.682248
 2001-05-01,utdt.confianza_situacion_personal,40.367567
@@ -943862,6 +943869,7 @@ fecha,id_serie,valor
 2026-09-01,utdt.confianza_situacion_personal,43.041044
 2026-10-01,utdt.confianza_situacion_personal,41.925442
 2026-11-01,utdt.confianza_situacion_personal,39.669558
+2026-12-01,utdt.confianza_situacion_personal,42.045677
 2005-02-01,utdt.difusion_lider,30.000000
 2005-03-01,utdt.difusion_lider,70.000000
 2005-04-01,utdt.difusion_lider,60.000000

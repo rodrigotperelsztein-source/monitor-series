@@ -5,7 +5,7 @@
   "pagina": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Principales_variables.asp",
   "frecuencia": "D",
   "unidad": "Según la serie",
-  "sha256": "a57408a37ec545132d3415993f5ce12d71e76bccc00fd02f78e247b8df2b187f",
+  "sha256": "8b5bf465cb99e2bb6123dcbfdd3935358e783868272a22f9f3cea411c7c6f479",
   "columnas": {
     "reservas": {
       "nombre": "Reservas internacionales",
@@ -213,8 +213,8 @@
       "unidad": "Millones de $"
     }
   },
-  "descargado": "2026-12-29T07:43:44Z",
-  "ultimo_periodo": "2026-12-29",
-  "observaciones": 10621,
+  "descargado": "2026-12-30T07:21:20Z",
+  "ultimo_periodo": "2026-12-30",
+  "observaciones": 10622,
   "original_guardado": null
 }

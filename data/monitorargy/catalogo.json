@@ -129,7 +129,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_cuenta_corriente",
@@ -140,7 +140,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_cuenta_financiera",
@@ -151,7 +151,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_fae_financiero",
@@ -162,7 +162,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_fae_privado",
@@ -173,7 +173,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_fae_privado_compras",
@@ -184,7 +184,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_fae_privado_ventas",
@@ -195,7 +195,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_fae_publico",
@@ -206,7 +206,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_fmi",
@@ -217,7 +217,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_fmi_desembolsos",
@@ -228,7 +228,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_fmi_pagos",
@@ -239,7 +239,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_ingreso_primario",
@@ -250,7 +250,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_intereses",
@@ -261,7 +261,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_intereses_egresos",
@@ -272,7 +272,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_intereses_fmi",
@@ -283,7 +283,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_intereses_gobierno",
@@ -294,7 +294,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_intereses_ingresos",
@@ -305,7 +305,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_intereses_organismos",
@@ -316,7 +316,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_intereses_otros",
@@ -327,7 +327,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_inversion_directa",
@@ -338,7 +338,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_inversion_directa_egresos",
@@ -349,7 +349,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_inversion_directa_ingresos",
@@ -360,7 +360,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_inversion_portafolio",
@@ -371,7 +371,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_organismos",
@@ -382,7 +382,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_organismos_egresos",
@@ -393,7 +393,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_organismos_ingresos",
@@ -404,7 +404,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_otros_movimientos",
@@ -415,7 +415,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_pagos_impo",
@@ -426,7 +426,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_prestamos",
@@ -437,7 +437,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_prestamos_egresos",
@@ -448,7 +448,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_prestamos_ingresos",
@@ -459,7 +459,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_reservas_contable",
@@ -470,7 +470,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_reservas_transacciones",
@@ -481,7 +481,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_reservas_valuacion",
@@ -492,7 +492,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_sector_publico_otras",
@@ -503,7 +503,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_servicios",
@@ -514,7 +514,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_servicios_egresos",
@@ -525,7 +525,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_tarjetas_exterior",
@@ -536,7 +536,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_titulos_valores",
@@ -547,7 +547,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_utilidades",
@@ -558,7 +558,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_utilidades_egresos",
@@ -569,7 +569,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcam_utilidades_ingresos",
@@ -580,7 +580,7 @@
 "frecuencia": "M",
 "fuente": "BCRA — Balance cambiario",
 "ultimo_periodo": "2026-09-01",
-"frescura": "demorado"
+"frescura": "vencido"
 },
 {
 "id": "bcra_bal_activo_total",
@@ -1217,7 +1217,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos · BCRA",
-"ultimo_periodo": "2026-12-28",
+"ultimo_periodo": "2026-12-29",
 "frescura": "vigente"
 },
 {
@@ -1239,7 +1239,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos · BCRA",
-"ultimo_periodo": "2026-12-28",
+"ultimo_periodo": "2026-12-29",
 "frescura": "vigente"
 },
 {
@@ -1250,7 +1250,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-28",
+"ultimo_periodo": "2026-12-29",
 "frescura": "vigente"
 },
 {
@@ -1261,7 +1261,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos · BCRA",
-"ultimo_periodo": "2026-12-28",
+"ultimo_periodo": "2026-12-29",
 "frescura": "vigente"
 },
 {
@@ -11700,7 +11700,7 @@
 "unidad": "pb",
 "frecuencia": "D",
 "fuente": "JP Morgan (EMBI) vía ArgentinaDatos",
-"ultimo_periodo": "2026-12-25",
+"ultimo_periodo": "2026-12-29",
 "frescura": "vigente"
 },
 {
@@ -12305,7 +12305,7 @@
 "unidad": "ars",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-28",
+"ultimo_periodo": "2026-12-29",
 "frescura": "vigente"
 },
 {
@@ -12316,7 +12316,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-28",
+"ultimo_periodo": "2026-12-29",
 "frescura": "vigente"
 },
 {
@@ -12327,7 +12327,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-28",
+"ultimo_periodo": "2026-12-29",
 "frescura": "vigente"
 },
 {
@@ -12338,7 +12338,7 @@
 "unidad": "ars",
 "frecuencia": "D",
 "fuente": "BNA vía ArgentinaDatos",
-"ultimo_periodo": "2026-12-28",
+"ultimo_periodo": "2026-12-29",
 "frescura": "vigente"
 },
 {
@@ -12349,7 +12349,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "BNA vía ArgentinaDatos",
-"ultimo_periodo": "2026-12-28",
+"ultimo_periodo": "2026-12-29",
 "frescura": "vigente"
 },
 {
@@ -12360,7 +12360,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "BNA vía ArgentinaDatos",
-"ultimo_periodo": "2026-12-28",
+"ultimo_periodo": "2026-12-29",
 "frescura": "vigente"
 },
 {
@@ -12371,7 +12371,7 @@
 "unidad": "ars",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-28",
+"ultimo_periodo": "2026-12-29",
 "frescura": "vigente"
 },
 {
@@ -12382,7 +12382,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-28",
+"ultimo_periodo": "2026-12-29",
 "frescura": "vigente"
 },
 {
@@ -12393,7 +12393,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-28",
+"ultimo_periodo": "2026-12-29",
 "frescura": "vigente"
 },
 {
@@ -12404,7 +12404,7 @@
 "unidad": "ars",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-28",
+"ultimo_periodo": "2026-12-29",
 "frescura": "vigente"
 },
 {
@@ -12525,7 +12525,7 @@
 "unidad": "ars",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-28",
+"ultimo_periodo": "2026-12-29",
 "frescura": "vigente"
 },
 {
@@ -12536,7 +12536,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-28",
+"ultimo_periodo": "2026-12-29",
 "frescura": "vigente"
 },
 {
@@ -12547,7 +12547,7 @@
 "unidad": "pct",
 "frecuencia": "D",
 "fuente": "ArgentinaDatos",
-"ultimo_periodo": "2026-12-28",
+"ultimo_periodo": "2026-12-29",
 "frescura": "vigente"
 },
 {

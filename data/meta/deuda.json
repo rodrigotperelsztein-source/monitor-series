@@ -1,11 +1,11 @@
 {
   "id": "deuda",
   "nombre": "Deuda bruta de la Administración Central, por instrumento (Secretaría de Finanzas)",
-  "url": "https://www.argentina.gob.ar/sites/default/files/boletin_mensual_30_11_2026.xlsx",
+  "url": "https://www.argentina.gob.ar/sites/default/files/boletin_mensual_30_11_2026_1.xlsx",
   "pagina": "https://www.argentina.gob.ar/economia/finanzas/datos-mensuales",
   "frecuencia": "M",
   "unidad": "Millones de USD",
-  "sha256": "63acea3d282831c16920bf7d67550e00da96e5add17b5e14559595c04dbb9686",
+  "sha256": "1abc8f63ed48be7c30b4feb50b8ccbb1f339ebe0b3a7085dc51f1cdff4e86162",
   "columnas": {
     "deuda_bruta": {
       "nombre": "Deuda bruta de la Administración Central",
@@ -68,8 +68,8 @@
       "unidad": "Millones de USD"
     }
   },
-  "descargado": "2026-12-16T00:31:57Z",
+  "descargado": "2026-12-31T07:27:52Z",
   "ultimo_periodo": "2026-11",
   "observaciones": 95,
-  "original_guardado": "data/raw/deuda/2026-12-16_e5ad4de9.zip"
+  "original_guardado": "data/raw/deuda/2026-12-31_1abc8f63.zip"
 }

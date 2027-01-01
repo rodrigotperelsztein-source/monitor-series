@@ -1,11 +1,11 @@
 {
   "id": "sube",
   "nombre": "SUBE: transacciones (usos) por día",
-  "url": "https://archivos-datos.transporte.gob.ar/upload/Dat_Ab_Usos/dat-ab-usos-2026.csv",
+  "url": "https://archivos-datos.transporte.gob.ar/upload/Dat_Ab_Usos/dat-ab-usos-2025.csv https://archivos-datos.transporte.gob.ar/upload/Dat_Ab_Usos/dat-ab-usos-2026.csv",
   "pagina": "https://datos.transporte.gob.ar/dataset/sube-cantidad-de-transacciones-usos-por-fecha",
   "frecuencia": "D",
   "unidad": "Transacciones por día",
-  "sha256": "328fb91fbeaffbfae373e0aaf297c2bb34dd62b4185db14aa60f4d68b832abd2",
+  "sha256": "b89c8435291a19d12e4d17e581ffa7dc2ab6a39b4249c3a55b757e4a190c3ab1",
   "columnas": {
     "total": {
       "nombre": "SUBE, transacciones por día, total del país",

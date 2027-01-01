@@ -1,11 +1,11 @@
 {
   "id": "comex_gas",
   "nombre": "Importaciones de GNL y exportaciones de gas natural por gasoducto",
-  "url": "https://comex.indec.gob.ar/files/zips/exports_2025_M.zip https://comex.indec.gob.ar/files/zips/imports_2025_M.zip https://comex.indec.gob.ar/files/zips/exports_2026_M.zip https://comex.indec.gob.ar/files/zips/imports_2026_M.zip",
+  "url": "https://comex.indec.gob.ar/files/zips/exports_2026_M.zip https://comex.indec.gob.ar/files/zips/imports_2026_M.zip",
   "pagina": "https://comex.indec.gob.ar/#/database",
   "frecuencia": "M",
   "unidad": "Millones de dólares",
-  "sha256": "6a0ca5f0bbb384b91a3ceeea7e0f8b3373ef70c96551266b3e729c5bfebd917f",
+  "sha256": "df21cb0b8a2ed690b7c45f723c4b6746717f7962ed5a7139d1b677bf727f5f3f",
   "columnas": {
     "gnl_imp_usd": {
       "nombre": "Importaciones de gas natural licuado (NCM 2711.11), valor CIF",

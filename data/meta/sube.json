@@ -5,7 +5,7 @@
   "pagina": "https://datos.transporte.gob.ar/dataset/sube-cantidad-de-transacciones-usos-por-fecha",
   "frecuencia": "D",
   "unidad": "Transacciones por día",
-  "sha256": "341aad4d67020b7bf7a8aa8dd9a70383c5b43fe42868ce1ef08aa502c661b9eb",
+  "sha256": "0167dee48aef5ccb9f8fdcda097fa06bfbf31723f7b75dc2061216313b1a9370",
   "columnas": {
     "total": {
       "nombre": "SUBE, transacciones por día, total del país",
@@ -49,8 +49,8 @@
     }
   },
   "preliminar_desde": "2026-02-01",
-  "descargado": "2027-01-01T12:57:42Z",
-  "ultimo_periodo": "2026-12-30",
-  "observaciones": 2556,
+  "descargado": "2027-01-02T11:37:27Z",
+  "ultimo_periodo": "2026-12-31",
+  "observaciones": 2557,
   "original_guardado": null
 }

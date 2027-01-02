@@ -5,7 +5,7 @@
   "pagina": "https://datos.transporte.gob.ar/dataset/sube-cantidad-de-transacciones-usos-por-fecha",
   "frecuencia": "M",
   "unidad": "Transacciones por mes",
-  "sha256": "8dcaa859562c06fc7e928bb8e41b2f7e6377f11b9c346031ea47b41339c4b4d3",
+  "sha256": "f013f6fb29df11ba6e55c2a80bee207cb1c058250981e06cd3aa4d9fe8889782",
   "derivada_de": [
     "sube"
   ],
@@ -134,8 +134,8 @@
       "unidad": "%"
     }
   },
-  "descargado": "2027-01-01T12:57:42Z",
-  "calculado": "2027-01-01T12:57:42Z",
-  "ultimo_periodo": "2026-11",
-  "observaciones": 83
+  "descargado": "2027-01-02T11:37:27Z",
+  "calculado": "2027-01-02T11:37:27Z",
+  "ultimo_periodo": "2026-12",
+  "observaciones": 84
 }

@@ -5,7 +5,7 @@
   "pagina": "https://datos.jus.gob.ar/dataset/estadistica-de-tramites-de-automotores",
   "frecuencia": "M",
   "unidad": "Unidades",
-  "sha256": "03c639c6184a6219a13f0d87507e1bf3b34f7e4c808995dbb9aac5734c1b817f",
+  "sha256": "dff4f1a48d11301606e9c9d7e807be3fa654db37a458c44dd462b3756cc10dae",
   "columnas": {
     "autos": {
       "nombre": "Patentamientos de automotores, total del país",
